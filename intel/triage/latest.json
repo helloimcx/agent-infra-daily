@@ -1,24 +1,19 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-28T04:07:05+00:00",
-  "snapshot_generated_at": "2026-11-28T04:06:59+00:00",
-  "beijing_date": "2026-11-28",
+  "generated_at": "2026-11-29T03:10:15+00:00",
+  "snapshot_generated_at": "2026-11-29T03:10:09+00:00",
+  "beijing_date": "2026-11-29",
   "kind": "unverified_editorial_review_queue",
-  "count": 13,
-  "eligible_item_count": 30,
+  "count": 9,
+  "eligible_item_count": 24,
   "topic_distribution": {
-    "cloud-agent": 2,
-    "harness": 1,
-    "research": 9,
-    "runtime": 1
+    "cloud-agent": 1,
+    "research": 8
   },
   "source_distribution": {
-    "anthropic-site": 1,
     "arxiv-cs-ai": 5,
     "claude-announcements": 1,
-    "huggingface-blog": 4,
-    "release:OpenHands/software-agent-sdk": 1,
-    "release:langchain-ai/langgraph": 1
+    "huggingface-blog": 3
   },
   "items": [
     {
@@ -29,42 +24,6 @@
       "source_id": "claude-announcements",
       "source_kind": "official_listing",
       "topic": "cloud-agent",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4fcb943e480737661bf51d52",
-      "candidate_id": "ec-4fcb943e48073766",
-      "title": "v1.64.1",
-      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.64.1",
-      "source_id": "release:OpenHands/software-agent-sdk",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-25T12:18:45+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "69fbec9981f84b435a9deadb",
-      "candidate_id": "ec-69fbec9981f84b43",
-      "title": "Official site update: migrating api to rust",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "source_id": "anthropic-site",
-      "source_kind": "official_sitemap",
-      "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": null,
       "review_order_score": 5,
@@ -175,11 +134,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-11-26T05:05:36+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -193,11 +152,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-11-26T11:37:17+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -211,42 +170,6 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-11-27T00:00:00+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "b5192911b2bfdbd383b0433e",
-      "candidate_id": "ec-b5192911b2bfdbd3",
-      "title": "langgraph-cli==0.4.44",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.44",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-25T20:52:34+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "0077e07924e43bf73f6b214e",
-      "candidate_id": "ec-0077e07924e43bf7",
-      "title": "An Indic Voice Agent with CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/an-indic-voice-agent-with-cuga",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-25T10:22:09+00:00",
       "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
