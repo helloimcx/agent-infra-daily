@@ -1,29 +1,48 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-29T03:10:15+00:00",
-  "snapshot_generated_at": "2026-11-29T03:10:09+00:00",
-  "beijing_date": "2026-11-29",
+  "generated_at": "2026-11-30T03:39:10+00:00",
+  "snapshot_generated_at": "2026-11-30T03:39:03+00:00",
+  "beijing_date": "2026-11-30",
   "kind": "unverified_editorial_review_queue",
-  "count": 9,
-  "eligible_item_count": 24,
+  "count": 7,
+  "eligible_item_count": 22,
   "topic_distribution": {
     "cloud-agent": 1,
-    "research": 8
+    "harness": 1,
+    "research": 5
   },
   "source_distribution": {
+    "anthropic-site": 1,
     "arxiv-cs-ai": 5,
-    "claude-announcements": 1,
-    "huggingface-blog": 3
+    "release:OpenHands/software-agent-sdk": 1
   },
   "items": [
     {
-      "item_id": "19f8bc589a9b194da0da0575",
-      "candidate_id": "ec-19f8bc589a9b194d",
-      "title": "Article Nov 10, 2026 Your apps can now open in Claude, and Claude can work in them Our partners can now embed their apps directly in Claude, so you and Claude can work in the same tool, on the same screen, without switching tabs. Claude apps MCP",
-      "url": "https://claude.com/resources/articles/interactive-connectors-full-tool",
-      "source_id": "claude-announcements",
-      "source_kind": "official_listing",
+      "item_id": "0287a5d68672c579e19eb538",
+      "candidate_id": "ec-0287a5d68672c579",
+      "title": "v1.65.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.65.0",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
       "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-11-29T20:07:54+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b8397818825a87be97b93a62",
+      "candidate_id": "ec-b8397818825a87be",
+      "title": "Official site update: writing tools for agents",
+      "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": null,
       "review_order_score": 5,
@@ -44,11 +63,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -62,11 +81,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -80,11 +99,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -98,11 +117,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -116,60 +135,6 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "3d2697b636d74b834fc0e734",
-      "candidate_id": "ec-3d2697b636d74b83",
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-26T05:05:36+00:00",
-      "review_order_score": 4,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "a734da9d3a1d876054f86e6e",
-      "candidate_id": "ec-a734da9d3a1d8760",
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-26T11:37:17+00:00",
-      "review_order_score": 4,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "c2bd7953104652e48b060cb8",
-      "candidate_id": "ec-c2bd7953104652e4",
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-27T00:00:00+00:00",
       "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
