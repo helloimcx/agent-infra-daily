@@ -1,0 +1,1180 @@
+{
+  "schema_version": "1.0",
+  "beijing_date": "2026-12-01",
+  "generated_at": "2026-12-01T11:06:50+00:00",
+  "lookback_hours": 72,
+  "status": "ok",
+  "source_checks": {
+    "ok": [
+      {
+        "id": "aws-ml",
+        "entries": 20
+      },
+      {
+        "id": "arxiv-cs-ai",
+        "entries": 872
+      },
+      {
+        "id": "openai-news",
+        "entries": 1433
+      },
+      {
+        "id": "deepmind-blog",
+        "entries": 100
+      },
+      {
+        "id": "google-ai",
+        "entries": 20
+      },
+      {
+        "id": "release:openai/codex",
+        "entries": 0
+      },
+      {
+        "id": "release:langchain-ai/langgraph",
+        "entries": 10
+      },
+      {
+        "id": "release:openai/openai-agents-python",
+        "entries": 5
+      },
+      {
+        "id": "release:google/adk-python",
+        "entries": 10
+      },
+      {
+        "id": "release:OpenHands/software-agent-sdk",
+        "entries": 10
+      },
+      {
+        "id": "release:NVIDIA/OpenShell",
+        "entries": 9
+      },
+      {
+        "id": "release:anthropics/sandbox-runtime",
+        "entries": 10
+      },
+      {
+        "id": "release:langchain-ai/open-swe",
+        "entries": 0
+      },
+      {
+        "id": "release:modelcontextprotocol/specification",
+        "entries": 7
+      },
+      {
+        "id": "release:a2aproject/A2A",
+        "entries": 10
+      },
+      {
+        "id": "anthropic-site",
+        "entries": 6
+      },
+      {
+        "id": "claude-announcements",
+        "entries": 11
+      }
+    ],
+    "not_modified": [
+      "huggingface-blog",
+      "mistral-news"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "item_count": 43,
+  "items": [
+    {
+      "id": "f5220dab8f55b741ff6e0de2",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "95a2094aeeaf3ba5e299ad93",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.",
+      "url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "bb514053ebf471234dbdc6d6",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Decoupling Solving from Abstention: Single-Rollout Conformal Risk Control for Hard-Budget LLM Reasoning",
+      "url": "https://arxiv.org/abs/2611.31065",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-24T09:45:39+00:00",
+      "excerpt": "arXiv:2611.31065v3 Announce Type: replace Abstract: Hard token budgets often interrupt LLM reasoning before an answer is produced. Forcing reasoning to terminate recovers correct solutions but also increases confident errors, creating a joint challenge of solving within budget and deciding when to abstain. Existing remedies are costly or lack guarantees: supervised fine-tuning offers no error control, penalizing wron",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "91ccc30646b3c1e35812c827",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2611.30516",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-24T09:45:39+00:00",
+      "excerpt": "arXiv:2611.30516v3 Announce Type: replace-cross Abstract: Demonstrations show how a task can be completed, but differences in embodiment, appearance, and execution speed make it difficult to identify the guidance relevant to the robot's current progress. We introduce JEPA-ICL, a vision-language-action framework that couples predictive planning with demonstration learning. The policy learns to plan by predicting order",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "75dfd8587e7527406ed7bde0",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
+      "url": "https://arxiv.org/abs/2611.36217",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.36217v2 Announce Type: replace Abstract: Agricultural AI assistants are increasingly expected to support plant health consultation. Current agricultural benchmarks mainly evaluate agricultural knowledge understanding or consultation response generation, but they largely overlook the evidence-seeking process used by agricultural experts. Real agricultural consultation is a problem-solving process under unce",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6cff898ee054baf637e8cc4b",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Harness Tax for GUI Agents",
+      "url": "https://arxiv.org/abs/2611.36377",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.36377v2 Announce Type: replace Abstract: Graphical user interface (GUI) agents automate tasks across desktop applications through a harness that mediates observations, actions, and interaction history. Despite growing emphasis on increasingly challenging GUI tasks and stable performance across heterogeneous harnesses, cross-harness robustness has yet to be systematically benchmarked. In this paper, we firs",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "aed9ef57412fe18d00e63c87",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "DMTP: A Better First Token for Block Drafting via MTP",
+      "url": "https://arxiv.org/abs/2611.37561",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.37561v2 Announce Type: replace Abstract: Speculative decoding accelerates Large Language Model (LLM) inference by verifying lightweight draft proposals in parallel. Parallel block drafters such as DFlash generate multiple candidates in a single pass, yet strict left-to-right verification discards the entire block whenever the first candidate is rejected. Conversely, native Multi-Token Prediction (MTP) modu",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a5b85b434630ac6d92a347d1",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "How to track your tangent space: the geometry of the linear representation hypothesis",
+      "url": "https://arxiv.org/abs/2611.34986",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.34986v2 Announce Type: replace-cross Abstract: We examine how local geometry shapes interpretability by studying the tangent structure of the activation manifold of language models: we show that hidden states can be decomposed into linear and multidimensional components by projection onto the tangent space. Using this decomposition, we then show that linear components dominate the interpretable signature o",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "807c1a7ae4fc9e18470a78d1",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Looped Transformers: Architecture, Training, and Inference",
+      "url": "https://arxiv.org/abs/2611.35712",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.35712v2 Announce Type: replace-cross Abstract: Looped Transformers repeatedly apply shared layers or blocks to evolving hidden representations, enabling deeper computation without a proportional increase in model size and, in some architectures, flexible inference depths. Despite growing interest in looped Transformers, understanding when recurrent computation improves model quality or computational effici",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "53fb3a6eed47f1129fe9c8a5",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+      "url": "https://arxiv.org/abs/2611.35981",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.35981v2 Announce Type: replace-cross Abstract: Hierarchical embodied agents for long-horizon manipulation increasingly leverage vision-language models (VLMs) to coordinate pretrained vision-language-action (VLA) policies and Code-as-Policy programs. However, executor reassignment can be coupled with objective transitions, and execution context can become inconsistent across handoffs, limiting fine-grained ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c44a8006931fae680b93c9a9",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models",
+      "url": "https://arxiv.org/abs/2611.37204",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.37204v2 Announce Type: replace-cross Abstract: In agentic knowledge graph question answering (KGQA), an LLM agent finds the answer to a question by navigating the graph step by step, reading the relations of each entity it visits and the facts they lead to. Since the LLM both directs the search and reads everything it returns, it carries the whole load on its own. Yet much of this load results in wasted to",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "7ae264056b72d225996634cc",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Reconciling Conflicting Signals in LLM Post-Training",
+      "url": "https://arxiv.org/abs/2611.37385",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.37385v2 Announce Type: replace-cross Abstract: Training a language model on its own responses can exploit three complementary signals: a response-level verifier outcome, a token-level teacher-student discrepancy, and a teacher-adaptation signal induced by post-training. However, these signals differ in scale and can prescribe conflicting update directions, making their joint integration challenging. We int",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cbef30c9eaad9f4db07bd267",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+      "url": "https://arxiv.org/abs/2611.37841",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.37841v2 Announce Type: replace-cross Abstract: The surprising ability of large language models to work directly on neural network weights, known as weight-space programming, may reflect genuine generalization or familiarity with common architectures. Because prior evidence comes from a few experiments on standard designs, how far this capability extends to unfamiliar networks and tasks remains unclear. We ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "bf67dc63b15432b0739aeeaa",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "url": "https://arxiv.org/abs/2611.37854",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2611.37854v2 Announce Type: replace-cross Abstract: Vision-language-action and world-action models have advanced robotic manipulation by learning from large-scale demonstrations. Yet extending this recipe to humanoids is challenging: whole-body demonstrations are scarce, and imperfect motion can compromise balance. We argue that whole-body intelligence should instead be built from the body up, establishing reli",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "915aba80b2d998ff22ca8480",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "TAPIOCA: Why Task- Aware Pruning Improves OOD model Capability",
+      "url": "https://arxiv.org/abs/2605.14738",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2605.14738v5 Announce Type: replace-cross Abstract: Recent work [Peer et al., 2022, Naim et al., 2026b] has shown that task-aware layer pruning can improve model performance on particular tasks. We investigate when and why such improvements occur, using small transformers trained from scratch as testbeds on controlled polynomial regression tasks, then confirming our findings on large language models (LLMs). In ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "11760d18cdb6baee2897a677",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations",
+      "url": "https://arxiv.org/abs/2608.26549",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-30T08:03:36+00:00",
+      "excerpt": "arXiv:2608.26549v3 Announce Type: replace-cross Abstract: While Physics-Informed Neural Networks (PINNs) have emerged as a transformative paradigm for solving complex differential equations, their reliance on backpropagation-based gradient descent and automatic differentiation (AD) imposes significant computational bottlenecks and severe non-convex optimization challenges. To overcome these fundamental limitations, w",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "32921a09d12a4cf945a2dfae",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Heterogeneous Strategy Learning in Large Language Model Reasoning: State Tracking and Local Repair",
+      "url": "https://arxiv.org/abs/2611.30281",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-24T09:45:39+00:00",
+      "excerpt": "arXiv:2611.30281v3 Announce Type: replace Abstract: When reasoning traces from different teachers are pooled for supervised fine-tuning (SFT), does a model learn multiple strategies for the same problem, and how faithfully does it execute them? We model each trace as a sample from a latent mixture of strategies and construct graph-search problems with paired breadth-first and depth-first solutions. Under a matched to",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "72cfb2a56947638b4cd0d027",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
+      "url": "https://arxiv.org/abs/2611.33470",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-26T08:06:19+00:00",
+      "excerpt": "arXiv:2611.33470v2 Announce Type: replace Abstract: We present an end-to-end empirical study of dynamic reasoning in next-generation detection and response pipelines, evaluating how static classifiers, graph-based signal fusion, and large language model (LLM) triage agents perform under strict human-analyst attention budgets (Recall at B alerts/day). Across 56 reproducible experiments spanning a multi-layer enterpris",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "10ed00215806bc4a22af9c0f",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Controllable CAD Generation and Interactive Editing of Fluid Rotors",
+      "url": "https://arxiv.org/abs/2611.33617",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-26T08:06:19+00:00",
+      "excerpt": "arXiv:2611.33617v2 Announce Type: replace Abstract: Computer-aided design (CAD) provides the geometric foundation for rotors in fluid rotating machinery. However, creating models for different rotors requires different modeling processes, making it difficult to control geometry through design intent and reuse existing models. We introduce VaneCraft, an agent-driven framework for rotor generation, inverse recovery, an",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "89717aca3f9a9e1a1af1a2ab",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+      "url": "https://arxiv.org/abs/2611.33757",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-26T08:06:19+00:00",
+      "excerpt": "arXiv:2611.33757v2 Announce Type: replace Abstract: Harness evolution offers a path to improving coding agents without updating model weights. However, existing methods can overfit their evolution benchmarks, producing gains that fail to carry over to new tasks. To address this challenge, we introduce Transferable Harness Evolution (TransHarness), which evolves harness intervention policies from same-task success-fai",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f5160be78c9a6a7015289454",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
+      "url": "https://arxiv.org/abs/2611.33943",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-26T08:06:19+00:00",
+      "excerpt": "arXiv:2611.33943v2 Announce Type: replace Abstract: Agent skills are directories of instructions, reference materials, and scripts loaded on demand by coding agents. SkillsBench reports that human-curated skills raise pass rates by 16.6 percentage points (pp) on average while lowering scores on some tasks, prompting recent work to gate or retire skills using per-task gains. We audit SkillsBench at the source-code lev",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "aaae7d2c45407d70a3090b32",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Honest but Wrong: Formalizing Retraction in the Ethics of Speech Acts",
+      "url": "https://arxiv.org/abs/2611.34011",
+      "published_at": "2026-12-01T05:00:00+00:00",
+      "first_discovered_at": "2026-11-26T08:06:19+00:00",
+      "excerpt": "arXiv:2611.34011v2 Announce Type: replace Abstract: A speaker who asserts honestly may later discover that its assertion was false. Such erroneous truths are not lies, yet they raise the question of whether, and on which moral grounds, the speaker must retract them. Using the FIPA-ACL performative disconfirm, we extend a belief-based framework that evaluates speech acts under deontologism and consequentialism to the ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f87e14ef06b6e708ed2ec4dc",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: multiagent systems",
+      "url": "https://www.anthropic.com/research/multiagent-systems",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-11-30T19:21:01+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "21894885e9a508e5d498c6b0",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: server firmware vulnerability",
+      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-11-30T16:23:25+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "88026d3ebe922f0116c9fbe8",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 30, 2026 Claude projects are now in beta on Team and Enterprise plans Start one conversation, and Claude runs the work in parallel threads.",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "6e076465e98516ffa08a7e3d",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 30, 2026 Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyb",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "c3d1bbdfab443c53739439f2",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 12, 2026 Operate Claude Managed Agents inside your security perimeter Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, cred",
+      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "bc121fc85136463b8bfd272d",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 12, 2026 Introducing Claude for Manufacturing A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
+      "url": "https://claude.com/resources/articles/claude-for-manufacturing",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "10d2162787d225ebcdd5949b",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published_at": "2026-11-30T22:15:02+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "e3b34c50ac1a4b34e15e1025",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "published_at": "2026-11-30T18:55:54+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "In this post, we show you how to set up FLOPs tracking during LLM fine-tuning using the open source Fine-Tuning FLOPs Meter toolkit on Amazon SageMaker AI. You learn how to determine your compliance status with a single configuration flag and generate audit-ready documentation.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b9f9e32e694d9a37f7c2a1d5",
+      "source_id": "release:openai/openai-agents-python",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "v0.26.1",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
+      "published_at": "2026-11-30T18:53:08+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "## [0.26.1](https://github.com/openai/openai-agents-python/compare/v0.26.0...v0.26.1) (2026-11-30) ### Bug Fixes * **deps:** update httpx2 requirement from >=2.16.0 to >=2.16.2 in /examples/realtime/twilio ([#6196](https://github.com/openai/openai-agents-python/issues/6196)) ([cd68216](https://github.com/openai/openai-agents-python/commit/cd68216a09844ba37fc5e0bcaf56a07121ae251c)) * **deps:** update httpx2 requiremen",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v0.26.1"
+    },
+    {
+      "id": "af6f245f558be2b215048462",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "published_at": "2026-11-30T17:00:00+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Google Antigravity lead Varun Mohan shares how autonomous agents and Gemini 4 are reshaping everyday software engineering.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b0781d4fb6cfd1395c8efda7",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "published_at": "2026-11-30T16:17:39+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "d8ce1ccdf4ac4fcbf88f2cde",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "published_at": "2026-11-30T15:10:01+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "2e598992e77a1b9f2b8c981f",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "published_at": "2026-11-30T15:00:00+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "08fba4038b5b168c11261bf9",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "published_at": "2026-11-30T13:56:10+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "47bb3376ffa7931ebf733622",
+      "source_id": "mistral-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Introducing Mistral Multimodal Embed",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed",
+      "published_at": "2026-11-30T12:00:18+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Clipstral is Mistral's 1.2B open-weight multimodal embedding model unifying images, videos and multilingual text, with fast, flexible deployment.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6852b0c2f6764cdd54ca8d43",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "published_at": "2026-11-30T11:16:32+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c342853d324ffd162b14ad2e",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "published_at": "2026-11-30T08:00:00+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b8397818825a87be97b93a62",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: writing tools for agents",
+      "url": "https://www.anthropic.com/research/writing-tools-for-agents",
+      "published_at": null,
+      "first_discovered_at": "2026-11-30T03:39:03+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-11-29T20:26:12+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "ed36a6f663ddfbb00cf66c5e",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a435f3dde9cf1dba2e55951e",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "published_at": "2026-11-30T00:00:00+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0287a5d68672c579e19eb538",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "v1.65.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.65.0",
+      "published_at": "2026-11-29T20:07:54+00:00",
+      "first_discovered_at": "2026-11-29T20:25:43+00:00",
+      "excerpt": "## What's Changed * fix(stats): attribute model name on sub-agent usage rollup (OHE-4216) by @juanmichelini in https://github.com/OpenHands/software-agent-sdk/pull/7108 * docs(verify): map maintenance 2026-11-24 by @enyst in https://github.com/OpenHands/software-agent-sdk/pull/7097 * chore(deps): bump cachetools from 8.0.0 to 8.0.1 by @dependabot[bot] in https://github.com/OpenHands/software-agent-sdk/pull/7127 * doc",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v1.65.0"
+    }
+  ],
+  "event_candidates": [
+    {
+      "event_candidate_id": "ec-ffc4b04a11e6aa17",
+      "representative_title": "Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "f5220dab8f55b741ff6e0de2"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9a8bd25c515f91d1",
+      "representative_title": "The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "95a2094aeeaf3ba5e299ad93"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a40df15fe6fcc9b6",
+      "representative_title": "Decoupling Solving from Abstention: Single-Rollout Conformal Risk Control for Hard-Budget LLM Reasoning",
+      "topic": "research",
+      "item_ids": [
+        "bb514053ebf471234dbdc6d6"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6702ad71cb9ad0a0",
+      "representative_title": "JEPA-ICL: Progress-Aligned Latent Plans for In-Context Robotic Manipulation",
+      "topic": "research",
+      "item_ids": [
+        "91ccc30646b3c1e35812c827"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-17df6d43613b29bd",
+      "representative_title": "AgriGym: Benchmarking Evidence-Grounded Tool-Use in Multimodal Agents for Agricultural Consultations",
+      "topic": "research",
+      "item_ids": [
+        "75dfd8587e7527406ed7bde0"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-854467f58de36e73",
+      "representative_title": "Harness Tax for GUI Agents",
+      "topic": "research",
+      "item_ids": [
+        "6cff898ee054baf637e8cc4b"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e8c513d2aaca447e",
+      "representative_title": "DMTP: A Better First Token for Block Drafting via MTP",
+      "topic": "research",
+      "item_ids": [
+        "aed9ef57412fe18d00e63c87"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-aa300b926c9d8533",
+      "representative_title": "How to track your tangent space: the geometry of the linear representation hypothesis",
+      "topic": "research",
+      "item_ids": [
+        "a5b85b434630ac6d92a347d1"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bea8ca6250fb97df",
+      "representative_title": "Looped Transformers: Architecture, Training, and Inference",
+      "topic": "research",
+      "item_ids": [
+        "807c1a7ae4fc9e18470a78d1"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-67c61398ae13b198",
+      "representative_title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+      "topic": "research",
+      "item_ids": [
+        "53fb3a6eed47f1129fe9c8a5"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-3281e404201c9e48",
+      "representative_title": "Delegate or Pay: LLM Agents Navigating Knowledge Graphs with Decision Models",
+      "topic": "research",
+      "item_ids": [
+        "c44a8006931fae680b93c9a9"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-eb067baeb8a2245f",
+      "representative_title": "Reconciling Conflicting Signals in LLM Post-Training",
+      "topic": "research",
+      "item_ids": [
+        "7ae264056b72d225996634cc"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d6888a859080a363",
+      "representative_title": "Generalization, Explainability and Limitation of Weight-Space Programming",
+      "topic": "research",
+      "item_ids": [
+        "cbef30c9eaad9f4db07bd267"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5d382f3320382cb8",
+      "representative_title": "ALV: Advancing Whole-Body Intelligence in Reverse, from Action to Language to Vision",
+      "topic": "research",
+      "item_ids": [
+        "bf67dc63b15432b0739aeeaa"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9937f3d9f79cf21a",
+      "representative_title": "TAPIOCA: Why Task- Aware Pruning Improves OOD model Capability",
+      "topic": "research",
+      "item_ids": [
+        "915aba80b2d998ff22ca8480"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5fe14e7cb4d4d436",
+      "representative_title": "Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations",
+      "topic": "research",
+      "item_ids": [
+        "11760d18cdb6baee2897a677"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9dfe4e272c2b50b1",
+      "representative_title": "Heterogeneous Strategy Learning in Large Language Model Reasoning: State Tracking and Local Repair",
+      "topic": "research",
+      "item_ids": [
+        "32921a09d12a4cf945a2dfae"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4f744c2851535a38",
+      "representative_title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
+      "topic": "research",
+      "item_ids": [
+        "72cfb2a56947638b4cd0d027"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5035a3b78d54818d",
+      "representative_title": "Controllable CAD Generation and Interactive Editing of Fluid Rotors",
+      "topic": "research",
+      "item_ids": [
+        "10ed00215806bc4a22af9c0f"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7f9ef6139f7915f8",
+      "representative_title": "TransHarness: From Benchmark Overfitting to Transferable Harness Evolution",
+      "topic": "research",
+      "item_ids": [
+        "89717aca3f9a9e1a1af1a2ab"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ff29679055810658",
+      "representative_title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
+      "topic": "research",
+      "item_ids": [
+        "f5160be78c9a6a7015289454"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-89a5f642ebdef08b",
+      "representative_title": "Honest but Wrong: Formalizing Retraction in the Ethics of Speech Acts",
+      "topic": "research",
+      "item_ids": [
+        "aaae7d2c45407d70a3090b32"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f01b314fb890b2fe",
+      "representative_title": "Official site update: multiagent systems",
+      "topic": "harness",
+      "item_ids": [
+        "f87e14ef06b6e708ed2ec4dc"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4aadc9b60b2a26d7",
+      "representative_title": "Official site update: server firmware vulnerability",
+      "topic": "harness",
+      "item_ids": [
+        "21894885e9a508e5d498c6b0"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b9683050ee19118f",
+      "representative_title": "Article Nov 30, 2026 Claude projects are now in beta on Team and Enterprise plans Start one conversation, and Claude runs the work in parallel threads.",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "88026d3ebe922f0116c9fbe8"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-eec34c057a0488e5",
+      "representative_title": "Article Nov 30, 2026 Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyb",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "6e076465e98516ffa08a7e3d"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1ed0e8c2238e028a",
+      "representative_title": "Article Nov 12, 2026 Operate Claude Managed Agents inside your security perimeter Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, cred",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "c3d1bbdfab443c53739439f2"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4b5eaa22d6aa3944",
+      "representative_title": "Article Nov 12, 2026 Introducing Claude for Manufacturing A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "bc121fc85136463b8bfd272d"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-78ba5d95e7b7bb46",
+      "representative_title": "State of Open Source on Hugging Face: Fall 2026",
+      "topic": "research",
+      "item_ids": [
+        "10d2162787d225ebcdd5949b"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-acb46825d07a000d",
+      "representative_title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "e3b34c50ac1a4b34e15e1025"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-c5bbc65d61973c74",
+      "representative_title": "v0.26.1",
+      "topic": "harness",
+      "item_ids": [
+        "b9f9e32e694d9a37f7c2a1d5"
+      ],
+      "source_ids": [
+        "release:openai/openai-agents-python"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0131977c67044beb",
+      "representative_title": "How agents are reshaping software engineering",
+      "topic": "harness",
+      "item_ids": [
+        "af6f245f558be2b215048462"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7335d18f83e5ecb0",
+      "representative_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "topic": "research",
+      "item_ids": [
+        "b0781d4fb6cfd1395c8efda7"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1b4899e79a7584c4",
+      "representative_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "topic": "research",
+      "item_ids": [
+        "d8ce1ccdf4ac4fcbf88f2cde"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9523ddda59f92485",
+      "representative_title": "We're rolling out a new model training control for Search Services History.",
+      "topic": "harness",
+      "item_ids": [
+        "2e598992e77a1b9f2b8c981f"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-25831b0a492af00c",
+      "representative_title": "AutoFA: Towards Targeted AI Improvement",
+      "topic": "research",
+      "item_ids": [
+        "08fba4038b5b168c11261bf9"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b375363f8480b942",
+      "representative_title": "Introducing Mistral Multimodal Embed",
+      "topic": "harness",
+      "item_ids": [
+        "47bb3376ffa7931ebf733622"
+      ],
+      "source_ids": [
+        "mistral-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7f658f3904f56ef4",
+      "representative_title": "Edge AI in wonderland",
+      "topic": "research",
+      "item_ids": [
+        "6852b0c2f6764cdd54ca8d43"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f39127aa5119578f",
+      "representative_title": "Netomi unlocks the agentic web for the enterprise",
+      "topic": "harness",
+      "item_ids": [
+        "c342853d324ffd162b14ad2e"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9d9ad5233e382474",
+      "representative_title": "Official site update: writing tools for agents",
+      "topic": "harness",
+      "item_ids": [
+        "b8397818825a87be97b93a62"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-400b3dd07e71d9cb",
+      "representative_title": "People must remain in control of the future",
+      "topic": "harness",
+      "item_ids": [
+        "ed36a6f663ddfbb00cf66c5e"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-817ea698a301ffc5",
+      "representative_title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "topic": "harness",
+      "item_ids": [
+        "a435f3dde9cf1dba2e55951e"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1357a183b96ff5f2",
+      "representative_title": "v1.65.0",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "0287a5d68672c579e19eb538"
+      ],
+      "source_ids": [
+        "release:OpenHands/software-agent-sdk"
+      ],
+      "status": "needs_verification"
+    }
+  ],
+  "usage_note": "Unverified candidates: verify first-party evidence, actual event time and independent sources before any trend/claim update."
+}

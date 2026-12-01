@@ -1,22 +1,82 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-30T03:39:10+00:00",
-  "snapshot_generated_at": "2026-11-30T03:39:03+00:00",
-  "beijing_date": "2026-11-30",
+  "generated_at": "2026-12-01T11:07:00+00:00",
+  "snapshot_generated_at": "2026-12-01T11:06:50+00:00",
+  "beijing_date": "2026-12-01",
   "kind": "unverified_editorial_review_queue",
-  "count": 7,
-  "eligible_item_count": 22,
+  "count": 25,
+  "eligible_item_count": 43,
   "topic_distribution": {
-    "cloud-agent": 1,
-    "harness": 1,
-    "research": 5
+    "cloud-agent": 7,
+    "harness": 9,
+    "research": 9
   },
   "source_distribution": {
-    "anthropic-site": 1,
+    "anthropic-site": 3,
     "arxiv-cs-ai": 5,
-    "release:OpenHands/software-agent-sdk": 1
+    "aws-ml": 1,
+    "claude-announcements": 5,
+    "google-ai": 2,
+    "huggingface-blog": 4,
+    "openai-news": 3,
+    "release:OpenHands/software-agent-sdk": 1,
+    "release:openai/openai-agents-python": 1
   },
   "items": [
+    {
+      "item_id": "a435f3dde9cf1dba2e55951e",
+      "candidate_id": "ec-a435f3dde9cf1dba",
+      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-11-30T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "c342853d324ffd162b14ad2e",
+      "candidate_id": "ec-c342853d324ffd16",
+      "title": "Netomi unlocks the agentic web for the enterprise",
+      "url": "https://openai.com/business/customer-stories/netomi-2026",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-11-30T08:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "ed36a6f663ddfbb00cf66c5e",
+      "candidate_id": "ec-ed36a6f663ddfbb0",
+      "title": "People must remain in control of the future",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-11-30T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
     {
       "item_id": "0287a5d68672c579e19eb538",
       "candidate_id": "ec-0287a5d68672c579",
@@ -32,6 +92,150 @@
         "source_catalog_priority:P1",
         "official_release_record",
         "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b9f9e32e694d9a37f7c2a1d5",
+      "candidate_id": "ec-b9f9e32e694d9a37",
+      "title": "v0.26.1",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
+      "source_id": "release:openai/openai-agents-python",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-11-30T18:53:08+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "e3b34c50ac1a4b34e15e1025",
+      "candidate_id": "ec-e3b34c50ac1a4b34",
+      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-11-30T18:55:54+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "6e076465e98516ffa08a7e3d",
+      "candidate_id": "ec-6e076465e98516ff",
+      "title": "Article Nov 30, 2026 Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyb",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "88026d3ebe922f0116c9fbe8",
+      "candidate_id": "ec-88026d3ebe922f01",
+      "title": "Article Nov 30, 2026 Claude projects are now in beta on Team and Enterprise plans Start one conversation, and Claude runs the work in parallel threads.",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "95a2094aeeaf3ba5e299ad93",
+      "candidate_id": "ec-95a2094aeeaf3ba5",
+      "title": "The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.",
+      "url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "bc121fc85136463b8bfd272d",
+      "candidate_id": "ec-bc121fc85136463b",
+      "title": "Article Nov 12, 2026 Introducing Claude for Manufacturing A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
+      "url": "https://claude.com/resources/articles/claude-for-manufacturing",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "c3d1bbdfab443c53739439f2",
+      "candidate_id": "ec-c3d1bbdfab443c53",
+      "title": "Article Nov 12, 2026 Operate Claude Managed Agents inside your security perimeter Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, cred",
+      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "21894885e9a508e5d498c6b0",
+      "candidate_id": "ec-21894885e9a508e5",
+      "title": "Official site update: server firmware vulnerability",
+      "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -54,92 +258,218 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "017641e3c5bc186163568c62",
-      "candidate_id": "ec-017641e3c5bc1861",
-      "title": "EffectWAM: Learning Action-Grounded Effects for Robot Manipulation",
-      "url": "https://arxiv.org/abs/2611.32053",
-      "source_id": "arxiv-cs-ai",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 4,
+      "item_id": "f87e14ef06b6e708ed2ec4dc",
+      "candidate_id": "ec-f87e14ef06b6e708",
+      "title": "Official site update: multiagent systems",
+      "url": "https://www.anthropic.com/research/multiagent-systems",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
       "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "07faf2fc1a583cf3c2b7e32e",
-      "candidate_id": "ec-07faf2fc1a583cf3",
-      "title": "ASTERISM: Do Multimodal LLMs Actually Look at All the Images?",
-      "url": "https://arxiv.org/abs/2611.32316",
-      "source_id": "arxiv-cs-ai",
+      "item_id": "2e598992e77a1b9f2b8c981f",
+      "candidate_id": "ec-2e598992e77a1b9f",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+      "source_id": "google-ai",
       "source_kind": "rss",
-      "topic": "research",
+      "topic": "harness",
       "source_priority": "P1",
-      "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-11-30T15:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "26ec0c2b091305efd935c920",
-      "candidate_id": "ec-26ec0c2b091305ef",
-      "title": "LEGOSpec: A Composable and Efficient Framework for Speculative Draft Design and Training",
-      "url": "https://arxiv.org/abs/2611.33004",
+      "item_id": "af6f245f558be2b215048462",
+      "candidate_id": "ec-af6f245f558be2b2",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-11-30T17:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "10ed00215806bc4a22af9c0f",
+      "candidate_id": "ec-10ed00215806bc4a",
+      "title": "Controllable CAD Generation and Interactive Editing of Fluid Rotors",
+      "url": "https://arxiv.org/abs/2611.33617",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-01T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "11760d18cdb6baee2897a677",
+      "candidate_id": "ec-11760d18cdb6baee",
+      "title": "Physics-Informed Stochastic Configuration Machine: A Backpropagation-Free Neural Network with Fast Training involving Nonlinear Differential Equations",
+      "url": "https://arxiv.org/abs/2608.26549",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-01T05:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
       "item_id": "32921a09d12a4cf945a2dfae",
       "candidate_id": "ec-32921a09d12a4cf9",
-      "title": "Learning Heterogeneous Reasoning in Large Language Models: From Mode Compatibility to Local Bottlenecks",
+      "title": "Heterogeneous Strategy Learning in Large Language Model Reasoning: State Tracking and Local Repair",
       "url": "https://arxiv.org/abs/2611.30281",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-01T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "40e915e682512e3c5dad48e9",
-      "candidate_id": "ec-40e915e682512e3c",
-      "title": "GaokaoMathGen: Chinese Gaokao Mathematics Finale Problem Generation Controlled by Latent Reasoning Structures",
-      "url": "https://arxiv.org/abs/2611.31823",
+      "item_id": "53fb3a6eed47f1129fe9c8a5",
+      "candidate_id": "ec-53fb3a6eed47f112",
+      "title": "Stage by Stage: Coordinating Vision-Language-Action Policy and Code-as-Policy for Long-Horizon Manipulation",
+      "url": "https://arxiv.org/abs/2611.35981",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-11-27T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-01T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "6cff898ee054baf637e8cc4b",
+      "candidate_id": "ec-6cff898ee054baf6",
+      "title": "Harness Tax for GUI Agents",
+      "url": "https://arxiv.org/abs/2611.36377",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-01T05:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "08fba4038b5b168c11261bf9",
+      "candidate_id": "ec-08fba4038b5b168c",
+      "title": "AutoFA: Towards Targeted AI Improvement",
+      "url": "https://huggingface.co/blog/nvidia/autofa",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-11-30T13:56:10+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "10d2162787d225ebcdd5949b",
+      "candidate_id": "ec-10d2162787d225eb",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-11-30T22:15:02+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "6852b0c2f6764cdd54ca8d43",
+      "candidate_id": "ec-6852b0c2f6764cdd",
+      "title": "Edge AI in wonderland",
+      "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-11-30T11:16:32+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b0781d4fb6cfd1395c8efda7",
+      "candidate_id": "ec-b0781d4fb6cfd139",
+      "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "url": "https://huggingface.co/blog/allenai/olmicro",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-11-30T16:17:39+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
