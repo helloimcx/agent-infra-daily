@@ -1,0 +1,2218 @@
+{
+  "schema_version": "1.0",
+  "beijing_date": "2026-12-04",
+  "generated_at": "2026-12-03T21:43:08+00:00",
+  "lookback_hours": 72,
+  "status": "partial",
+  "source_checks": {
+    "ok": [
+      {
+        "id": "aws-ml",
+        "entries": 20
+      },
+      {
+        "id": "huggingface-blog",
+        "entries": 926
+      },
+      {
+        "id": "openai-news",
+        "entries": 1444
+      },
+      {
+        "id": "google-ai",
+        "entries": 20
+      },
+      {
+        "id": "mistral-news",
+        "entries": 100
+      },
+      {
+        "id": "release:openai/codex",
+        "entries": 0
+      },
+      {
+        "id": "release:langchain-ai/langgraph",
+        "entries": 10
+      },
+      {
+        "id": "release:openai/openai-agents-python",
+        "entries": 4
+      },
+      {
+        "id": "release:google/adk-python",
+        "entries": 10
+      },
+      {
+        "id": "release:OpenHands/software-agent-sdk",
+        "entries": 10
+      },
+      {
+        "id": "release:NVIDIA/OpenShell",
+        "entries": 9
+      },
+      {
+        "id": "release:anthropics/sandbox-runtime",
+        "entries": 10
+      },
+      {
+        "id": "release:langchain-ai/open-swe",
+        "entries": 0
+      },
+      {
+        "id": "release:modelcontextprotocol/specification",
+        "entries": 7
+      },
+      {
+        "id": "release:a2aproject/A2A",
+        "entries": 10
+      },
+      {
+        "id": "anthropic-site",
+        "entries": 49
+      },
+      {
+        "id": "claude-announcements",
+        "entries": 11
+      }
+    ],
+    "not_modified": [
+      "arxiv-cs-ai"
+    ],
+    "errors": [
+      {
+        "id": "deepmind-blog",
+        "error": "not well-formed (invalid token): line 1, column 0"
+      }
+    ],
+    "warnings": []
+  },
+  "item_count": 84,
+  "items": [
+    {
+      "id": "2bd8707fdab8226a9f675f85",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: cyber verification program",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-01T19:43:29+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "e54294d7c674b628d9921aa4",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: 2026 midterms",
+      "url": "https://www.anthropic.com/research/2026-midterms",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-03T19:05:01+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "bd647c68a11953f3de3e1b56",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: anthropic economic index insights from claude sonnet 3 7",
+      "url": "https://www.anthropic.com/research/anthropic-economic-index-insights-from-claude-sonnet-3-7",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-01T13:28:23+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "642c054c7600c4bdd7bc9f48",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-03T16:05:18+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "9bab7650498e417407496f1c",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: the anthropic economic index",
+      "url": "https://www.anthropic.com/research/the-anthropic-economic-index",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-01T13:28:07+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "2b43126f3da26b225f4a9314",
+      "source_id": "release:google/adk-python",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "v2.16.0",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.16.0",
+      "published_at": "2026-12-03T19:30:36+00:00",
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "## [2.16.0](https://github.com/google/adk-python/compare/v2.15.1...v2.16.0) (2026-12-03) ### Highlights This release adds grounding verification and multi-objective agent optimization, introduces Gemini Decisions API classification and Markdown skill loading, opens compatibility with `google-genai` 3.x, promotes Eventarc tools to stable, and hardens remote sandboxes and the default A2A task store. * **`GroundingPlugi",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v2.16.0"
+    },
+    {
+      "id": "4346a676d698d15a2edc9f10",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "published_at": "2026-12-03T18:00:00+00:00",
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c86dc9c84cf7f4909bc18a79",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "published_at": "2026-12-03T15:55:32+00:00",
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "4cb875fa8c036c79f5f03afb",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f72d1d409366001528230d61",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "3 Gemini holiday trends — and prompts to try",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
+      "published_at": "2026-12-03T14:00:00+00:00",
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "See what Gemini trends reveal about 2026 holiday gift shopping, travel plans, and kitchen swaps — plus prompts to try.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "1ccb733e36ad74d305461c25",
+      "source_id": "mistral-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Introducing Mistral Crash Dynamics.",
+      "url": "https://mistral.ai/news/mistral-crash-dynamics",
+      "published_at": "2026-12-03T12:00:09+00:00",
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "Mistral Crash Dynamics, aka Crashtral, predicts full-vehicle crash trajectories in seconds with millimeter-scale accuracy.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "945434b71ed25cba06492454",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "published_at": "2026-12-03T12:00:00+00:00",
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "3e66faa090f5761e701ab1de",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "published_at": "2026-12-03T08:00:00+00:00",
+      "first_discovered_at": "2026-12-03T21:43:08+00:00",
+      "excerpt": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "96bb717697d4896736e250c7",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: advancing claude for financial services",
+      "url": "https://www.anthropic.com/news/advancing-claude-for-financial-services",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T03:00:59+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "f059aa0bec0fcff542c012f4",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: joint statement post quantum cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-03T03:17:19+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "8010028bca7526e409d8b66c",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: wellbeing ai use",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T19:23:51+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "9434292048106a1c3b9a9bc9",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 17, 2026 Linked billing on the Claude Platform Claude Platform",
+      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "published_at": null,
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "cbe7fe7c43bf2c4248c737e9",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "published_at": "2026-12-03T05:01:31+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0841f6c74bbbac4ee321482e",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Learning Depression Interviewing through Virtual Patient Interaction",
+      "url": "https://arxiv.org/abs/2612.01102",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.01102v2 Announce Type: replace Abstract: Assessing depression severity depends on eliciting symptom evidence through adaptive questioning, yet how to train an interviewer to do this efficiently is little studied. We introduce PsyInterview-Gym, a virtual patient environment with 6,990 screened patients across six simulator families and nine presentation profiles, whose symptom targets are grounded in clinic",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "2f6834fb8633af1158246307",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+      "url": "https://arxiv.org/abs/2612.01130",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.01130v2 Announce Type: replace Abstract: Retrieval-augmented generation (RAG) can condition language-model responses on external evidence, but its usefulness in legal settings depends on more than fluent text generation. This study benchmarks five small language models (SLMs) in a local legal RAG pipeline using BM25 retrieval over the FIRE 2019 Artificial Intelligence for Legal Assistance (AILA) corpus and",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "849c7ebc91d4b05c5b4a8ac4",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "url": "https://arxiv.org/abs/2612.01413",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.01413v2 Announce Type: replace Abstract: Recent advances in large language models (LLMs) and multimodal generative models have made automated game creation increasingly promising. However, whether current systems can build a complete, complex game remains unclear, as the long production pipeline makes end-to-end evaluation difficult and existing benchmarks cover only short or narrowly scoped game-generatio",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "af012df99e8de879a4c780b8",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation",
+      "url": "https://arxiv.org/abs/2612.01798",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.01798v2 Announce Type: replace Abstract: Long, coherent multi-shot audio-video generation requires more than independently generating and concatenating short clips. Each realized shot may introduce identity, action, dialogue, or audio errors that enter persistent memory and propagate to subsequent shots. Existing agentic systems provide planning, retrieval, and refinement operations, but their post-generat",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c23dfbf6e2a90d25b65e425c",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+      "url": "https://arxiv.org/abs/2612.02376",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.02376v2 Announce Type: replace Abstract: Recent advances in AI have enabled a new class of self-evolving agents capable of taking in multimodal inputs and feedback for continuous self-adaptation. However, studies have shown that they do not always evolve as intended, resulting in a deterioration of agent's trustworthiness, which is called misevolution. To date, there is no successful method that detects an",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "15bddae8a54b7283e7652cc1",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "LinCbO for data with grades: computing the Duquenne-Guigues basis of a fuzzy formal context",
+      "url": "https://arxiv.org/abs/2612.00014",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.00014v2 Announce Type: replace-cross Abstract: We adapt LinCbO, our fast algorithm for computing the Duquenne-Guigues basis of a formal context, to contexts with graded attributes over a finite residuated lattice with globalization. Graded attribute sets are represented by crisp sets of attribute-degree pairs, so the tree traversal and the canonicity test of CbO carry over unchanged, while the closures are",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "543b6e30c84fffc104b45da2",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Personalization of Machine Learning Fear Predictions for Exposure Therapy",
+      "url": "https://arxiv.org/abs/2612.00115",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.00115v2 Announce Type: replace-cross Abstract: Specific phobias are highly prevalent and impose substantial individual and socioeconomic burden. Although exposure-based cognitive behavioral therapy is effective, it remains underutilized and resource-intensive due to high therapist workload. To address these challenges, machine learning was investigated to predict individual fear responses as a basis for au",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "107746b41c44d61e08668153",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
+      "url": "https://arxiv.org/abs/2612.00847",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.00847v2 Announce Type: replace-cross Abstract: AI chatbots are a new digital intermediary for news, yet the macro factors shaping their use globally remain poorly understood. A compensation account suggests greater AI news use where institutional journalism is weaker, whereas a diffusion account predicts greater use where AI readiness and national income are higher. We test both accounts in a preregistered",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0d8a864f526f5eb27bff773a",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+      "url": "https://arxiv.org/abs/2612.00952",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.00952v2 Announce Type: replace-cross Abstract: Adaptive learning and curricular coordination are strategies for student success that work by opposite means. Adaptive learning increases variation among learners, whereas coordination holds a common core across sections. Earlier adaptive systems contained the conflict by selecting and sequencing content written in advance. Agents built on large language model",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "984acb48e422ab832c6e24b8",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation",
+      "url": "https://arxiv.org/abs/2612.01342",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.01342v2 Announce Type: replace-cross Abstract: World action models (WAMs) provide a promising learning paradigm for robotic manipulation by jointly modeling future observations and robot actions. However, most existing methods operate in 2D image spaces, making it difficult to explicitly capture spatial scene dynamics, maintain cross-view geometric consistency, and effectively align visual observations wit",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "d4e32443b95163a660d6832a",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Sublanguage Alignment: A Linguistically-Grounded Evaluation Method for Domain-Specific Text Generation",
+      "url": "https://arxiv.org/abs/2612.01747",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.01747v2 Announce Type: replace-cross Abstract: Domain-specific generation requires models to reproduce not only content but also the linguistic structure of specialized discourse; an ability overlooked by existing evaluation approaches. To address this gap, we develop sublanguage alignment: A linguistic evaluation method for quantifying the extent to which generated text preserves a target domain's linguis",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a3eb6647e79281524570f586",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Geodesic Diffusion Tensor for Estimation of the Local Riemannian Metric in Machine Learning",
+      "url": "https://arxiv.org/abs/2612.02345",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.02345v2 Announce Type: replace-cross Abstract: Distances are the raw material of nearest-neighbour search, clustering, kernel methods and graph-based learning, yet the Euclidean distance between two data points can be badly misleading when the data lie on a curved, folded or non-uniformly sampled manifold. The object that tells us how to measure lengths and angles \\emph{locally}, at each sample, is the Rie",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c2dc06ff58f4e84f429ce4b6",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF",
+      "url": "https://arxiv.org/abs/2605.29491",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2605.29491v3 Announce Type: replace Abstract: Large Language Models (LLMs) are increasingly deployed in agentic and retrieval-augmented generation (RAG) systems, where they must execute user-specified tasks over externally provided reference text. In practice, such context is often unstructured and contaminated with benign but instruction-like semantic noise, such as editorial comments and system traces, which ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "e322477198287949c3423e8b",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Your Query Is My Key: Halving Attention Parameters via Cross-Head Cyclic Rings",
+      "url": "https://arxiv.org/abs/2611.38680",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.38680v2 Announce Type: replace Abstract: In multi-head self-attention, the logits depend solely on the bilinear product $U_h = W_{Q,h}W_{K,h}^{\\top}$. This creates a $d_h^{2}$-dimensional gauge redundancy in each head. Thus, we ask: Can we remove half the query-key parameters without losing directional attention? If we keep $W_{Q,h} = W_{K,h}$, then it will remove half the parameters, but it will make the ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "d5625280e39759c9a6439225",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "ScientistCrew: A Multi-Agent Crew of AI Scientists That Writes, Checks, and Polishes Your Paper",
+      "url": "https://arxiv.org/abs/2611.39546",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.39546v2 Announce Type: replace Abstract: Agentic science, in which language-model agents act as AI scientists, can now turn a research repository into a complete paper, but a draft that reads well is not a draft that is right: numbers drift from the data, citations describe a different paper, claims outgrow the experiments, and figures clip their own labels. We present ScientistCrew, an open-source multi-a",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0e0c4d13ca85ba85ae085f51",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+      "url": "https://arxiv.org/abs/2611.39561",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.39561v2 Announce Type: replace Abstract: In agentic science, coding agents act as AI scientists: they write research papers from their repositories and revise them under a large language model (LLM) reviewer, yet nothing in this loop checks that the numbers they type follow from the data. We introduce PaperAnchor, a check that runs at each edit. For every number it writes, the agent also writes a short rec",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "74002fd24c358eb86de3befb",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+      "url": "https://arxiv.org/abs/2611.39728",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.39728v2 Announce Type: replace Abstract: GUI agents still fail silently on multi-step enterprise tasks, reporting completion when a form was never submitted, a required tab was missed, or a policy was violated. A vision-language critic before every step backfires: per-step false positives compound with horizon length, and one screenshot cannot see off-screen tabs, closed folders, or writes that no view sho",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b0cf3a2a2ea69649b67966f0",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+      "url": "https://arxiv.org/abs/2611.39847",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.39847v2 Announce Type: replace Abstract: Self-evolving memory systems use large language model (LLM) agents to evaluate performance, diagnose failures, and revise shared memory components. These loops often improve early and then plateau. Their logic rests on three assumptions: evaluation identifies failures, edits repair them, and accepted repairs persist. Using question-level evidence independent of the ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "38ebc73222dbcda8758e7571",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "url": "https://arxiv.org/abs/2611.40408",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.40408v2 Announce Type: replace Abstract: LLM-based agents can now handle longer tasks, such as web shopping and browser navigation. They often do well in the early steps but get stuck later. Outcome-based training such as group relative policy optimization (GRPO) offers little feedback about where these bottlenecks lie or how to overcome them. Another recent approach, on-policy distillation (OPD), provides",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "4225d8e77be35d0964bad58d",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
+      "url": "https://arxiv.org/abs/2611.38590",
+      "published_at": "2026-12-03T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.38590v2 Announce Type: replace-cross Abstract: Informational bias arises when media articles selectively include or emphasize facts to shape readers' interpretations. This poses risks for retrieval-augmented generation (RAG) systems: when retrieved articles present divergent political leanings, it remains unclear whether RAG systems exhibit selective bias by inheriting or amplifying informationally biased ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b29cd02dde08de0185ebe863",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cb268dfcb2ffdabc133d69ee",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "published_at": "2026-12-02T20:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c4a1f46e5a98744a7c57fd6e",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: anthropic cyber mission",
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T03:00:59+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "72c805579f21b6e81058f27d",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude corps",
+      "url": "https://www.anthropic.com/news/claude-corps",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T03:00:59+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "0dba0c3d7be35ac47490d63b",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude design anthropic labs",
+      "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T02:29:52+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "e11fcea9cd94bb207930afa4",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude fable 5 mythos 5",
+      "url": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T02:29:52+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "f1584024fd99c557cc16c6e8",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude for life sciences",
+      "url": "https://www.anthropic.com/news/claude-for-life-sciences",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T03:00:59+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "8de7aa6843a713359cdd950b",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude for nonprofits",
+      "url": "https://www.anthropic.com/news/claude-for-nonprofits",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T02:29:52+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "b205cd86d4ec238df483928e",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude for small business",
+      "url": "https://www.anthropic.com/news/claude-for-small-business",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T02:29:52+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "e99bd76836c10fea04c16c30",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude haiku 4 5",
+      "url": "https://www.anthropic.com/news/claude-haiku-4-5",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T03:00:59+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "57f01cae307e1cb179e12adf",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude opus 4 5",
+      "url": "https://www.anthropic.com/news/claude-opus-4-5",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T03:00:59+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "6c20810f6d90adf92db32ee2",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude opus 4 6",
+      "url": "https://www.anthropic.com/news/claude-opus-4-6",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T03:00:59+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "b8af8104c423c106c246cf38",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude opus 4 7",
+      "url": "https://www.anthropic.com/news/claude-opus-4-7",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T02:29:52+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "5348a7d239028e9b1bf7be7a",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude opus 4 8",
+      "url": "https://www.anthropic.com/news/claude-opus-4-8",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-02T02:29:52+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "306779937977416c22a44797",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Dec 2, 2026 Claude Managed Agents for Amazon Bedrock is now available in public preview Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock. Claude Managed Agents",
+      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "ec5f5e52f3dab25a3a455e75",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Dec 2, 2026 Run Claude on premises via AWS AI Factories Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS. Claude Platform",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
+      "published_at": null,
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "b63be8ae138dbd99f726b2ad",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published_at": "2026-12-02T15:59:23+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "8d911eb36001a8ea18e116ea",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published_at": "2026-12-02T15:06:47+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "4f94418cae468ce8bef6e5f5",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "v1.66.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.66.0",
+      "published_at": "2026-12-02T14:39:47+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "## What's Changed * docs(verify): map maintenance 2026-11-30 by @enyst in https://github.com/OpenHands/software-agent-sdk/pull/7204 * fix(conversation): condense without running actions awaiting confirmation by @luciano665 in https://github.com/OpenHands/software-agent-sdk/pull/7161 * chore(deps): bump libtmux from 0.63.0 to 0.67.0 by @dependabot[bot] in https://github.com/OpenHands/software-agent-sdk/pull/7196 * fix",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v1.66.0"
+    },
+    {
+      "id": "f428fd236726746dfb2fd509",
+      "source_id": "mistral-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "url": "https://mistral.ai/news/keyrings-textorca-watermark",
+      "published_at": "2026-12-02T10:46:44+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6ceb81f63199a4b7e8c3fa86",
+      "source_id": "mistral-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Content authenticity and detection tools for generative AI transparency",
+      "url": "https://mistral.ai/news/content-authenticity",
+      "published_at": "2026-12-02T10:43:32+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "5bd1befd09e03063d77ca0e1",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Joint statement on transition to post-quantum cryptography",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
+      "published_at": "2026-12-02T08:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "aebbfcc22f9e39429d85af59",
+      "source_id": "mistral-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "url": "https://mistral.ai/news/glm-5-4",
+      "published_at": "2026-12-02T05:19:19+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Mistral Cloud now offers GLM-5.4 featuring advanced reasoning, image input support, and a 1M-token context window.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b6b696f15133d869629a1c5e",
+      "source_id": "release:openai/codex",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "0.173.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "published_at": "2026-12-02T02:16:28+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "## New Features - Custom status lines can align items left, center, or right, or spread them across the terminal width. (#62569, #62637) - Terminal Markdown now renders multiline labels on Mermaid flowchart arrows, labeled underbraces in display equations, and `\\widetilde` over a single character. (#62550, #62554, #62577) - Codex shares MCP connections by default and supports older local servers that require `initial",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "rust-v0.173.0"
+    },
+    {
+      "id": "1e64b36b869d8d72f4a236f7",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "published_at": "2026-12-02T01:05:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "02aec8b53abe4b2322f6e84c",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "8fe571ad384ef01f083e9297",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "29451cfad35c65c6713a33b4",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b0b0d8a03e09294cc39e6c1f",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "published_at": "2026-12-02T00:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "d65a085b508501bce24b4e06",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "priority": "P1",
+      "title": "langgraph-cli==0.4.45",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
+      "published_at": "2026-12-01T20:56:52+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "Changes since cli==0.4.44 * release(cli): 0.4.45 (#9974) * feat(cli): accept unchanged create-only flags when updating an Agent Server (#9943)",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "cli==0.4.45"
+    },
+    {
+      "id": "6a125f19dfe50e2c8c824d29",
+      "source_id": "release:openai/openai-agents-python",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "v0.26.2",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
+      "published_at": "2026-12-01T18:40:44+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "## Special thanks Thanks to **Luca Franco** for disclosing the risk of running a previously rejected tool call after a change to the tool's approval default. [Original report](https://github.com/openai/openai-agents-python/issues/6072) · [Python fix](https://github.com/openai/openai-agents-python/pull/6293) ## [0.26.2](https://github.com/openai/openai-agents-python/compare/v0.26.1...v0.26.2) (2026-12-01) ### Bug Fixe",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v0.26.2"
+    },
+    {
+      "id": "10adbd8c8538447a15d0f980",
+      "source_id": "release:NVIDIA/OpenShell",
+      "source_kind": "github_release",
+      "topic": "sandbox",
+      "priority": "P1",
+      "title": "OpenShell v0.1.11",
+      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.11",
+      "published_at": "2026-12-01T17:25:54+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "## OpenShell v0.1.11 ### Quick install ```bash curl -LsSf https://raw.githubusercontent.com/ai-openshell/openshell/main/install.sh | OPENSHELL_VERSION=v0.1.11 sh ``` ### Upgrade notes - OpenShell clients (the CLI, the TUI, and generated SSH config entries) now verify the sandbox SSH host key on every connection and refuse connections they cannot verify. Sandboxes without a published fingerprint are refused until you ",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v0.1.11"
+    },
+    {
+      "id": "a65a484546ff728e74a1be1e",
+      "source_id": "deepmind-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P0",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
+      "published_at": "2026-12-01T17:01:46+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "8a3a6b050a30c2ccbf1c104c",
+      "source_id": "deepmind-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P0",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
+      "published_at": "2026-12-01T16:58:29+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0578a492dd719d53474689d4",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published_at": "2026-12-01T16:30:00+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "4429878c784dc5cc2cd1ea66",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published_at": "2026-12-01T15:56:55+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "167cc122864d48b1c744ab35",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "published_at": "2026-12-01T15:50:26+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "081351c8dbc95ac6515f31d0",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "priority": "P1",
+      "title": "langgraph==1.2.25",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+      "published_at": "2026-12-01T15:43:20+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "Changes since 1.2.24 * release(langgraph): 1.2.25 (#9968) * fix(langgraph): give add_messages writes and StateGraph input message ids before they are saved (#9772) * fix(langgraph): stream tool events live with stream_mode=\"tools\" alone (#9779) * fix(langgraph): add \"tools\" to the public `StreamMode` type (#9778) * refactor(langgraph): name the `__root__` channel with a `ROOT` constant (#9775) * chore(deps): bump the",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "1.2.25"
+    },
+    {
+      "id": "f4a660aad11ca908181d1a60",
+      "source_id": "mistral-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Voxtral Transcribe 3: Under the hood.",
+      "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive",
+      "published_at": "2026-12-01T12:00:23+00:00",
+      "first_discovered_at": "2026-12-02T02:07:30+00:00",
+      "excerpt": "Voxtral Transcribe 3 achieves state-of-the-art transcription and diarization with support for more than 50 languages. It provides fast, accurate and realtime transcriptions to a global audience.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f5220dab8f55b741ff6e0de2",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.",
+      "url": "https://claude.com/resources/articles/claude-duet",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "95a2094aeeaf3ba5e299ad93",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.",
+      "url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "88026d3ebe922f0116c9fbe8",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 30, 2026 Claude projects are now in beta on Team and Enterprise plans Start one conversation, and Claude runs the work in parallel threads.",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "6e076465e98516ffa08a7e3d",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 30, 2026 Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyb",
+      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "c3d1bbdfab443c53739439f2",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 12, 2026 Operate Claude Managed Agents inside your security perimeter Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, cred",
+      "url": "https://claude.com/resources/articles/self-hosted-claude-managed-agents",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "bc121fc85136463b8bfd272d",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 12, 2026 Introducing Claude for Manufacturing A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
+      "url": "https://claude.com/resources/articles/claude-for-manufacturing",
+      "published_at": null,
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "10d2162787d225ebcdd5949b",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published_at": "2026-11-30T22:15:02+00:00",
+      "first_discovered_at": "2026-12-01T01:51:47+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    }
+  ],
+  "event_candidates": [
+    {
+      "event_candidate_id": "ec-af5a58ef9cc082db",
+      "representative_title": "Official site update: cyber verification program",
+      "topic": "harness",
+      "item_ids": [
+        "2bd8707fdab8226a9f675f85"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-c9604e6ba98fe1fa",
+      "representative_title": "Official site update: 2026 midterms",
+      "topic": "harness",
+      "item_ids": [
+        "e54294d7c674b628d9921aa4"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-76d41828c5da550a",
+      "representative_title": "Official site update: anthropic economic index insights from claude sonnet 3 7",
+      "topic": "harness",
+      "item_ids": [
+        "bd647c68a11953f3de3e1b56"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-02a81bcd49b59c53",
+      "representative_title": "Official site update: honeytokens",
+      "topic": "harness",
+      "item_ids": [
+        "642c054c7600c4bdd7bc9f48"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b01e47bdb3aad927",
+      "representative_title": "Official site update: the anthropic economic index",
+      "topic": "harness",
+      "item_ids": [
+        "9bab7650498e417407496f1c"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e3641c9fc84d3cff",
+      "representative_title": "v2.16.0",
+      "topic": "harness",
+      "item_ids": [
+        "2b43126f3da26b225f4a9314"
+      ],
+      "source_ids": [
+        "release:google/adk-python"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b120e4c3162c736a",
+      "representative_title": "Introducing mid-conversation instructions in the Gemini API",
+      "topic": "harness",
+      "item_ids": [
+        "4346a676d698d15a2edc9f10"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-932cbb55055cc47c",
+      "representative_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "topic": "research",
+      "item_ids": [
+        "c86dc9c84cf7f4909bc18a79"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-12f6ab807185f3bd",
+      "representative_title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "topic": "harness",
+      "item_ids": [
+        "4cb875fa8c036c79f5f03afb"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-cc16611b5fb356c5",
+      "representative_title": "3 Gemini holiday trends — and prompts to try",
+      "topic": "harness",
+      "item_ids": [
+        "f72d1d409366001528230d61"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2a4f5f082417d7a4",
+      "representative_title": "Introducing Mistral Crash Dynamics.",
+      "topic": "harness",
+      "item_ids": [
+        "1ccb733e36ad74d305461c25"
+      ],
+      "source_ids": [
+        "mistral-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0761c43042118b09",
+      "representative_title": "How we measure alignment",
+      "topic": "harness",
+      "item_ids": [
+        "945434b71ed25cba06492454"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-788ba6875919648f",
+      "representative_title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "topic": "harness",
+      "item_ids": [
+        "3e66faa090f5761e701ab1de"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4de64f571aa8923c",
+      "representative_title": "Official site update: advancing claude for financial services",
+      "topic": "harness",
+      "item_ids": [
+        "96bb717697d4896736e250c7"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-53b540e6e8adcde4",
+      "representative_title": "Official site update: joint statement post quantum cryptography",
+      "topic": "harness",
+      "item_ids": [
+        "f059aa0bec0fcff542c012f4"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-cf75caa399e20b47",
+      "representative_title": "Official site update: wellbeing ai use",
+      "topic": "harness",
+      "item_ids": [
+        "8010028bca7526e409d8b66c"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0b2d63e5594f97fe",
+      "representative_title": "Article Nov 17, 2026 Linked billing on the Claude Platform Claude Platform",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "9434292048106a1c3b9a9bc9"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5404df91952773bf",
+      "representative_title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "topic": "research",
+      "item_ids": [
+        "cbe7fe7c43bf2c4248c737e9"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9f55dfc0349e96bb",
+      "representative_title": "Learning Depression Interviewing through Virtual Patient Interaction",
+      "topic": "research",
+      "item_ids": [
+        "0841f6c74bbbac4ee321482e"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-44e168cc1afae4f4",
+      "representative_title": "Benchmarking Small Language Models for Legal Retrieval-Augmented Generation: Structural Validity, Citation Compliance, and Inference Efficiency",
+      "topic": "research",
+      "item_ids": [
+        "2f6834fb8633af1158246307"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-53ec8f6144c51540",
+      "representative_title": "3AGameFactory-GameBench: A Benchmark for Evaluating LLMs' Real-World Game Development Capabilities",
+      "topic": "research",
+      "item_ids": [
+        "849c7ebc91d4b05c5b4a8ac4"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-c36b3ec30cb6d892",
+      "representative_title": "GenViC: Learning to Generate, Verify, and Commit for Agentic Long Audio-Video Generation",
+      "topic": "research",
+      "item_ids": [
+        "af012df99e8de879a4c780b8"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-dc2bc79ae42cdc97",
+      "representative_title": "Self-Evolve Safely: Quantifying and Mitigating Misevolution in Multimodal Agents with Uncertainty and Intent",
+      "topic": "research",
+      "item_ids": [
+        "c23dfbf6e2a90d25b65e425c"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-52b68dc2be35f7eb",
+      "representative_title": "LinCbO for data with grades: computing the Duquenne-Guigues basis of a fuzzy formal context",
+      "topic": "research",
+      "item_ids": [
+        "15bddae8a54b7283e7652cc1"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bdca62514803f592",
+      "representative_title": "Personalization of Machine Learning Fear Predictions for Exposure Therapy",
+      "topic": "research",
+      "item_ids": [
+        "543b6e30c84fffc104b45da2"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-23d25ccff12585f5",
+      "representative_title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
+      "topic": "research",
+      "item_ids": [
+        "107746b41c44d61e08668153"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5191dc613259f326",
+      "representative_title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+      "topic": "research",
+      "item_ids": [
+        "0d8a864f526f5eb27bff773a"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f4043c8a52afa5ae",
+      "representative_title": "GSWAM: A Unified Gaussian World Action Model for Robotic Manipulation",
+      "topic": "research",
+      "item_ids": [
+        "984acb48e422ab832c6e24b8"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-591b4450773e6e51",
+      "representative_title": "Sublanguage Alignment: A Linguistically-Grounded Evaluation Method for Domain-Specific Text Generation",
+      "topic": "research",
+      "item_ids": [
+        "d4e32443b95163a660d6832a"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1a4ecb7f87ea16c9",
+      "representative_title": "Geodesic Diffusion Tensor for Estimation of the Local Riemannian Metric in Machine Learning",
+      "topic": "research",
+      "item_ids": [
+        "a3eb6647e79281524570f586"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-835edd07d95f4865",
+      "representative_title": "The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF",
+      "topic": "research",
+      "item_ids": [
+        "c2dc06ff58f4e84f429ce4b6"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5eba7fb3aa8777ee",
+      "representative_title": "Your Query Is My Key: Halving Attention Parameters via Cross-Head Cyclic Rings",
+      "topic": "research",
+      "item_ids": [
+        "e322477198287949c3423e8b"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bc4a5a298c2b69d5",
+      "representative_title": "ScientistCrew: A Multi-Agent Crew of AI Scientists That Writes, Checks, and Polishes Your Paper",
+      "topic": "research",
+      "item_ids": [
+        "d5625280e39759c9a6439225"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8f4cfbfe0cac654e",
+      "representative_title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+      "topic": "research",
+      "item_ids": [
+        "0e0c4d13ca85ba85ae085f51"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-3c9b40cc568a9d3b",
+      "representative_title": "Screenshots Are Not State: Transactional Verification and Compilation for GUI Agents",
+      "topic": "research",
+      "item_ids": [
+        "74002fd24c358eb86de3befb"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-381d3e2f95860c68",
+      "representative_title": "Where Self-Evolving Memory Systems Lose Their Gains: Failure Modes of the Evolution Loop",
+      "topic": "research",
+      "item_ids": [
+        "b0cf3a2a2ea69649b67966f0"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-331c9493a6532284",
+      "representative_title": "Pushing the Error Frontier: Recursive Self-Improvement of Long-Horizon Agents via Frontier-Aligned Self-Distillation",
+      "topic": "research",
+      "item_ids": [
+        "38ebc73222dbcda8758e7571"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-58f69cc4d9d6e5f2",
+      "representative_title": "Can RAG-Based QA Stay Neutral? Selective Amplification of Informational Bias over Politically Framed Sources",
+      "topic": "research",
+      "item_ids": [
+        "4225d8e77be35d0964bad58d"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-82adb20b897a33dc",
+      "representative_title": "The demand for frontier intelligence",
+      "topic": "harness",
+      "item_ids": [
+        "b29cd02dde08de0185ebe863"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d446cb2199231ebe",
+      "representative_title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "topic": "harness",
+      "item_ids": [
+        "cb268dfcb2ffdabc133d69ee"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2d2033999b2b345e",
+      "representative_title": "Official site update: anthropic cyber mission",
+      "topic": "harness",
+      "item_ids": [
+        "c4a1f46e5a98744a7c57fd6e"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f8d4244d4b7634fa",
+      "representative_title": "Official site update: claude corps",
+      "topic": "harness",
+      "item_ids": [
+        "72c805579f21b6e81058f27d"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1b504ff564e0304d",
+      "representative_title": "Official site update: claude design anthropic labs",
+      "topic": "harness",
+      "item_ids": [
+        "0dba0c3d7be35ac47490d63b"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f53ec3ed73875a23",
+      "representative_title": "Official site update: claude fable 5 mythos 5",
+      "topic": "harness",
+      "item_ids": [
+        "e11fcea9cd94bb207930afa4"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4aa46ee0d2cbe648",
+      "representative_title": "Official site update: claude for life sciences",
+      "topic": "harness",
+      "item_ids": [
+        "f1584024fd99c557cc16c6e8"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-668358774d4fbd70",
+      "representative_title": "Official site update: claude for nonprofits",
+      "topic": "harness",
+      "item_ids": [
+        "8de7aa6843a713359cdd950b"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2646f63b91b0cf66",
+      "representative_title": "Official site update: claude for small business",
+      "topic": "harness",
+      "item_ids": [
+        "b205cd86d4ec238df483928e"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a00e44dabb7eaf0d",
+      "representative_title": "Official site update: claude haiku 4 5",
+      "topic": "harness",
+      "item_ids": [
+        "e99bd76836c10fea04c16c30"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-05fc6c0e10216093",
+      "representative_title": "Official site update: claude opus 4 5",
+      "topic": "harness",
+      "item_ids": [
+        "57f01cae307e1cb179e12adf",
+        "6c20810f6d90adf92db32ee2",
+        "b8af8104c423c106c246cf38",
+        "5348a7d239028e9b1bf7be7a"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-fb67fbff949fbabf",
+      "representative_title": "Article Dec 2, 2026 Claude Managed Agents for Amazon Bedrock is now available in public preview Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock. Claude Managed Agents",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "306779937977416c22a44797"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ba285bb8bd38aee9",
+      "representative_title": "Article Dec 2, 2026 Run Claude on premises via AWS AI Factories Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS. Claude Platform",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "ec5f5e52f3dab25a3a455e75"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-169fc97b8739dc15",
+      "representative_title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "topic": "research",
+      "item_ids": [
+        "b63be8ae138dbd99f726b2ad"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2fca8bbe55ae19be",
+      "representative_title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "topic": "research",
+      "item_ids": [
+        "8d911eb36001a8ea18e116ea"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-eff1a8b317bc36f8",
+      "representative_title": "v1.66.0",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "4f94418cae468ce8bef6e5f5"
+      ],
+      "source_ids": [
+        "release:OpenHands/software-agent-sdk"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9cc7a2d0f61cfd25",
+      "representative_title": "Keyrings and TextOrca: a diversity-preserving, distortion-free watermark and a stronger detector, served under speculative decoding",
+      "topic": "harness",
+      "item_ids": [
+        "f428fd236726746dfb2fd509"
+      ],
+      "source_ids": [
+        "mistral-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f1dad053b022eefa",
+      "representative_title": "Content authenticity and detection tools for generative AI transparency",
+      "topic": "harness",
+      "item_ids": [
+        "6ceb81f63199a4b7e8c3fa86"
+      ],
+      "source_ids": [
+        "mistral-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8e147b2533ce5b9e",
+      "representative_title": "Joint statement on transition to post-quantum cryptography",
+      "topic": "harness",
+      "item_ids": [
+        "5bd1befd09e03063d77ca0e1"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9d256c1dcb3a980d",
+      "representative_title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "topic": "harness",
+      "item_ids": [
+        "aebbfcc22f9e39429d85af59"
+      ],
+      "source_ids": [
+        "mistral-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-085209e4e6e3c301",
+      "representative_title": "0.173.0",
+      "topic": "harness",
+      "item_ids": [
+        "b6b696f15133d869629a1c5e"
+      ],
+      "source_ids": [
+        "release:openai/codex"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ee731b56cc297b96",
+      "representative_title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "topic": "harness",
+      "item_ids": [
+        "1e64b36b869d8d72f4a236f7"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d8c388af4184c22e",
+      "representative_title": "Bringing dots to more people in ChatGPT",
+      "topic": "harness",
+      "item_ids": [
+        "02aec8b53abe4b2322f6e84c"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d539e294d170314e",
+      "representative_title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "topic": "research",
+      "item_ids": [
+        "8fe571ad384ef01f083e9297"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-887e64da3573d805",
+      "representative_title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "topic": "harness",
+      "item_ids": [
+        "29451cfad35c65c6713a33b4"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-537a8ef35258f57c",
+      "representative_title": "Momentic builds software tests that adapt as products change",
+      "topic": "harness",
+      "item_ids": [
+        "b0b0d8a03e09294cc39e6c1f"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4f7c3b3b13ddd9de",
+      "representative_title": "langgraph-cli==0.4.45",
+      "topic": "runtime",
+      "item_ids": [
+        "d65a085b508501bce24b4e06"
+      ],
+      "source_ids": [
+        "release:langchain-ai/langgraph"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2c81760c00939603",
+      "representative_title": "v0.26.2",
+      "topic": "harness",
+      "item_ids": [
+        "6a125f19dfe50e2c8c824d29"
+      ],
+      "source_ids": [
+        "release:openai/openai-agents-python"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-cee1e9770f907317",
+      "representative_title": "OpenShell v0.1.11",
+      "topic": "sandbox",
+      "item_ids": [
+        "10adbd8c8538447a15d0f980"
+      ],
+      "source_ids": [
+        "release:NVIDIA/OpenShell"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-711931d067df126c",
+      "representative_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "topic": "research",
+      "item_ids": [
+        "a65a484546ff728e74a1be1e"
+      ],
+      "source_ids": [
+        "deepmind-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2124f6090b2404ee",
+      "representative_title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "topic": "research",
+      "item_ids": [
+        "8a3a6b050a30c2ccbf1c104c"
+      ],
+      "source_ids": [
+        "deepmind-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ea27ad35b13d4003",
+      "representative_title": "OpenAI and AWS expand partnership at re:Invent",
+      "topic": "harness",
+      "item_ids": [
+        "0578a492dd719d53474689d4"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2c02f50cb7d987d5",
+      "representative_title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "topic": "research",
+      "item_ids": [
+        "4429878c784dc5cc2cd1ea66"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0da93039406d561d",
+      "representative_title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
+      "topic": "research",
+      "item_ids": [
+        "167cc122864d48b1c744ab35"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8b565bc7f2b3a2f9",
+      "representative_title": "langgraph==1.2.25",
+      "topic": "runtime",
+      "item_ids": [
+        "081351c8dbc95ac6515f31d0"
+      ],
+      "source_ids": [
+        "release:langchain-ai/langgraph"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-baeff8bd8c803785",
+      "representative_title": "Voxtral Transcribe 3: Under the hood.",
+      "topic": "harness",
+      "item_ids": [
+        "f4a660aad11ca908181d1a60"
+      ],
+      "source_ids": [
+        "mistral-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ffc4b04a11e6aa17",
+      "representative_title": "Introducing Claude Duet A research preview is available by waitlist today, starting with US Pro, Max, and Ultra subscribers.",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "f5220dab8f55b741ff6e0de2"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9a8bd25c515f91d1",
+      "representative_title": "The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "95a2094aeeaf3ba5e299ad93"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b9683050ee19118f",
+      "representative_title": "Article Nov 30, 2026 Claude projects are now in beta on Team and Enterprise plans Start one conversation, and Claude runs the work in parallel threads.",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "88026d3ebe922f0116c9fbe8"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-eec34c057a0488e5",
+      "representative_title": "Article Nov 30, 2026 Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyb",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "6e076465e98516ffa08a7e3d"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1ed0e8c2238e028a",
+      "representative_title": "Article Nov 12, 2026 Operate Claude Managed Agents inside your security perimeter Introducing self-hosted Claude Managed Agents. Now you can run agents in your own environment, whether that’s in your own cloud or on-premise. You host the agents, cred",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "c3d1bbdfab443c53739439f2"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4b5eaa22d6aa3944",
+      "representative_title": "Article Nov 12, 2026 Introducing Claude for Manufacturing A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "bc121fc85136463b8bfd272d"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-78ba5d95e7b7bb46",
+      "representative_title": "State of Open Source on Hugging Face: Fall 2026",
+      "topic": "research",
+      "item_ids": [
+        "10d2162787d225ebcdd5949b"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    }
+  ],
+  "usage_note": "Unverified candidates: verify first-party evidence, actual event time and independent sources before any trend/claim update."
+}

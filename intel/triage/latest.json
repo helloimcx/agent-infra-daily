@@ -1,31 +1,30 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-02T17:45:06+00:00",
-  "snapshot_generated_at": "2026-12-02T17:44:57+00:00",
-  "beijing_date": "2026-12-03",
+  "generated_at": "2026-12-03T21:43:15+00:00",
+  "snapshot_generated_at": "2026-12-03T21:43:08+00:00",
+  "beijing_date": "2026-12-04",
   "kind": "unverified_editorial_review_queue",
-  "count": 29,
-  "eligible_item_count": 80,
+  "count": 27,
+  "eligible_item_count": 84,
   "topic_distribution": {
-    "cloud-agent": 8,
+    "cloud-agent": 6,
     "harness": 9,
     "research": 9,
     "runtime": 2,
     "sandbox": 1
   },
   "source_distribution": {
-    "anthropic-site": 1,
+    "anthropic-site": 2,
     "arxiv-cs-ai": 5,
-    "aws-ml": 1,
     "claude-announcements": 5,
     "deepmind-blog": 2,
     "huggingface-blog": 2,
     "openai-news": 5,
     "release:NVIDIA/OpenShell": 1,
-    "release:OpenHands/software-agent-sdk": 2,
+    "release:OpenHands/software-agent-sdk": 1,
+    "release:google/adk-python": 1,
     "release:langchain-ai/langgraph": 2,
-    "release:openai/codex": 1,
-    "release:openai/openai-agents-python": 2
+    "release:openai/codex": 1
   },
   "items": [
     {
@@ -47,15 +46,69 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0578a492dd719d53474689d4",
-      "candidate_id": "ec-0578a492dd719d53",
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "item_id": "1e64b36b869d8d72f4a236f7",
+      "candidate_id": "ec-1e64b36b869d8d72",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-01T16:30:00+00:00",
+      "claimed_published_at": "2026-12-02T01:05:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "29451cfad35c65c6713a33b4",
+      "candidate_id": "ec-29451cfad35c65c6",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+      "url": "https://openai.com/business/customer-stories/godaddy",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-02T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "3e66faa090f5761e701ab1de",
+      "candidate_id": "ec-3e66faa090f5761e",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-03T08:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "4cb875fa8c036c79f5f03afb",
+      "candidate_id": "ec-4cb875fa8c036c79",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-03T14:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -74,11 +127,11 @@
       "topic": "research",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-01T16:58:29+00:00",
-      "review_order_score": 8,
+      "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -92,60 +145,6 @@
       "topic": "research",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-01T17:01:46+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "a435f3dde9cf1dba2e55951e",
-      "candidate_id": "ec-a435f3dde9cf1dba",
-      "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-      "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-11-30T00:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "c342853d324ffd162b14ad2e",
-      "candidate_id": "ec-c342853d324ffd16",
-      "title": "Netomi unlocks the agentic web for the enterprise",
-      "url": "https://openai.com/business/customer-stories/netomi-2026",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-11-30T08:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "ed36a6f663ddfbb00cf66c5e",
-      "candidate_id": "ec-ed36a6f663ddfbb0",
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-11-30T00:00:00+00:00",
       "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -173,6 +172,24 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "2b43126f3da26b225f4a9314",
+      "candidate_id": "ec-2b43126f3da26b22",
+      "title": "v2.16.0",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.16.0",
+      "source_id": "release:google/adk-python",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-03T19:30:36+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "b6b696f15133d869629a1c5e",
       "candidate_id": "ec-b6b696f15133d869",
       "title": "0.173.0",
@@ -186,114 +203,6 @@
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "6a125f19dfe50e2c8c824d29",
-      "candidate_id": "ec-6a125f19dfe50e2c",
-      "title": "v0.26.2",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.2",
-      "source_id": "release:openai/openai-agents-python",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-01T18:40:44+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "b9f9e32e694d9a37f7c2a1d5",
-      "candidate_id": "ec-b9f9e32e694d9a37",
-      "title": "v0.26.1",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.26.1",
-      "source_id": "release:openai/openai-agents-python",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-30T18:53:08+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "081351c8dbc95ac6515f31d0",
-      "candidate_id": "ec-081351c8dbc95ac6",
-      "title": "langgraph==1.2.25",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-01T15:43:20+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "d65a085b508501bce24b4e06",
-      "candidate_id": "ec-d65a085b508501bc",
-      "title": "langgraph-cli==0.4.45",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-01T20:56:52+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "10adbd8c8538447a15d0f980",
-      "candidate_id": "ec-10adbd8c8538447a",
-      "title": "OpenShell v0.1.11",
-      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.11",
-      "source_id": "release:NVIDIA/OpenShell",
-      "source_kind": "github_release",
-      "topic": "sandbox",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-01T17:25:54+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "e3b34c50ac1a4b34e15e1025",
-      "candidate_id": "ec-e3b34c50ac1a4b34",
-      "title": "Navigating EU AI Act requirements for LLM fine-tuning on Amazon SageMaker AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/navigating-eu-ai-act-requirements-for-llm-fine-tuning-on-amazon-sagemaker-ai",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-30T18:55:54+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
         "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
@@ -353,6 +262,24 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "9434292048106a1c3b9a9bc9",
+      "candidate_id": "ec-9434292048106a1c",
+      "title": "Article Nov 17, 2026 Linked billing on the Claude Platform Claude Platform",
+      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "95a2094aeeaf3ba5e299ad93",
       "candidate_id": "ec-95a2094aeeaf3ba5",
       "title": "The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.",
@@ -367,42 +294,6 @@
         "source_catalog_priority:P0",
         "discovery_only_no_verified_publication_time",
         "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "bc121fc85136463b8bfd272d",
-      "candidate_id": "ec-bc121fc85136463b",
-      "title": "Article Nov 12, 2026 Introducing Claude for Manufacturing A new plugin with 17 skills and four connectors helps manufacturers draft quotes, quality reports, and supplier requests from the systems they already run.",
-      "url": "https://claude.com/resources/articles/claude-for-manufacturing",
-      "source_id": "claude-announcements",
-      "source_kind": "official_listing",
-      "topic": "cloud-agent",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "0287a5d68672c579e19eb538",
-      "candidate_id": "ec-0287a5d68672c579",
-      "title": "v1.65.0",
-      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.65.0",
-      "source_id": "release:OpenHands/software-agent-sdk",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-11-29T20:07:54+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -425,15 +316,33 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "166fd30e0710706ac05ac932",
-      "candidate_id": "ec-166fd30e0710706a",
-      "title": "Adapting Graph Construction with Learned Matrices for Cross-Modal Vector Search",
-      "url": "https://arxiv.org/abs/2611.40712",
+      "item_id": "2bd8707fdab8226a9f675f85",
+      "candidate_id": "ec-2bd8707fdab8226a",
+      "title": "Official site update: cyber verification program",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "0841f6c74bbbac4ee321482e",
+      "candidate_id": "ec-0841f6c74bbbac4e",
+      "title": "Learning Depression Interviewing through Virtual Patient Interaction",
+      "url": "https://arxiv.org/abs/2612.01102",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T05:00:00+00:00",
+      "claimed_published_at": "2026-12-03T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -443,15 +352,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "183f397d621d015c6dfa5e45",
-      "candidate_id": "ec-183f397d621d015c",
-      "title": "Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation",
-      "url": "https://arxiv.org/abs/2611.41084",
+      "item_id": "0d8a864f526f5eb27bff773a",
+      "candidate_id": "ec-0d8a864f526f5eb2",
+      "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
+      "url": "https://arxiv.org/abs/2612.00952",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T05:00:00+00:00",
+      "claimed_published_at": "2026-12-03T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -461,15 +370,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "3a3f2e2deb8b05ddfc15661e",
-      "candidate_id": "ec-3a3f2e2deb8b05dd",
-      "title": "Pruned or Rewritten? Tracing Declarations Across Three Versions of a 17-Million-Line Lean Proof of the Riemann Hypothesis, Based on Eduinformatics",
-      "url": "https://arxiv.org/abs/2611.38669",
+      "item_id": "0e0c4d13ca85ba85ae085f51",
+      "candidate_id": "ec-0e0c4d13ca85ba85",
+      "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
+      "url": "https://arxiv.org/abs/2611.39561",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T05:00:00+00:00",
+      "claimed_published_at": "2026-12-03T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -479,15 +388,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "3ff54ab39208d391c8c4bbcb",
-      "candidate_id": "ec-3ff54ab39208d391",
-      "title": "Chemical Substructure Representations for Hierarchical Learning in Metal-Organic Frameworks",
-      "url": "https://arxiv.org/abs/2611.38905",
+      "item_id": "107746b41c44d61e08668153",
+      "candidate_id": "ec-107746b41c44d61e",
+      "title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
+      "url": "https://arxiv.org/abs/2612.00847",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T05:00:00+00:00",
+      "claimed_published_at": "2026-12-03T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -497,15 +406,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "4b6a8f23e165d4ca12e85739",
-      "candidate_id": "ec-4b6a8f23e165d4ca",
-      "title": "OPAL: Optimizing Proofs at Library Scale via Metric-Driven Coding Agents",
-      "url": "https://arxiv.org/abs/2611.40707",
+      "item_id": "15bddae8a54b7283e7652cc1",
+      "candidate_id": "ec-15bddae8a54b7283",
+      "title": "LinCbO for data with grades: computing the Duquenne-Guigues basis of a fuzzy formal context",
+      "url": "https://arxiv.org/abs/2612.00014",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T05:00:00+00:00",
+      "claimed_published_at": "2026-12-03T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -515,15 +424,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "10d2162787d225ebcdd5949b",
-      "candidate_id": "ec-10d2162787d225eb",
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "item_id": "8d911eb36001a8ea18e116ea",
+      "candidate_id": "ec-8d911eb36001a8ea",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
       "source_id": "huggingface-blog",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-11-30T22:15:02+00:00",
+      "claimed_published_at": "2026-12-02T15:06:47+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -533,20 +442,74 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "167cc122864d48b1c744ab35",
-      "candidate_id": "ec-167cc122864d48b1",
-      "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-      "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+      "item_id": "8fe571ad384ef01f083e9297",
+      "candidate_id": "ec-8fe571ad384ef01f",
+      "title": "Voice Code Bench joins the Open ASR Leaderboard",
+      "url": "https://huggingface.co/blog/voice-code-bench",
       "source_id": "huggingface-blog",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-01T15:50:26+00:00",
+      "claimed_published_at": "2026-12-02T00:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
         "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "081351c8dbc95ac6515f31d0",
+      "candidate_id": "ec-081351c8dbc95ac6",
+      "title": "langgraph==1.2.25",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-01T15:43:20+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "d65a085b508501bce24b4e06",
+      "candidate_id": "ec-d65a085b508501bc",
+      "title": "langgraph-cli==0.4.45",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-01T20:56:52+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "10adbd8c8538447a15d0f980",
+      "candidate_id": "ec-10adbd8c8538447a",
+      "title": "OpenShell v0.1.11",
+      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.11",
+      "source_id": "release:NVIDIA/OpenShell",
+      "source_kind": "github_release",
+      "topic": "sandbox",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-01T17:25:54+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
