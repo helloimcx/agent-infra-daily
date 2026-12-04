@@ -1,13 +1,13 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T21:43:15+00:00",
-  "snapshot_generated_at": "2026-12-03T21:43:08+00:00",
+  "generated_at": "2026-12-04T11:11:40+00:00",
+  "snapshot_generated_at": "2026-12-04T11:11:32+00:00",
   "beijing_date": "2026-12-04",
   "kind": "unverified_editorial_review_queue",
-  "count": 27,
-  "eligible_item_count": 84,
+  "count": 25,
+  "eligible_item_count": 80,
   "topic_distribution": {
-    "cloud-agent": 6,
+    "cloud-agent": 4,
     "harness": 9,
     "research": 9,
     "runtime": 2,
@@ -16,7 +16,7 @@
   "source_distribution": {
     "anthropic-site": 2,
     "arxiv-cs-ai": 5,
-    "claude-announcements": 5,
+    "claude-announcements": 3,
     "deepmind-blog": 2,
     "huggingface-blog": 2,
     "openai-news": 5,
@@ -27,60 +27,6 @@
     "release:openai/codex": 1
   },
   "items": [
-    {
-      "item_id": "02aec8b53abe4b2322f6e84c",
-      "candidate_id": "ec-02aec8b53abe4b23",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-02T00:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "1e64b36b869d8d72f4a236f7",
-      "candidate_id": "ec-1e64b36b869d8d72",
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-02T01:05:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "29451cfad35c65c6713a33b4",
-      "candidate_id": "ec-29451cfad35c65c6",
-      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
-      "url": "https://openai.com/business/customer-stories/godaddy",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-02T00:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
     {
       "item_id": "3e66faa090f5761e701ab1de",
       "candidate_id": "ec-3e66faa090f5761e",
@@ -109,6 +55,60 @@
       "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-03T14:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "945434b71ed25cba06492454",
+      "candidate_id": "ec-945434b71ed25cba",
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-03T12:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b29cd02dde08de0185ebe863",
+      "candidate_id": "ec-b29cd02dde08de01",
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-02T20:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "cb268dfcb2ffdabc133d69ee",
+      "candidate_id": "ec-cb268dfcb2ffdabc",
+      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+      "url": "https://openai.com/business/customer-stories/leave-a-nest",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-02T20:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -190,15 +190,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "b6b696f15133d869629a1c5e",
-      "candidate_id": "ec-b6b696f15133d869",
-      "title": "0.173.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.173.0",
+      "item_id": "50a7e58e4243709680afd3e5",
+      "candidate_id": "ec-50a7e58e42437096",
+      "title": "0.174.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
       "source_id": "release:openai/codex",
       "source_kind": "github_release",
       "topic": "harness",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T02:16:28+00:00",
+      "claimed_published_at": "2026-12-04T02:05:06+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -212,42 +212,6 @@
       "candidate_id": "ec-306779937977416c",
       "title": "Article Dec 2, 2026 Claude Managed Agents for Amazon Bedrock is now available in public preview Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock. Claude Managed Agents",
       "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-      "source_id": "claude-announcements",
-      "source_kind": "official_listing",
-      "topic": "cloud-agent",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "6e076465e98516ffa08a7e3d",
-      "candidate_id": "ec-6e076465e98516ff",
-      "title": "Article Nov 30, 2026 Verified U.S. public sector cyber defenders can now find and fix hidden vulnerabilities with Claude Mythos in AWS GovCloud Verified U.S. public sector security teams can now use Claude Mythos 5.2, Opus 5.5, and Sonnet 5.5 for cyb",
-      "url": "https://claude.com/resources/articles/claude-mythos-5-2-in-aws-govcloud",
-      "source_id": "claude-announcements",
-      "source_kind": "official_listing",
-      "topic": "cloud-agent",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "88026d3ebe922f0116c9fbe8",
-      "candidate_id": "ec-88026d3ebe922f01",
-      "title": "Article Nov 30, 2026 Claude projects are now in beta on Team and Enterprise plans Start one conversation, and Claude runs the work in parallel threads.",
-      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
       "source_id": "claude-announcements",
       "source_kind": "official_listing",
       "topic": "cloud-agent",
@@ -280,10 +244,10 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "95a2094aeeaf3ba5e299ad93",
-      "candidate_id": "ec-95a2094aeeaf3ba5",
-      "title": "The AI-native SDLC playbook How to transform your software development lifecycle with AI—stage by stage.",
-      "url": "https://claude.com/resources/articles/the-ai-native-sdlc-playbook",
+      "item_id": "ec5f5e52f3dab25a3a455e75",
+      "candidate_id": "ec-ec5f5e52f3dab25a",
+      "title": "Article Dec 2, 2026 Run Claude on premises via AWS AI Factories Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS. Claude Platform",
+      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
       "source_id": "claude-announcements",
       "source_kind": "official_listing",
       "topic": "cloud-agent",
@@ -334,15 +298,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0841f6c74bbbac4ee321482e",
-      "candidate_id": "ec-0841f6c74bbbac4e",
-      "title": "Learning Depression Interviewing through Virtual Patient Interaction",
-      "url": "https://arxiv.org/abs/2612.01102",
+      "item_id": "0b3a846de0b6f819a7fa4535",
+      "candidate_id": "ec-0b3a846de0b6f819",
+      "title": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
+      "url": "https://arxiv.org/abs/2606.11105",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-03T05:00:00+00:00",
+      "claimed_published_at": "2026-12-04T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -352,15 +316,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0d8a864f526f5eb27bff773a",
-      "candidate_id": "ec-0d8a864f526f5eb2",
-      "title": "AID-CIF: An AI-Enhanced Dynamic Curriculum Integration Framework for Agent-Mediated Education",
-      "url": "https://arxiv.org/abs/2612.00952",
+      "item_id": "27a94ae3e04dac3678ead9ac",
+      "candidate_id": "ec-27a94ae3e04dac36",
+      "title": "What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models",
+      "url": "https://arxiv.org/abs/2605.02038",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-03T05:00:00+00:00",
+      "claimed_published_at": "2026-12-04T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -370,15 +334,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0e0c4d13ca85ba85ae085f51",
-      "candidate_id": "ec-0e0c4d13ca85ba85",
-      "title": "PaperAnchor: Trust the Writing Agent, Recompute Its Numbers",
-      "url": "https://arxiv.org/abs/2611.39561",
+      "item_id": "27d5fc407b0510b48626dde1",
+      "candidate_id": "ec-27d5fc407b0510b4",
+      "title": "Flip Graphs in Higher Dimensions: Searching for One-Step Multiplication Algorithms",
+      "url": "https://arxiv.org/abs/2612.03901",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-03T05:00:00+00:00",
+      "claimed_published_at": "2026-12-04T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -388,15 +352,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "107746b41c44d61e08668153",
-      "candidate_id": "ec-107746b41c44d61e",
-      "title": "Weaker Press Freedom, Not AI Readiness, Is Associated With Higher Use of AI Chatbots for News",
-      "url": "https://arxiv.org/abs/2612.00847",
+      "item_id": "2a94205eb176f02ef59ae927",
+      "candidate_id": "ec-2a94205eb176f02e",
+      "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+      "url": "https://arxiv.org/abs/2612.03472",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-03T05:00:00+00:00",
+      "claimed_published_at": "2026-12-04T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -406,15 +370,33 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "15bddae8a54b7283e7652cc1",
-      "candidate_id": "ec-15bddae8a54b7283",
-      "title": "LinCbO for data with grades: computing the Duquenne-Guigues basis of a fuzzy formal context",
-      "url": "https://arxiv.org/abs/2612.00014",
+      "item_id": "45f4c4639fb83a83a31b5635",
+      "candidate_id": "ec-45f4c4639fb83a83",
+      "title": "AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images",
+      "url": "https://arxiv.org/abs/2610.06643",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-03T05:00:00+00:00",
+      "claimed_published_at": "2026-12-04T05:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "5eca8860eaebf67e99754b5d",
+      "candidate_id": "ec-5eca8860eaebf67e",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-04T00:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -433,24 +415,6 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-02T15:06:47+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "8fe571ad384ef01f083e9297",
-      "candidate_id": "ec-8fe571ad384ef01f",
-      "title": "Voice Code Bench joins the Open ASR Leaderboard",
-      "url": "https://huggingface.co/blog/voice-code-bench",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T00:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
