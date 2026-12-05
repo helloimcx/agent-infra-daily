@@ -1,29 +1,25 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-04T11:11:40+00:00",
-  "snapshot_generated_at": "2026-12-04T11:11:32+00:00",
-  "beijing_date": "2026-12-04",
+  "generated_at": "2026-12-05T03:44:54+00:00",
+  "snapshot_generated_at": "2026-12-05T03:44:47+00:00",
+  "beijing_date": "2026-12-05",
   "kind": "unverified_editorial_review_queue",
-  "count": 25,
-  "eligible_item_count": 80,
+  "count": 23,
+  "eligible_item_count": 68,
   "topic_distribution": {
-    "cloud-agent": 4,
+    "cloud-agent": 5,
     "harness": 9,
-    "research": 9,
-    "runtime": 2,
-    "sandbox": 1
+    "research": 9
   },
   "source_distribution": {
     "anthropic-site": 2,
     "arxiv-cs-ai": 5,
+    "aws-ml": 1,
     "claude-announcements": 3,
-    "deepmind-blog": 2,
-    "huggingface-blog": 2,
+    "huggingface-blog": 4,
     "openai-news": 5,
-    "release:NVIDIA/OpenShell": 1,
     "release:OpenHands/software-agent-sdk": 1,
     "release:google/adk-python": 1,
-    "release:langchain-ai/langgraph": 2,
     "release:openai/codex": 1
   },
   "items": [
@@ -64,6 +60,24 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "7dd96501f27b5a89d487bc23",
+      "candidate_id": "ec-7dd96501f27b5a89",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-04T16:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "945434b71ed25cba06492454",
       "candidate_id": "ec-945434b71ed25cba",
       "title": "How we measure alignment",
@@ -82,91 +96,19 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "b29cd02dde08de0185ebe863",
-      "candidate_id": "ec-b29cd02dde08de01",
-      "title": "The demand for frontier intelligence",
-      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "item_id": "d5586bff1aad9fb6a4c5d0d1",
+      "candidate_id": "ec-d5586bff1aad9fb6",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-02T20:00:00+00:00",
+      "claimed_published_at": "2026-12-04T00:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "cb268dfcb2ffdabc133d69ee",
-      "candidate_id": "ec-cb268dfcb2ffdabc",
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "url": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-02T20:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "8a3a6b050a30c2ccbf1c104c",
-      "candidate_id": "ec-8a3a6b050a30c2cc",
-      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity",
-      "source_id": "deepmind-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-01T16:58:29+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "a65a484546ff728e74a1be1e",
-      "candidate_id": "ec-a65a484546ff728e",
-      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research",
-      "source_id": "deepmind-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-01T17:01:46+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4f94418cae468ce8bef6e5f5",
-      "candidate_id": "ec-4f94418cae468ce8",
-      "title": "v1.66.0",
-      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.66.0",
-      "source_id": "release:OpenHands/software-agent-sdk",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T14:39:47+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
         "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
@@ -203,6 +145,24 @@
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "3f26aeedf307d65bc673b271",
+      "candidate_id": "ec-3f26aeedf307d65b",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-04T15:47:36+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
         "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
@@ -258,6 +218,24 @@
         "source_catalog_priority:P0",
         "discovery_only_no_verified_publication_time",
         "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "4f94418cae468ce8bef6e5f5",
+      "candidate_id": "ec-4f94418cae468ce8",
+      "title": "v1.66.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.66.0",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-02T14:39:47+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -388,6 +366,24 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "4d233fcb8e8623e42c81533a",
+      "candidate_id": "ec-4d233fcb8e8623e4",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-04T15:30:06+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "5eca8860eaebf67e99754b5d",
       "candidate_id": "ec-5eca8860eaebf67e",
       "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
@@ -406,15 +402,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "8d911eb36001a8ea18e116ea",
-      "candidate_id": "ec-8d911eb36001a8ea",
-      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-      "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "item_id": "c86dc9c84cf7f4909bc18a79",
+      "candidate_id": "ec-c86dc9c84cf7f490",
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
       "source_id": "huggingface-blog",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T15:06:47+00:00",
+      "claimed_published_at": "2026-12-03T15:55:32+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -424,56 +420,20 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "081351c8dbc95ac6515f31d0",
-      "candidate_id": "ec-081351c8dbc95ac6",
-      "title": "langgraph==1.2.25",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.2.25",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
+      "item_id": "cbe7fe7c43bf2c4248c737e9",
+      "candidate_id": "ec-cbe7fe7c43bf2c42",
+      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-01T15:43:20+00:00",
+      "claimed_published_at": "2026-12-03T05:01:31+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "d65a085b508501bce24b4e06",
-      "candidate_id": "ec-d65a085b508501bc",
-      "title": "langgraph-cli==0.4.45",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.4.45",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-01T20:56:52+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "10adbd8c8538447a15d0f980",
-      "candidate_id": "ec-10adbd8c8538447a",
-      "title": "OpenShell v0.1.11",
-      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.11",
-      "source_id": "release:NVIDIA/OpenShell",
-      "source_kind": "github_release",
-      "topic": "sandbox",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-01T17:25:54+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
