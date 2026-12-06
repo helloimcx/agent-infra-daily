@@ -1,56 +1,35 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T03:44:54+00:00",
-  "snapshot_generated_at": "2026-12-05T03:44:47+00:00",
-  "beijing_date": "2026-12-05",
+  "generated_at": "2026-12-06T03:24:17+00:00",
+  "snapshot_generated_at": "2026-12-06T03:24:11+00:00",
+  "beijing_date": "2026-12-06",
   "kind": "unverified_editorial_review_queue",
-  "count": 23,
-  "eligible_item_count": 68,
+  "count": 20,
+  "eligible_item_count": 49,
   "topic_distribution": {
-    "cloud-agent": 5,
+    "cloud-agent": 2,
     "harness": 9,
     "research": 9
   },
   "source_distribution": {
-    "anthropic-site": 2,
+    "anthropic-site": 4,
     "arxiv-cs-ai": 5,
     "aws-ml": 1,
-    "claude-announcements": 3,
+    "claude-announcements": 1,
     "huggingface-blog": 4,
-    "openai-news": 5,
-    "release:OpenHands/software-agent-sdk": 1,
-    "release:google/adk-python": 1,
-    "release:openai/codex": 1
+    "openai-news": 5
   },
   "items": [
     {
-      "item_id": "3e66faa090f5761e701ab1de",
-      "candidate_id": "ec-3e66faa090f5761e",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "item_id": "4f74d0be62886077cb1d8596",
+      "candidate_id": "ec-4f74d0be62886077",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-03T08:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4cb875fa8c036c79f5f03afb",
-      "candidate_id": "ec-4cb875fa8c036c79",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-03T14:00:00+00:00",
+      "claimed_published_at": "2026-12-05T09:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -78,6 +57,42 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "3e66faa090f5761e701ab1de",
+      "candidate_id": "ec-3e66faa090f5761e",
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-03T08:00:00+00:00",
+      "review_order_score": 7,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "4cb875fa8c036c79f5f03afb",
+      "candidate_id": "ec-4cb875fa8c036c79",
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-03T14:00:00+00:00",
+      "review_order_score": 7,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "945434b71ed25cba06492454",
       "candidate_id": "ec-945434b71ed25cba",
       "title": "How we measure alignment",
@@ -87,65 +102,11 @@
       "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-03T12:00:00+00:00",
-      "review_order_score": 8,
+      "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "d5586bff1aad9fb6a4c5d0d1",
-      "candidate_id": "ec-d5586bff1aad9fb6",
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-04T00:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "2b43126f3da26b225f4a9314",
-      "candidate_id": "ec-2b43126f3da26b22",
-      "title": "v2.16.0",
-      "url": "https://github.com/google/adk-python/releases/tag/v2.16.0",
-      "source_id": "release:google/adk-python",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-03T19:30:36+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "50a7e58e4243709680afd3e5",
-      "candidate_id": "ec-50a7e58e42437096",
-      "title": "0.174.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.174.0",
-      "source_id": "release:openai/codex",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T02:05:06+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -168,24 +129,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "306779937977416c22a44797",
-      "candidate_id": "ec-306779937977416c",
-      "title": "Article Dec 2, 2026 Claude Managed Agents for Amazon Bedrock is now available in public preview Build and deploy agents with Claude under the AWS governance controls you already use on Bedrock. Claude Managed Agents",
-      "url": "https://claude.com/resources/articles/claude-managed-agents-for-amazon-bedrock",
-      "source_id": "claude-announcements",
-      "source_kind": "official_listing",
-      "topic": "cloud-agent",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "9434292048106a1c3b9a9bc9",
       "candidate_id": "ec-9434292048106a1c",
       "title": "Article Nov 17, 2026 Linked billing on the Claude Platform Claude Platform",
@@ -204,46 +147,10 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "ec5f5e52f3dab25a3a455e75",
-      "candidate_id": "ec-ec5f5e52f3dab25a",
-      "title": "Article Dec 2, 2026 Run Claude on premises via AWS AI Factories Access Claude’s family of models in your own data center, on infrastructure built and operated by AWS. Claude Platform",
-      "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories",
-      "source_id": "claude-announcements",
-      "source_kind": "official_listing",
-      "topic": "cloud-agent",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4f94418cae468ce8bef6e5f5",
-      "candidate_id": "ec-4f94418cae468ce8",
-      "title": "v1.66.0",
-      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.66.0",
-      "source_id": "release:OpenHands/software-agent-sdk",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-02T14:39:47+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "0dba0c3d7be35ac47490d63b",
-      "candidate_id": "ec-0dba0c3d7be35ac4",
-      "title": "Official site update: claude design anthropic labs",
-      "url": "https://www.anthropic.com/news/claude-design-anthropic-labs",
+      "item_id": "2bd8707fdab8226a9f675f85",
+      "candidate_id": "ec-2bd8707fdab8226a",
+      "title": "Official site update: cyber verification program",
+      "url": "https://www.anthropic.com/news/cyber-verification-program",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -258,10 +165,46 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "2bd8707fdab8226a9f675f85",
-      "candidate_id": "ec-2bd8707fdab8226a",
-      "title": "Official site update: cyber verification program",
-      "url": "https://www.anthropic.com/news/cyber-verification-program",
+      "item_id": "4dc1b7a8c0508de0bbdad860",
+      "candidate_id": "ec-4dc1b7a8c0508de0",
+      "title": "Official site update: joint statement cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "642c054c7600c4bdd7bc9f48",
+      "candidate_id": "ec-642c054c7600c4bd",
+      "title": "Official site update: honeytokens",
+      "url": "https://www.anthropic.com/research/honeytokens",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "8010028bca7526e409d8b66c",
+      "candidate_id": "ec-8010028bca7526e4",
+      "title": "Official site update: wellbeing ai use",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -393,11 +336,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-04T00:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -411,11 +354,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-03T15:55:32+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -429,11 +372,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-03T05:01:31+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
