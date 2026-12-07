@@ -1,23 +1,22 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T03:24:17+00:00",
-  "snapshot_generated_at": "2026-12-06T03:24:11+00:00",
-  "beijing_date": "2026-12-06",
+  "generated_at": "2026-12-07T03:43:57+00:00",
+  "snapshot_generated_at": "2026-12-07T03:43:50+00:00",
+  "beijing_date": "2026-12-07",
   "kind": "unverified_editorial_review_queue",
-  "count": 20,
-  "eligible_item_count": 49,
+  "count": 12,
+  "eligible_item_count": 27,
   "topic_distribution": {
-    "cloud-agent": 2,
-    "harness": 9,
-    "research": 9
+    "cloud-agent": 1,
+    "harness": 5,
+    "research": 6
   },
   "source_distribution": {
-    "anthropic-site": 4,
+    "anthropic-site": 3,
     "arxiv-cs-ai": 5,
     "aws-ml": 1,
-    "claude-announcements": 1,
-    "huggingface-blog": 4,
-    "openai-news": 5
+    "huggingface-blog": 1,
+    "openai-news": 2
   },
   "items": [
     {
@@ -48,119 +47,11 @@
       "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-04T16:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "3e66faa090f5761e701ab1de",
-      "candidate_id": "ec-3e66faa090f5761e",
-      "title": "Pillsbury is rethinking access to its collective legal knowledge",
-      "url": "https://openai.com/business/customer-stories/pillsbury",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-03T08:00:00+00:00",
       "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
         "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4cb875fa8c036c79f5f03afb",
-      "candidate_id": "ec-4cb875fa8c036c79",
-      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-      "url": "https://openai.com/business/customer-stories/intuit",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-03T14:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "945434b71ed25cba06492454",
-      "candidate_id": "ec-945434b71ed25cba",
-      "title": "How we measure alignment",
-      "url": "https://openai.com/index/how-we-measure-alignment",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-03T12:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "3f26aeedf307d65bc673b271",
-      "candidate_id": "ec-3f26aeedf307d65b",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T15:47:36+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "9434292048106a1c3b9a9bc9",
-      "candidate_id": "ec-9434292048106a1c",
-      "title": "Article Nov 17, 2026 Linked billing on the Claude Platform Claude Platform",
-      "url": "https://claude.com/resources/articles/linked-billing-on-claude-platform",
-      "source_id": "claude-announcements",
-      "source_kind": "official_listing",
-      "topic": "cloud-agent",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "2bd8707fdab8226a9f675f85",
-      "candidate_id": "ec-2bd8707fdab8226a",
-      "title": "Official site update: cyber verification program",
-      "url": "https://www.anthropic.com/news/cyber-verification-program",
-      "source_id": "anthropic-site",
-      "source_kind": "official_sitemap",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -183,10 +74,10 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "642c054c7600c4bdd7bc9f48",
-      "candidate_id": "ec-642c054c7600c4bd",
-      "title": "Official site update: honeytokens",
-      "url": "https://www.anthropic.com/research/honeytokens",
+      "item_id": "a01aee818330be8c2154fe8f",
+      "candidate_id": "ec-a01aee818330be8c",
+      "title": "Official site update: measuring capabilities pacing frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -201,10 +92,10 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "8010028bca7526e409d8b66c",
-      "candidate_id": "ec-8010028bca7526e4",
-      "title": "Official site update: wellbeing ai use",
-      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "item_id": "a577f205a73beafce77aadea",
+      "candidate_id": "ec-a577f205a73beafc",
+      "title": "Official site update: claude science ai workbench",
+      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -215,6 +106,24 @@
         "source_catalog_priority:P0",
         "discovery_only_no_verified_publication_time",
         "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "3f26aeedf307d65bc673b271",
+      "candidate_id": "ec-3f26aeedf307d65b",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-04T15:47:36+00:00",
+      "review_order_score": 4,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -228,11 +137,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -246,11 +155,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -264,11 +173,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -282,11 +191,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -300,11 +209,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -318,60 +227,6 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-04T15:30:06+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "5eca8860eaebf67e99754b5d",
-      "candidate_id": "ec-5eca8860eaebf67e",
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T00:00:00+00:00",
-      "review_order_score": 4,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "c86dc9c84cf7f4909bc18a79",
-      "candidate_id": "ec-c86dc9c84cf7f490",
-      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-03T15:55:32+00:00",
-      "review_order_score": 4,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "cbe7fe7c43bf2c4248c737e9",
-      "candidate_id": "ec-cbe7fe7c43bf2c42",
-      "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
-      "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-03T05:01:31+00:00",
       "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",

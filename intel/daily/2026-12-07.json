@@ -1,0 +1,769 @@
+{
+  "schema_version": "1.0",
+  "beijing_date": "2026-12-07",
+  "generated_at": "2026-12-07T03:43:50+00:00",
+  "lookback_hours": 72,
+  "status": "ok",
+  "source_checks": {
+    "ok": [
+      {
+        "id": "aws-ml",
+        "entries": 20
+      },
+      {
+        "id": "openai-news",
+        "entries": 1447
+      },
+      {
+        "id": "deepmind-blog",
+        "entries": 100
+      },
+      {
+        "id": "google-ai",
+        "entries": 20
+      },
+      {
+        "id": "release:openai/codex",
+        "entries": 0
+      },
+      {
+        "id": "release:langchain-ai/langgraph",
+        "entries": 10
+      },
+      {
+        "id": "release:openai/openai-agents-python",
+        "entries": 4
+      },
+      {
+        "id": "release:google/adk-python",
+        "entries": 10
+      },
+      {
+        "id": "release:OpenHands/software-agent-sdk",
+        "entries": 10
+      },
+      {
+        "id": "release:NVIDIA/OpenShell",
+        "entries": 9
+      },
+      {
+        "id": "release:anthropics/sandbox-runtime",
+        "entries": 10
+      },
+      {
+        "id": "release:langchain-ai/open-swe",
+        "entries": 0
+      },
+      {
+        "id": "release:modelcontextprotocol/specification",
+        "entries": 7
+      },
+      {
+        "id": "release:a2aproject/A2A",
+        "entries": 10
+      },
+      {
+        "id": "anthropic-site",
+        "entries": 52
+      },
+      {
+        "id": "claude-announcements",
+        "entries": 11
+      }
+    ],
+    "not_modified": [
+      "huggingface-blog",
+      "arxiv-cs-ai",
+      "mistral-news"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "item_count": 27,
+  "items": [
+    {
+      "id": "4dc1b7a8c0508de0bbdad860",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: joint statement cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published_at": null,
+      "first_discovered_at": "2026-12-05T20:22:14+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-05T19:47:04+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "4f74d0be62886077cb1d8596",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00+00:00",
+      "first_discovered_at": "2026-12-05T20:22:14+00:00",
+      "excerpt": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a01aee818330be8c2154fe8f",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: measuring capabilities pacing frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "published_at": null,
+      "first_discovered_at": "2026-12-04T20:43:09+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-05T19:46:51+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "7dd96501f27b5a89d487bc23",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "published_at": "2026-12-04T16:00:00+00:00",
+      "first_discovered_at": "2026-12-04T20:43:09+00:00",
+      "excerpt": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "3f26aeedf307d65bc673b271",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "published_at": "2026-12-04T15:47:36+00:00",
+      "first_discovered_at": "2026-12-04T20:43:09+00:00",
+      "excerpt": "AWS Quick provides native usage datasets that record who uses Quick and Kiro, how much, and where agent hours go. This post shows how to set up the four usage datasets, ask questions about them in plain language, control who can read them, and extend them with Kiro and organizational data.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "4d233fcb8e8623e42c81533a",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "published_at": "2026-12-04T15:30:06+00:00",
+      "first_discovered_at": "2026-12-04T20:43:09+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a577f205a73beafce77aadea",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: claude science ai workbench",
+      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+      "published_at": null,
+      "first_discovered_at": "2026-12-04T07:50:31+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-04T19:59:32+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "aafba18a84821a0f838666d0",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
+      "url": "https://arxiv.org/abs/2612.03028",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.03028v2 Announce Type: replace Abstract: Review of positive blood cultures for treatment advice and antimicrobial stewardship (AMS) requires clinicians to combine microbiology findings with longitudinal patient records and clinical guidance. Existing clinical LLM applications often address individual questions rather than the complete review workflow. We present AMSAgent, an end-to-end framework that adapt",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "2a94205eb176f02ef59ae927",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+      "url": "https://arxiv.org/abs/2612.03472",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.03472v2 Announce Type: replace Abstract: Vision-language-action (VLA) and world-action model (WAM) policies can fail at familiar tasks when lighting, sensor noise, object color, or workspace texture changes. Collecting action-labeled trajectories and retraining policies across visual conditions is time-consuming. Even a policy trained on individual variations may fail on new combinations. Agent or planner ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "805c6d090dac768092c4f9a2",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Bipartite Edge Recovery in Formalized Mathematics",
+      "url": "https://arxiv.org/abs/2612.02458",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.02458v2 Announce Type: replace-cross Abstract: Several major recent breakthroughs in mathematics were enabled by machine-driven, large-scale autoformalization of mathematics, with the translation of whole papers and textbooks into machine-checked libraries. However, there remains an open problem of verifying that the two representations, a natural-language (NL) source and a formal-language (FL) library, ar",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "8302b7006738137f7754f93c",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+      "url": "https://arxiv.org/abs/2612.02952",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.02952v2 Announce Type: replace-cross Abstract: Agentic robot systems, in which multimodal large language models (MLLMs) plan and act through tools, can follow open-ended instructions. When controlling a physical robot that works alongside people, however, they are slow to react and hard to extend: a capable model needs seconds per decision, so a robot told to stop keeps walking until the model finishes its",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "fa5959ac8773e749e75615b0",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+      "url": "https://arxiv.org/abs/2612.03585",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.03585v2 Announce Type: replace-cross Abstract: Fine-tuning adapts pretrained large language models (LLMs) to specific tasks and domains, but full-parameter fine-tuning requires substantial GPU memory and computational resources. Low-Rank Adaptation (LoRA) addresses this limitation by freezing pretrained weights and learning lightweight low-rank matrices. QLoRA further reduces memory requirements by quantiz",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "8b80b9341b1d5a771b624d83",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video",
+      "url": "https://arxiv.org/abs/2612.03822",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.03822v2 Announce Type: replace-cross Abstract: Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast interface in which errors often pass silently. To make effect generation executabl",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "27d5fc407b0510b48626dde1",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Flip Graphs in Higher Dimensions: Searching for One-Step Multiplication Algorithms",
+      "url": "https://arxiv.org/abs/2612.03901",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.03901v2 Announce Type: replace-cross Abstract: Random walks on flip graphs have found several of the best known algorithms for matrix multiplication, but only for products of two inputs. To our knowledge, we are the first to take flip graphs to products of several inputs computed in one step, such as abc, which are tensors of any order. We cast the search for such algorithms as graph search: a state is a c",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "902f6f227d01e7cf98a2fcd6",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+      "url": "https://arxiv.org/abs/2612.04027",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.04027v2 Announce Type: replace-cross Abstract: Audio models are increasingly asked for decisions rather than text, for instance: which emotion does the speaker convey, is this voice a deepfake, how natural does this synthetic speech sound. System One models such as Jev, and its audio counterpart Qwen-Audio-Jev, answer such questions in one forward pass with calibrated probabilities, but read them from fixe",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c44a80a59c47f70ccdf20631",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "AMTFV: Agentic Mathematical Tool-Flow Verification for LLM Self-Correction",
+      "url": "https://arxiv.org/abs/2607.29549",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2607.29549v5 Announce Type: replace Abstract: Large language models have demonstrated strong mathematical problem-solving capabilities, yet reliably verifying their candidate answers remains challenging. Existing representative methods mainly revise outputs through natural-language reflection or assist verification by directly generating verification programs; the former may not reliably support exact computati",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "5580d53a7b7217749c0741db",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Liaohe-CobotMagic-PnP: An Imitation Learning Dataset of Intelligent Robot for Industrial Applications",
+      "url": "https://arxiv.org/abs/2509.23111",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2509.23111v3 Announce Type: replace-cross Abstract: In Industry 4.0 applications, dynamic environmental interference induces highly nonlinear and strongly coupled interactions between the environmental state and robotic behavior. Effectively representing dynamic environmental states through multimodal sensor data fusion remains a critical challenge in current robotic datasets. To address this, an industrial-gra",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "27a94ae3e04dac3678ead9ac",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models",
+      "url": "https://arxiv.org/abs/2605.02038",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2605.02038v3 Announce Type: replace-cross Abstract: Single-prompt accuracy is the dominant way to benchmark language models, but it can miss reliability failures that matter. We evaluate a 15-model open-weight corpus, with the main reliability analyses focused on 10 instruct models across five classification and reasoning benchmarks under five prompt variants each, measuring accuracy, token-probability calibrat",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0b3a846de0b6f819a7fa4535",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
+      "url": "https://arxiv.org/abs/2606.11105",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2606.11105v3 Announce Type: replace-cross Abstract: Hallucinations, where language models (LMs) generate factually ungrounded responses, pose serious risks, as users tend to blindly rely on them. This is particularly concerning in high-stakes domains, where consequences of such model behavior can lead to significant harms. Despite notable progress in understanding hallucinations, it remains unclear how reliably",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "45f4c4639fb83a83a31b5635",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images",
+      "url": "https://arxiv.org/abs/2610.06643",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2610.06643v3 Announce Type: replace-cross Abstract: Robot learning in simulation depends on the objects the simulator offers. Many tasks need objects with separate parts, joints that allow the required motion, and physical properties that remain valid under contact. Existing methods recover this structure for every image: generative models predict parts and joints that mostly fail to settle or move in simulatio",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "60bb9d70143d1223452716dc",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
+      "url": "https://arxiv.org/abs/2611.41578",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.41578v3 Announce Type: replace-cross Abstract: Next Point-of-Interest (POI) recommendation is a fundamental task in location-based services. Recently, large language model (LLM)-based generative methods have shown promising progress. However, existing LLM-based methods often overlook POI categories as direct carriers of user mobility intents and neglect collaborative semantics between users and POIs, leadi",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "e2e8e42f7fd1b5706a02f7d9",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "url": "https://arxiv.org/abs/2611.41729",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.41729v3 Announce Type: replace-cross Abstract: Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introd",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "79397e7c88b8702a4a490a55",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "url": "https://arxiv.org/abs/2612.00874",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.00874v2 Announce Type: replace Abstract: Generative AI is moving from assisting individuals to exercising delegated decision authority within organizations. This transition creates an opportunity to turn distributed knowledge into coordinated action and pursue organizational outcomes through continuous decision-making. Yet an organization can go wrong while every AI output passes review. Decision reliabili",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c4efc24f555ea6e36906eebc",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
+      "url": "https://arxiv.org/abs/2612.01440",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.01440v2 Announce Type: replace Abstract: Event sensing encodes local brightness changes with fine temporal structure, complementing the appearance and semantic context of RGB images. Yet exploiting this complementary signal for robot manipulation without requiring an event camera at deployment remains challenging. We introduce DreamPulse, a slow--fast event-residual world action model that learns multi-rat",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f207873d1288b6471b672426",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+      "url": "https://arxiv.org/abs/2612.02056",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.02056v2 Announce Type: replace Abstract: Large language model rerankers predominantly follow pointwise or listwise paradigms. Pointwise rerankers score query-passage pairs independently and therefore support parallel inference, but conventional pointwise training does not directly constrain within-query candidate ordering. Listwise rerankers expose candidates jointly and learn such global ranking preferenc",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "e69ff1081af03a9c9e70fdbe",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "url": "https://arxiv.org/abs/2612.02437",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.02437v2 Announce Type: replace Abstract: We study how well large language models (LLMs) make long-term, open-ended decisions, from career choices to business strategy. We call these \\textit{fuzzy decision problems}: sequential decisions whose outcomes depend on many aspects of the situation in complex ways that cannot be specified with hard-coded rules. Evaluating such decisions requires either having an L",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "db5e8c24b4ca83b1af602727",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
+      "url": "https://arxiv.org/abs/2612.01625",
+      "published_at": "2026-12-04T05:00:00+00:00",
+      "first_discovered_at": "2026-12-02T17:44:57+00:00",
+      "excerpt": "arXiv:2612.01625v2 Announce Type: replace-cross Abstract: Large language models (LLMs) trained on chain of thoughts (CoT) of simpler problems often struggle with harder problems that require extrapolating familiar reasoning steps to longer horizons. We analyze how Transformers use an increasingly longer CoT and identify two challenges: to predict the next step, a model needs to retrieve relevant results from earlier ",
+      "evidence_status": "unverified_candidate"
+    }
+  ],
+  "event_candidates": [
+    {
+      "event_candidate_id": "ec-792868a68b57e8a4",
+      "representative_title": "Official site update: joint statement cryptography",
+      "topic": "harness",
+      "item_ids": [
+        "4dc1b7a8c0508de0bbdad860"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-db2f7ad977841cb0",
+      "representative_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "topic": "harness",
+      "item_ids": [
+        "4f74d0be62886077cb1d8596"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-31a8c4df988615a7",
+      "representative_title": "Official site update: measuring capabilities pacing frontier",
+      "topic": "harness",
+      "item_ids": [
+        "a01aee818330be8c2154fe8f"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5f11e8e85c2346e2",
+      "representative_title": "Expanding AI access for California’s public servants",
+      "topic": "harness",
+      "item_ids": [
+        "7dd96501f27b5a89d487bc23"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-c0370888c7466bf3",
+      "representative_title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "3f26aeedf307d65bc673b271"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4ab633ce58f6e58a",
+      "representative_title": "Ash: a leading Physical AI model built for the edge",
+      "topic": "research",
+      "item_ids": [
+        "4d233fcb8e8623e42c81533a"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f50c2a75ebd1de95",
+      "representative_title": "Official site update: claude science ai workbench",
+      "topic": "harness",
+      "item_ids": [
+        "a577f205a73beafce77aadea"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8edc7094d6f25722",
+      "representative_title": "AMSAgent: An End-to-End Framework for Blood-Culture Review and Antimicrobial Stewardship",
+      "topic": "research",
+      "item_ids": [
+        "aafba18a84821a0f838666d0"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e7d485cd729227fa",
+      "representative_title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+      "topic": "research",
+      "item_ids": [
+        "2a94205eb176f02ef59ae927"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4abd60480d489987",
+      "representative_title": "Bipartite Edge Recovery in Formalized Mathematics",
+      "topic": "research",
+      "item_ids": [
+        "805c6d090dac768092c4f9a2"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0a93d807c517fe0b",
+      "representative_title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+      "topic": "research",
+      "item_ids": [
+        "8302b7006738137f7754f93c"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-35ce5cdbec9609b8",
+      "representative_title": "Fine-Tuning Large Models on Smaller GPUs: Does Streaming the Model One Layer at a Time (Layer-Streamed QLoRA) Match Standard QLoRA?",
+      "topic": "research",
+      "item_ids": [
+        "fa5959ac8773e749e75615b0"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-71816f26ea73cff1",
+      "representative_title": "3AGameFactory-VFX: Recovering Executable Effect Trees from Text and Video",
+      "topic": "research",
+      "item_ids": [
+        "8b80b9341b1d5a771b624d83"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4d6eb7195ae15a20",
+      "representative_title": "Flip Graphs in Higher Dimensions: Searching for One-Step Multiplication Algorithms",
+      "topic": "research",
+      "item_ids": [
+        "27d5fc407b0510b48626dde1"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-de15dacde15e1ba1",
+      "representative_title": "Optio-Audio-Jev: An Open, Truly Unified Interface for Audio Decisions",
+      "topic": "research",
+      "item_ids": [
+        "902f6f227d01e7cf98a2fcd6"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d4e61052653e7319",
+      "representative_title": "AMTFV: Agentic Mathematical Tool-Flow Verification for LLM Self-Correction",
+      "topic": "research",
+      "item_ids": [
+        "c44a80a59c47f70ccdf20631"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9f4de38f3ef713f3",
+      "representative_title": "Liaohe-CobotMagic-PnP: An Imitation Learning Dataset of Intelligent Robot for Industrial Applications",
+      "topic": "research",
+      "item_ids": [
+        "5580d53a7b7217749c0741db"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b5443a2b417115d2",
+      "representative_title": "What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models",
+      "topic": "research",
+      "item_ids": [
+        "27a94ae3e04dac3678ead9ac"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-639a12f11a9ce040",
+      "representative_title": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
+      "topic": "research",
+      "item_ids": [
+        "0b3a846de0b6f819a7fa4535"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ef8373dc3e714b0f",
+      "representative_title": "AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images",
+      "topic": "research",
+      "item_ids": [
+        "45f4c4639fb83a83a31b5635"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d768135bb8a6ba46",
+      "representative_title": "From Category to Venue: Progressive Category-Collaborative Semantics Aligned Generative POI Recommendation",
+      "topic": "research",
+      "item_ids": [
+        "60bb9d70143d1223452716dc"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-cae3f9099a1efcb6",
+      "representative_title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+      "topic": "research",
+      "item_ids": [
+        "e2e8e42f7fd1b5706a02f7d9"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7210486dd2d153b9",
+      "representative_title": "Decision Intelligence Framework: High-Stakes Decision-Making through a Layered Architecture for Governing AI",
+      "topic": "research",
+      "item_ids": [
+        "79397e7c88b8702a4a490a55"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-32409d47187e2e6a",
+      "representative_title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
+      "topic": "research",
+      "item_ids": [
+        "c4efc24f555ea6e36906eebc"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-81c7109e89ba48a3",
+      "representative_title": "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+      "topic": "research",
+      "item_ids": [
+        "f207873d1288b6471b672426"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7c22d680129a4ef2",
+      "representative_title": "Evaluating Open-Ended Decision-Making with LLM-as-Environment",
+      "topic": "research",
+      "item_ids": [
+        "e69ff1081af03a9c9e70fdbe"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a07e247a2abb9661",
+      "representative_title": "SeDo: Learning to Reason Implicitly Improves Explicit Reasoning on Harder Problems",
+      "topic": "research",
+      "item_ids": [
+        "db5e8c24b4ca83b1af602727"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    }
+  ],
+  "usage_note": "Unverified candidates: verify first-party evidence, actual event time and independent sources before any trend/claim update."
+}
