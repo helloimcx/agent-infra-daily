@@ -1,22 +1,25 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T03:43:57+00:00",
-  "snapshot_generated_at": "2026-12-07T03:43:50+00:00",
-  "beijing_date": "2026-12-07",
+  "generated_at": "2026-12-08T07:49:44+00:00",
+  "snapshot_generated_at": "2026-12-08T07:49:36+00:00",
+  "beijing_date": "2026-12-08",
   "kind": "unverified_editorial_review_queue",
-  "count": 12,
-  "eligible_item_count": 27,
+  "count": 19,
+  "eligible_item_count": 49,
   "topic_distribution": {
-    "cloud-agent": 1,
-    "harness": 5,
-    "research": 6
+    "cloud-agent": 5,
+    "harness": 6,
+    "research": 7,
+    "runtime": 1
   },
   "source_distribution": {
-    "anthropic-site": 3,
+    "anthropic-site": 4,
     "arxiv-cs-ai": 5,
-    "aws-ml": 1,
-    "huggingface-blog": 1,
-    "openai-news": 2
+    "aws-ml": 5,
+    "google-ai": 1,
+    "huggingface-blog": 2,
+    "openai-news": 1,
+    "release:langchain-ai/langgraph": 1
   },
   "items": [
     {
@@ -29,29 +32,119 @@
       "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-05T09:00:00+00:00",
-      "review_order_score": 8,
+      "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "bc74c95d74d2bc90312deae8",
+      "candidate_id": "ec-bc74c95d74d2bc90",
+      "title": "langgraph-cli==0.5.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-07T14:57:46+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "0a6cf23fae54b1592517241f",
+      "candidate_id": "ec-0a6cf23fae54b159",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-07T17:08:31+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
         "first_party_feed_record",
         "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "7dd96501f27b5a89d487bc23",
-      "candidate_id": "ec-7dd96501f27b5a89",
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "source_id": "openai-news",
+      "item_id": "142aa9f43e00ccb60a631001",
+      "candidate_id": "ec-142aa9f43e00ccb6",
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick",
+      "source_id": "aws-ml",
       "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-04T16:00:00+00:00",
-      "review_order_score": 7,
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-07T16:24:27+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
-        "source_catalog_priority:P0",
+        "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "2f2d2e3fd7ebac378d37a388",
+      "candidate_id": "ec-2f2d2e3fd7ebac37",
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-07T16:24:34+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "4716c340cf6c98aca5e12df4",
+      "candidate_id": "ec-4716c340cf6c98ac",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-07T16:15:32+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "483bcfaa2ccaca1f83316237",
+      "candidate_id": "ec-483bcfaa2ccaca1f",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-07T21:20:42+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -74,10 +167,10 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "a01aee818330be8c2154fe8f",
-      "candidate_id": "ec-a01aee818330be8c",
-      "title": "Official site update: measuring capabilities pacing frontier",
-      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "item_id": "7eaeaa77eead07fd0c3ab412",
+      "candidate_id": "ec-7eaeaa77eead07fd",
+      "title": "Official site update: 2026 03",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -92,10 +185,10 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "a577f205a73beafce77aadea",
-      "candidate_id": "ec-a577f205a73beafc",
-      "title": "Official site update: claude science ai workbench",
-      "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
+      "item_id": "a394222af432e9a5baecc19c",
+      "candidate_id": "ec-a394222af432e9a5",
+      "title": "Official site update: social science rct",
+      "url": "https://www.anthropic.com/research/social-science-rct",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -110,128 +203,164 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "3f26aeedf307d65bc673b271",
-      "candidate_id": "ec-3f26aeedf307d65b",
-      "title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
-      "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T15:47:36+00:00",
-      "review_order_score": 4,
+      "item_id": "fd109fdc361c3cd3d5827b79",
+      "candidate_id": "ec-fd109fdc361c3cd3",
+      "title": "Official site update: ipo close",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
       "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0b3a846de0b6f819a7fa4535",
-      "candidate_id": "ec-0b3a846de0b6f819",
-      "title": "PhantomBench: Benchmarking the Non-existential Threat of Language Models",
-      "url": "https://arxiv.org/abs/2606.11105",
+      "item_id": "cc0676b033594f75df681dc0",
+      "candidate_id": "ec-cc0676b033594f75",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-07T18:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "141d4b035a351248b80e63d5",
+      "candidate_id": "ec-141d4b035a351248",
+      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+      "url": "https://arxiv.org/abs/2612.05986",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "27a94ae3e04dac3678ead9ac",
-      "candidate_id": "ec-27a94ae3e04dac36",
-      "title": "What Single-Prompt Accuracy Misses: A Multi-Variant Reliability Audit of Language Models",
-      "url": "https://arxiv.org/abs/2605.02038",
+      "item_id": "17f1859d27bd69a9dfea6355",
+      "candidate_id": "ec-17f1859d27bd69a9",
+      "title": "When AI Fails, What's Next? A Data-Driven Taxonomy of Real-World AI Incident Responses",
+      "url": "https://arxiv.org/abs/2603.04259",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "27d5fc407b0510b48626dde1",
-      "candidate_id": "ec-27d5fc407b0510b4",
-      "title": "Flip Graphs in Higher Dimensions: Searching for One-Step Multiplication Algorithms",
-      "url": "https://arxiv.org/abs/2612.03901",
+      "item_id": "2b8920830cb1955eb4bb5641",
+      "candidate_id": "ec-2b8920830cb1955e",
+      "title": "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
+      "url": "https://arxiv.org/abs/2612.01144",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "2a94205eb176f02ef59ae927",
-      "candidate_id": "ec-2a94205eb176f02e",
-      "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
-      "url": "https://arxiv.org/abs/2612.03472",
+      "item_id": "46e545a19bbe9945cb12b33e",
+      "candidate_id": "ec-46e545a19bbe9945",
+      "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
+      "url": "https://arxiv.org/abs/2612.05758",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "45f4c4639fb83a83a31b5635",
-      "candidate_id": "ec-45f4c4639fb83a83",
-      "title": "AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images",
-      "url": "https://arxiv.org/abs/2610.06643",
+      "item_id": "518a58044e1874df07ce4bc2",
+      "candidate_id": "ec-518a58044e1874df",
+      "title": "Causal Semantic Communications via Constructive Abstractions",
+      "url": "https://arxiv.org/abs/2612.05427",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T05:00:00+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "4d233fcb8e8623e42c81533a",
-      "candidate_id": "ec-4d233fcb8e8623e4",
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "item_id": "21baa3a3dd6fd4ff7e596c62",
+      "candidate_id": "ec-21baa3a3dd6fd4ff",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
       "source_id": "huggingface-blog",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-04T15:30:06+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-08T00:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "d46886757902f8d6781075dd",
+      "candidate_id": "ec-d46886757902f8d6",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-07T00:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
