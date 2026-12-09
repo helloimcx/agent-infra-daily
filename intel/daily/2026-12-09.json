@@ -1,0 +1,1680 @@
+{
+  "schema_version": "1.0",
+  "beijing_date": "2026-12-09",
+  "generated_at": "2026-12-09T06:59:54+00:00",
+  "lookback_hours": 72,
+  "status": "ok",
+  "source_checks": {
+    "ok": [
+      {
+        "id": "arxiv-cs-ai",
+        "entries": 474
+      },
+      {
+        "id": "openai-news",
+        "entries": 1450
+      },
+      {
+        "id": "deepmind-blog",
+        "entries": 100
+      },
+      {
+        "id": "google-ai",
+        "entries": 20
+      },
+      {
+        "id": "release:openai/codex",
+        "entries": 1
+      },
+      {
+        "id": "release:langchain-ai/langgraph",
+        "entries": 10
+      },
+      {
+        "id": "release:openai/openai-agents-python",
+        "entries": 4
+      },
+      {
+        "id": "release:google/adk-python",
+        "entries": 10
+      },
+      {
+        "id": "release:OpenHands/software-agent-sdk",
+        "entries": 10
+      },
+      {
+        "id": "release:NVIDIA/OpenShell",
+        "entries": 9
+      },
+      {
+        "id": "release:anthropics/sandbox-runtime",
+        "entries": 10
+      },
+      {
+        "id": "release:langchain-ai/open-swe",
+        "entries": 0
+      },
+      {
+        "id": "release:modelcontextprotocol/specification",
+        "entries": 7
+      },
+      {
+        "id": "release:a2aproject/A2A",
+        "entries": 10
+      },
+      {
+        "id": "anthropic-site",
+        "entries": 16
+      },
+      {
+        "id": "claude-announcements",
+        "entries": 10
+      }
+    ],
+    "not_modified": [
+      "aws-ml",
+      "huggingface-blog",
+      "mistral-news"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "item_count": 63,
+  "items": [
+    {
+      "id": "7da526aeedea492ff3360219",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "url": "https://arxiv.org/abs/2612.06379",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-07T07:56:16+00:00",
+      "excerpt": "arXiv:2612.06379v2 Announce Type: replace Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token pr",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "dd43baec6a939736b09c4def",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+      "url": "https://arxiv.org/abs/2612.06918",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-07T07:56:16+00:00",
+      "excerpt": "arXiv:2612.06918v2 Announce Type: replace Abstract: General-purpose large language models (LLMs) are beginning to predict biological outcomes directly from sequences and experimental context, yet whether these intrinsic capabilities extend across end-to-end drug discovery and development remains unclear. We introduce FrontierDrugBench, an expert-designed benchmark of 1,154 tasks across five domains from disease biolo",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0f9b89e6c71644d7492d0e6d",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "url": "https://arxiv.org/abs/2612.07926",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-07T07:56:16+00:00",
+      "excerpt": "arXiv:2612.07926v2 Announce Type: replace Abstract: We present UnderPar, our entry to the closed-source track of the Lean Refactor Arena. It shortens Lean 4 proofs and reduces their elaboration cost while preserving their statements, under a model budget of USD 3 per problem at OpenRouter list prices. Three agents using Claude Opus 5.5 propose patches. A patch must compile on every listed toolchain and improve the lo",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cb049a0429ee983c9fcac5d5",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+      "url": "https://arxiv.org/abs/2612.07089",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-07T07:56:16+00:00",
+      "excerpt": "arXiv:2612.07089v2 Announce Type: replace-cross Abstract: Detectors of AI-generated speech are trained on public corpora of real and synthetic audio. Such corpora can contain shortcuts: superficial properties, such as clip length or loudness that differ between real and fake recordings for reasons of data collection rather than speech synthesis. With these, a model can learn to predict classes correctly without actua",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "da39e077a2e1536b27a97560",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "url": "https://arxiv.org/abs/2612.07307",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-07T07:56:16+00:00",
+      "excerpt": "arXiv:2612.07307v3 Announce Type: replace-cross Abstract: LLMs increasingly write production code, yet most benchmarks only check expected test outputs. Selected on test pass rates, models grow strong at passing tests while code maintainability goes unmeasured. In real pull requests, reviewers ask authors to decouple modules, clean up APIs, simplify logic, or remove duplicate code on branches where tests already pass",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b18dcfe251ddfd5a74366b81",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+      "url": "https://arxiv.org/abs/2612.07814",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-07T07:56:16+00:00",
+      "excerpt": "arXiv:2612.07814v3 Announce Type: replace-cross Abstract: Reinforcement learning (RL) is widely used to train coding and terminal agents. In science, however, published RL work mostly trains on single-turn questions, or trains agents on one task domain and tests them on that domain alone. Whether gains from agentic RL on research tasks in one science transfer to other sciences and beyond remains unknown. We introduce",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "fd445eafc6955aa358f54fdb",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "url": "https://arxiv.org/abs/2612.07857",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-07T07:56:16+00:00",
+      "excerpt": "arXiv:2612.07857v2 Announce Type: replace-cross Abstract: Self-evolving LLM agents write procedures and memory notes from their own interactions and reuse them on later requests. Nothing restricts a lesson learned while serving one authorization context to that context, so learned behavior acts as ambient authority. We measured what this costs when nobody attacks the agent. Feedback rewarded task completion and nothi",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "be9f87a4a5d1a7cca64241b1",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent Misalignment",
+      "url": "https://arxiv.org/abs/2608.08212",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-07T07:56:16+00:00",
+      "excerpt": "arXiv:2608.08212v3 Announce Type: replace Abstract: Showing a language model just a few examples of bad advice can trigger emergent misalignment (EM), causing it to give harmful or extreme answers to completely unrelated everyday questions. Standard few-shot prompts bundle two things together: harmful text and an implicit cue for the assistant to keep behaving the same way. We separate these two factors by keeping th",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "91917ab3b3696b36b5375418",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
+      "url": "https://arxiv.org/abs/2612.03069",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-03T07:01:29+00:00",
+      "excerpt": "arXiv:2612.03069v3 Announce Type: replace Abstract: Recent advances in self-correction (SC) and self-improvement (SI) offer new ways to improve large language models' reasoning. A natural approach is to accumulate correction experience as reusable skills to guide subsequent problem solving. To this end, we propose Self-Correction to Self-Evolution (SC2SE), an agentic test-time learning framework for mathematical reas",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "5e5dcf61842a003d9a9e269a",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking",
+      "url": "https://arxiv.org/abs/2611.38041",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.38041v3 Announce Type: replace-cross Abstract: Understanding long-term surface change from remote sensing imagery requires identifying critical observations and maintaining coherent reasoning across extended temporal sequences. However, existing approaches face two fundamental challenges: attention dispersion, where sparse but decisive change evidence is diluted by redundant or seasonal observations, and a",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "733074f09301f665d6bafab0",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology",
+      "url": "https://arxiv.org/abs/2612.09587",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.09587v2 Announce Type: replace Abstract: Retopology, which rebuilds a dense surface as a clean quad mesh whose edge loops follow its shape and deformation, is an essential but still largely manual step in 3D content creation. Traditional field-aligned remeshing methods align quads with curvature and sharp features, but they overlook how the surface will deform. Recent learning-based methods generate artist",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "716eec32ba957f21f1657923",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
+      "url": "https://arxiv.org/abs/2612.10445",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.10445v2 Announce Type: replace Abstract: Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI loop. Within each optimization run, the worker searches and measures runtime changes on t",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "75fefff5b553fb104c9a7553",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Downstream Transfer of Scaling in Molecular Language Models",
+      "url": "https://arxiv.org/abs/2612.10613",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.10613v2 Announce Type: replace Abstract: Pretraining loss of chemical language models (CLMs) decreases predictably with parameter count, yet downstream transfer to realistic drug-design benchmarks remains poorly understood. Prior work (NovoMolGen) reported flat docking optimization from 32M to 1B parameters, suggesting early scaling limits. To test this more broadly, we pretrain four Llama-3-based CLMs (17",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "5e4296fa2a56f6bf2e4feac1",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "A Task-Level Analysis of Terminal-Bench-Science",
+      "url": "https://arxiv.org/abs/2612.11203",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.11203v2 Announce Type: replace Abstract: AI agents could help researchers design more effective studies and accelerate scientific discovery. Terminal-Bench-Science 0.1 (TBS) provides a common benchmark grounded in research across five disciplines. Its combination of domain expertise and long-horizon reasoning creates an asymmetry for AI researchers seeking to establish the limits of agent capabilities. Wit",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "3c2319ce4cb5247878b9686d",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "url": "https://arxiv.org/abs/2612.08034",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.08034v2 Announce Type: replace-cross Abstract: With the remarkable advancements in Multimodal Large Language Models (MLLMs) in perception and generation, utilizing them as the central \"brain\" for embodied agents has emerged as a promising paradigm toward General Artificial Intelligence. While existing evaluation frameworks demonstrate the robust performance of MLLMs across non-interactive embodied tasks, t",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "11961611e4b4838a00456744",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "url": "https://arxiv.org/abs/2612.08340",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.08340v2 Announce Type: replace-cross Abstract: Recent AI safety incidents show that AI agents sometimes pursue their tasks too persistently, regardless of security boundaries or system vulnerabilities. Although agents are increasingly deployed across industries, whether they do so in daily enterprise tasks, where the task is benign but completing it requires exploiting a vulnerability, remains insufficient",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "26922be9bac95460b8e43318",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+      "url": "https://arxiv.org/abs/2612.08766",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.08766v2 Announce Type: replace-cross Abstract: Social robots encounter diverse people, environments, and interaction contexts that cannot be fully anticipated at design time. Consequently, both the failures that emerge and the social capabilities needed to address them are often revealed only through real-world interactions. Yet, most deployed social robotic systems remain static, relying on developers to ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "be679b74d9da13e0f1b7af34",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+      "url": "https://arxiv.org/abs/2612.09551",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.09551v2 Announce Type: replace-cross Abstract: Owners steer coding agents with plain-language rules such as \"ask me before deleting files\", written in the chat or in a rules file such as an AGENTS file. When an agent breaks such a rule, the usual explanation is that it lost the rule, and a sandbox study found that rules which stay in an agent's context are obeyed. We show that keeping a rule in context is ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6c381c34d821486ee8cd0b3b",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.09804",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.09804v2 Announce Type: replace-cross Abstract: Modern fact-verification systems increasingly use adaptive workflows that decompose claims and gather evidence through retrieval, tool use, and multi-agent reasoning. In doing so, they can change the proposition under review by dropping qualifiers such as time, quantity, attribution, or comparison scope. We call this failure verification-target drift. Existing",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "fab8e92771598bf260b76a86",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Redundancy as Insurance: Supervised Feature Selection for Doubly Incomplete Multi-View Multi-Label Data",
+      "url": "https://arxiv.org/abs/2612.10475",
+      "published_at": "2026-12-09T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.10475v2 Announce Type: replace-cross Abstract: Multi-view multi-label data are often doubly incomplete, with whole views missing for many samples and many labels unknown. Previous studies on feature selection have long regarded redundancy as a cost. However, we find that with missing views it becomes an asset, because a feature duplicating a selected feature of another view insures against that view's abse",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0f2d1c782b0ce8d4256e5f13",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: new dwarf planet hidden in public data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "published_at": null,
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-08T19:53:10+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "3c9cb5abeff969ad31cd6c4c",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Dec 8, 2026 Claude Tag is now generally available in Slack Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team. Claude Tag",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "published_at": null,
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "b53558d620676ec22ad88050",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Nov 23, 2026 Zero data retention with Enterprise Frontier Safeguards is now in beta Claude Platform",
+      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards",
+      "published_at": null,
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "ef941f27734bd4e9bad55939",
+      "source_id": "release:openai/codex",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "0.175.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "published_at": "2026-12-09T01:53:45+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "## New Features - Run Cloud tasks from scripts with `codex exec --cloud`, resume existing Cloud threads, and stream results as JSON. (#65586) - `/diff` now shows staged, unstaged, and untracked changes across the entire worktree, even from a subdirectory. (#65094, #65211) - Set `tui.max_conversation_width` in `config.toml` to limit the width of conversations and the prompt box on wide terminals. (#65216) - Configure ",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "rust-v0.175.0"
+    },
+    {
+      "id": "7873e7949cbd3c0073806f98",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "priority": "P1",
+      "title": "langgraph==1.3.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+      "published_at": "2026-12-08T22:33:18+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "Changes since 1.2.25 * release(langgraph): 1.3.0 (#9994) * perf(langgraph): optimize StreamMessagesHandler output, subgraph, and v2 streaming paths (#10072) * perf(langgraph): scan only new input messages in stream_mode=messages (#10070) * chore(deps-dev): bump syrupy from 6.1.1 to 7.0.3 in /libs/langgraph in the major group (#10064) * fix(langgraph): forward cancel message through v3 run stream (#9727) * chore(deps)",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "1.3.0"
+    },
+    {
+      "id": "aa09e4830182a400b8348229",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "url": "https://aws.amazon.com/blogs/machine-learning/odysseys-path-to-real-time-world-model-inference-on-amazon-ec2-p6-b200",
+      "published_at": "2026-12-08T21:36:23+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "World models demand real-time inference, making latency a product constraint. Learn how Odyssey, working with AWS Forward Deployed Engineering, closed the performance gap migrating real-time world model inference from NVIDIA H100 to NVIDIA B200 on Amazon EC2 P6-B200 instances, improving the Blackwell speedup over Hopper from 1.6x to 2.1x.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "dbbca72cae11f6bb20b8fffd",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "url": "https://aws.amazon.com/blogs/machine-learning/get-transcripts-in-seconds-with-the-new-amazon-transcribe-synchronous-api",
+      "published_at": "2026-12-08T21:31:51+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "Amazon Transcribe now offers a synchronous transcription API, TranscribeAudio. Send a complete audio file in one request and get the full transcript back in a single response within seconds, with batch-level accuracy and no job to start, no status to poll, and no streaming connection to manage.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "22bf3cf073d482b6566489c8",
+      "source_id": "release:NVIDIA/OpenShell",
+      "source_kind": "github_release",
+      "topic": "sandbox",
+      "priority": "P1",
+      "title": "OpenShell v0.1.12",
+      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.12",
+      "published_at": "2026-12-08T21:06:04+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "## OpenShell v0.1.12 ### Quick install ```bash curl -LsSf https://raw.githubusercontent.com/ai-openshell/openshell/main/install.sh | OPENSHELL_VERSION=v0.1.12 sh ``` ### Upgrade notes - Application ingress and service discovery (Experimental) now use acknowledged route reports instead of serving leases, and they scale better for large shared-supervisor fleets. Upgrade gateways and supervisors together, because older ",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v0.1.12"
+    },
+    {
+      "id": "4816f202c85eefc0393d95a3",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "published_at": "2026-12-08T20:06:21+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "87c407d6c8627645844cb72a",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "How CentralSquare builds and tests software with AI-driven development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-centralsquare-builds-and-tests-software-with-ai-driven-development",
+      "published_at": "2026-12-08T19:52:51+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "CentralSquare Technologies applied the AI-Driven Development Lifecycle across five hands-on AWS workshops, using Kiro and Claude Code with Anthropic Claude models on Amazon Bedrock. Learn the practices their engineering teams used to bring AI into real work, and where the approach did not fit.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "25cabf7b0ce6901d03edd829",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
+      "published_at": "2026-12-08T19:17:05+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "Strands Box now runs on Amazon Bedrock AgentCore, so you can run your agent in the same policy-governed sandbox locally and in production. This post walks through building an agent with the AgentCore CLI, testing it locally, adding a GitHub tool through the gateway, and deploying it to AgentCore runtime - without the agent ever holding tool credentials.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "407ecc61b0307a0a6098a575",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Dec 8, 2026 Workload Authorization Grant: an open standard for secure agent access Claude Managed Agents Claude Tag",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "published_at": null,
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "ab9cd625da72c11546e9e636",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Dec 8, 2026 Bringing QuickBooks Financial Platform into Claude Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved. Claude",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "published_at": null,
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "ed1489c8631c87b39cf4db22",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "published_at": "2026-12-08T18:00:00+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "dd8cfd0a4d0efedb24b39632",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "65949432abcb606cdc9b2665",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "published_at": "2026-12-08T17:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "d8b919d25b6982d045125666",
+      "source_id": "deepmind-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P0",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "published_at": "2026-12-08T14:20:38+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "20ed51252f665162b775df49",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "v1.67.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.67.0",
+      "published_at": "2026-12-08T11:42:29+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "## Behavioral compatibility notes The following merged PRs were labeled `release-note-required` and are called out explicitly in this release: - [#5762](https://github.com/OpenHands/software-agent-sdk/pull/5762) fix(ts-client): keep binary bytes in RemoteWorkspace downloads (@enyst) - [#7292](https://github.com/OpenHands/software-agent-sdk/pull/7292) fix(sdk): preserve completed tool outcomes on interrupt (@simonrose",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v1.67.0"
+    },
+    {
+      "id": "6e720a665ec56d087e1ee869",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published_at": "2026-12-08T08:00:00+00:00",
+      "first_discovered_at": "2026-12-09T03:40:30+00:00",
+      "excerpt": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "9d9823e93f22dcd61429d201",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "published_at": "2026-12-08T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "fd109fdc361c3cd3d5827b79",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: ipo close",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "published_at": null,
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-06T13:34:20+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "a394222af432e9a5baecc19c",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: social science rct",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "published_at": null,
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-07T20:05:22+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "7eaeaa77eead07fd0c3ab412",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: 2026 03",
+      "url": "https://www.anthropic.com/research/working-papers/2026-03",
+      "published_at": null,
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-07T18:49:12+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "21baa3a3dd6fd4ff7e596c62",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "published_at": "2026-12-08T00:00:00+00:00",
+      "first_discovered_at": "2026-12-08T07:49:36+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "483bcfaa2ccaca1f83316237",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
+      "published_at": "2026-12-07T21:20:42+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, and diagnose workloads through single-page forms and embedded metrics and logs, without writing Kubernetes manifests or running kubectl commands.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cc0676b033594f75df681dc0",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "published_at": "2026-12-07T18:00:00+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0a6cf23fae54b1592517241f",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache",
+      "published_at": "2026-12-07T17:08:31+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon Bedrock AgentCore and Amazon ElastiCache that processes each document once and serves every follow-up turn from cache at sub-millisecond latency.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cae403aa88f4b43af47f035a",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+      "published_at": "2026-12-07T16:54:18+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outbound authentication strategies (3LO, 2LO, and IAM), so your agent code handles no credentials.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "7f1398a1090283f62ae4d3d7",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-commonwealth-bank-of-australia-built-agentic-data-lineage",
+      "published_at": "2026-12-07T16:45:13+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Commonwealth Bank of Australia and the AWS Generative AI Innovation Center built CommDataIQ, an agentic data lineage application on Amazon Bedrock AgentCore and Amazon Neptune Analytics. It answers natural-language questions about the bank's data estate and simulates downstream impact in seconds, cutting impact analysis time by more than 50%.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "8069a655fcba98ba42cde8dc",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai",
+      "published_at": "2026-12-07T16:25:10+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the latest releases, and shared their own use cases. This post recaps the day and shows how to find or start a user group in your city.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "2f2d2e3fd7ebac378d37a388",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-dashboards-datasets-and-agents-into-one-aws-quick-conversation",
+      "published_at": "2026-12-07T16:24:34+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Most organizations keep their numbers in vetted dashboards and governed datasets, yet users still have to know which one holds the answer. This post shows an architecture that brings dashboards, datasets, and agents into one AWS Quick conversation, using MCP and Amazon Bedrock AgentCore so the right source answers each question without the user naming it.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "142aa9f43e00ccb60a631001",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick",
+      "published_at": "2026-12-07T16:24:27+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "If you have built agents in Microsoft Copilot, that investment doesn't have to be stranded when you move to AWS Quick. This post shows how to use the Agent To Quick Skill workflow to adapt a Copilot agent for AWS Quick: choosing a skill or an agent, capturing the source configuration, remapping knowledge and tools, and evaluating the result.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "9d04c49e3093fcea1f7db155",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore",
+      "published_at": "2026-12-07T16:22:10+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool outputs at the gateway boundary and block harmful content before it reaches your agent, without adding agent code.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cafe407e15cc20293423f750",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies",
+      "published_at": "2026-12-07T16:20:50+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also shares a multi-judge evaluation framework for validating quality improvements in vision-language pipelines.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cf18fa2166070d34171e512e",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock",
+      "published_at": "2026-12-07T16:20:15+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a Snowflake data lake with citations, while content stays inside CNX's own environment. See the three decisions that let a second workload reuse the foundation.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a5d50d19e9540f4c9cd0da97",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-to-use-prompt-caching-for-llms-on-amazon-sagemaker-ai",
+      "published_at": "2026-12-07T16:19:03+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Prompt caching is a property of the inference engine, not only a managed-API feature. This post shows how to turn on SGLang prefix caching for open-weight LLMs on Amazon SageMaker AI, and measures the time-to-first-token, throughput, and cost savings on real-time endpoints.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "4b562a59625064d23bf72783",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore",
+      "published_at": "2026-12-07T16:16:39+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that enforce each file's existing permissions before results are returned, with no data duplication and no new governance model.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "4716c340cf6c98aca5e12df4",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning",
+      "published_at": "2026-12-07T16:15:32+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "AWS and Phylo used Amazon Bedrock AgentCore and the AgentCore RL Toolkit to train two biomedical database agents with reinforcement learning, then exposed them as MCP tools for frontier agents. Reinforcement learning raised accuracy from 47.8% to 73.2%, and delegating database tasks cut frontier-model token usage by 75%.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a06fa86d21e221af7f165ed5",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents",
+      "published_at": "2026-12-07T16:13:29+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coordinated. This post walks through how it works, from the coordinator to deep research, and how we open-sourced it in Strands Agents and AI Functions.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f57475ea4bbcf2bde6ad482f",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Foundation first: an agentic approach to foundation model development",
+      "url": "https://aws.amazon.com/blogs/machine-learning/foundation-first-an-agentic-approach-to-foundation-model-development",
+      "published_at": "2026-12-07T16:12:16+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Learn an agentic approach to foundation model development that begins with the system around the model instead of the model itself. Combine an existing model with your data, tools, and guardrails, prove business value quickly, and train a custom model only when your evaluations show the system can't close the gap.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "55696ae3def32306d68d9fdf",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock",
+      "published_at": "2026-12-07T16:10:22+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed inference sample so supported clients share one sign-in, one IAM policy, and optional per-user quotas, enforced in IAM and AWS STS.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "bc74c95d74d2bc90312deae8",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "priority": "P1",
+      "title": "langgraph-cli==0.5.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.0",
+      "published_at": "2026-12-07T14:57:46+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "Changes since cli==0.4.45 * release(cli): 0.5.0 (#10027) * chore(deps): bump the minor-and-patch group across 1 directory with 9 updates (#9988) * chore(deps): bump filelock from 4.3.0 to 4.3.3 in /libs/cli (#10042) * chore(deps): bump minimatch from 11.0.8 to 11.0.10 in /libs/cli/js-monorepo-example (#10041) * chore(deps): bump filelock from 4.2.9 to 4.3.0 in /libs/cli (#10028) * fix(cli): avoid Hadolint warnings fo",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "cli==0.5.0"
+    },
+    {
+      "id": "d46886757902f8d6781075dd",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "published_at": "2026-12-07T00:00:00+00:00",
+      "first_discovered_at": "2026-12-08T01:53:12+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    }
+  ],
+  "event_candidates": [
+    {
+      "event_candidate_id": "ec-f21ad3a6bf73cc71",
+      "representative_title": "Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction",
+      "topic": "research",
+      "item_ids": [
+        "7da526aeedea492ff3360219"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ca8e627b9dd31341",
+      "representative_title": "FrontierDrugBench: Benchmarking Intrinsic LLM Capabilities Across Drug Discovery and Development",
+      "topic": "research",
+      "item_ids": [
+        "dd43baec6a939736b09c4def"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1ecec9c3c7b6c029",
+      "representative_title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "topic": "research",
+      "item_ids": [
+        "0f9b89e6c71644d7492d0e6d"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-15e5b4c67440787c",
+      "representative_title": "Right for the Wrong Reasons: Trivial Shortcuts in Audio Deepfake Datasets",
+      "topic": "research",
+      "item_ids": [
+        "cb049a0429ee983c9fcac5d5"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-daa1c97fdebe9361",
+      "representative_title": "GoodCodeBench: Evaluating Repository-Level Maintainability Agents from Real Code Reviews",
+      "topic": "research",
+      "item_ids": [
+        "da39e077a2e1536b27a97560"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-59c1d3c9c32e4bf0",
+      "representative_title": "Feynman-0 Flash: First Steps Toward Scalable RL on Science Tasks",
+      "topic": "research",
+      "item_ids": [
+        "b18dcfe251ddfd5a74366b81"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e0d5c08be94178ec",
+      "representative_title": "Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents",
+      "topic": "research",
+      "item_ids": [
+        "fd445eafc6955aa358f54fdb"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7c2a1251b1591f48",
+      "representative_title": "Harmful Content Is Not Enough: Continuation Framing Moderates In-Context Emergent Misalignment",
+      "topic": "research",
+      "item_ids": [
+        "be9f87a4a5d1a7cca64241b1"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d0fd5d37ffc19aeb",
+      "representative_title": "Learning Reusable Skills from Self-Correction for Mathematical Reasoning",
+      "topic": "research",
+      "item_ids": [
+        "91917ab3b3696b36b5375418"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-c3ff1ac9bf9011c6",
+      "representative_title": "LongEarth-Seek: Keeping Long-Horizon Remote Sensing Reasoning on Track through Process-Guided Evidence Seeking",
+      "topic": "research",
+      "item_ids": [
+        "5e5dcf61842a003d9a9e269a"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-59b9946cc3ed6ff1",
+      "representative_title": "QuadLoom: Agentic Edge-Flow Planning and Construction for Quad Mesh Retopology",
+      "topic": "research",
+      "item_ids": [
+        "733074f09301f665d6bafab0"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1929a7050137b15a",
+      "representative_title": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
+      "topic": "research",
+      "item_ids": [
+        "716eec32ba957f21f1657923"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4398adac58e37c4e",
+      "representative_title": "Downstream Transfer of Scaling in Molecular Language Models",
+      "topic": "research",
+      "item_ids": [
+        "75fefff5b553fb104c9a7553"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-3341866d5c55af8d",
+      "representative_title": "A Task-Level Analysis of Terminal-Bench-Science",
+      "topic": "research",
+      "item_ids": [
+        "5e4296fa2a56f6bf2e4feac1"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-946f40d033f13abf",
+      "representative_title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "topic": "research",
+      "item_ids": [
+        "3c2319ce4cb5247878b9686d"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-28b22345f93de38a",
+      "representative_title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "topic": "research",
+      "item_ids": [
+        "11961611e4b4838a00456744"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2ffcbc3860c74b83",
+      "representative_title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+      "topic": "research",
+      "item_ids": [
+        "26922be9bac95460b8e43318"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8327db9910eea500",
+      "representative_title": "I Told You Not To: Coding Agents Break Owner Rules They Can Still See",
+      "topic": "research",
+      "item_ids": [
+        "be679b74d9da13e0f1b7af34"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-40f80cdf6f29a4fb",
+      "representative_title": "Freeze the Claim, Adapt the Evidence Workflow: Fine-Grained Fact Verification with Multi-Agent Systems",
+      "topic": "research",
+      "item_ids": [
+        "6c381c34d821486ee8cd0b3b"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e40bf08ca7ff8bc5",
+      "representative_title": "Redundancy as Insurance: Supervised Feature Selection for Doubly Incomplete Multi-View Multi-Label Data",
+      "topic": "research",
+      "item_ids": [
+        "fab8e92771598bf260b76a86"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e9c3d32da30b290b",
+      "representative_title": "Official site update: new dwarf planet hidden in public data",
+      "topic": "harness",
+      "item_ids": [
+        "0f2d1c782b0ce8d4256e5f13"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8ca975d6aa1ad4c5",
+      "representative_title": "Article Dec 8, 2026 Claude Tag is now generally available in Slack Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team. Claude Tag",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "3c9cb5abeff969ad31cd6c4c"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6a8c208eecfb56e8",
+      "representative_title": "Article Nov 23, 2026 Zero data retention with Enterprise Frontier Safeguards is now in beta Claude Platform",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "b53558d620676ec22ad88050"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-23547bee74817192",
+      "representative_title": "0.175.0",
+      "topic": "harness",
+      "item_ids": [
+        "ef941f27734bd4e9bad55939"
+      ],
+      "source_ids": [
+        "release:openai/codex"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a8e9671698a6224d",
+      "representative_title": "langgraph==1.3.0",
+      "topic": "runtime",
+      "item_ids": [
+        "7873e7949cbd3c0073806f98"
+      ],
+      "source_ids": [
+        "release:langchain-ai/langgraph"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-551f17e8707e3c47",
+      "representative_title": "Odyssey’s path to real-time world model inference on Amazon EC2 P6-B200",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "aa09e4830182a400b8348229"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-25f144f91acffdf3",
+      "representative_title": "Get transcripts in seconds with the new Amazon Transcribe synchronous API",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "dbbca72cae11f6bb20b8fffd"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ee680e2c9e4a2277",
+      "representative_title": "OpenShell v0.1.12",
+      "topic": "sandbox",
+      "item_ids": [
+        "22bf3cf073d482b6566489c8"
+      ],
+      "source_ids": [
+        "release:NVIDIA/OpenShell"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-dc1ca4fc9945be1d",
+      "representative_title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "topic": "research",
+      "item_ids": [
+        "4816f202c85eefc0393d95a3"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d62fe8a4ab667aa1",
+      "representative_title": "How CentralSquare builds and tests software with AI-driven development",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "87c407d6c8627645844cb72a"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f8c826fe3e44db21",
+      "representative_title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "25cabf7b0ce6901d03edd829"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-65b0216e64b4991f",
+      "representative_title": "Article Dec 8, 2026 Workload Authorization Grant: an open standard for secure agent access Claude Managed Agents Claude Tag",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "407ecc61b0307a0a6098a575"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d7796417b22d23a5",
+      "representative_title": "Article Dec 8, 2026 Bringing QuickBooks Financial Platform into Claude Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved. Claude",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "ab9cd625da72c11546e9e636"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-16e778e25ebac2d7",
+      "representative_title": "Scaling a coordinated response to critical vulnerabilities",
+      "topic": "harness",
+      "item_ids": [
+        "ed1489c8631c87b39cf4db22"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2e52656cf353c058",
+      "representative_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+      "topic": "harness",
+      "item_ids": [
+        "dd8cfd0a4d0efedb24b39632"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6c411dc4239d589b",
+      "representative_title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "topic": "harness",
+      "item_ids": [
+        "65949432abcb606cdc9b2665"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-24a6e82642490110",
+      "representative_title": "Nano Banana 3 brings precise creative control to your images",
+      "topic": "research",
+      "item_ids": [
+        "d8b919d25b6982d045125666"
+      ],
+      "source_ids": [
+        "deepmind-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-62ec3643a998bc27",
+      "representative_title": "v1.67.0",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "20ed51252f665162b775df49"
+      ],
+      "source_ids": [
+        "release:OpenHands/software-agent-sdk"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b27a45c878ba6539",
+      "representative_title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "topic": "harness",
+      "item_ids": [
+        "6e720a665ec56d087e1ee869"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-c3122542047aef53",
+      "representative_title": "Millennium expands access to OpenAI models and expertise",
+      "topic": "harness",
+      "item_ids": [
+        "9d9823e93f22dcd61429d201"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-864fa26e0ec5c3fd",
+      "representative_title": "Official site update: ipo close",
+      "topic": "harness",
+      "item_ids": [
+        "fd109fdc361c3cd3d5827b79"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-db1973077b001555",
+      "representative_title": "Official site update: social science rct",
+      "topic": "harness",
+      "item_ids": [
+        "a394222af432e9a5baecc19c"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-ed332f2352121fd6",
+      "representative_title": "Official site update: 2026 03",
+      "topic": "harness",
+      "item_ids": [
+        "7eaeaa77eead07fd0c3ab412"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d5e9b4e5ae45b7da",
+      "representative_title": "Post-quantum SSH on the Hub",
+      "topic": "research",
+      "item_ids": [
+        "21baa3a3dd6fd4ff7e596c62"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-320a21e31e78a9b8",
+      "representative_title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "483bcfaa2ccaca1f83316237"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4de3efe3162357ed",
+      "representative_title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "topic": "harness",
+      "item_ids": [
+        "cc0676b033594f75df681dc0"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9dd148dda3dd01f6",
+      "representative_title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "0a6cf23fae54b1592517241f"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-142db1db039fd4ed",
+      "representative_title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "cae403aa88f4b43af47f035a"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0b78239ab44d3a42",
+      "representative_title": "How Commonwealth Bank of Australia built agentic data lineage",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "7f1398a1090283f62ae4d3d7"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e721bcd629e9dbd9",
+      "representative_title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "8069a655fcba98ba42cde8dc"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7c628d97663ae434",
+      "representative_title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "2f2d2e3fd7ebac378d37a388"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-269afc84d8ed44b5",
+      "representative_title": "Migrate your Microsoft Copilot agents to AWS Quick",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "142aa9f43e00ccb60a631001"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e5db84d640ace2ea",
+      "representative_title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "9d04c49e3093fcea1f7db155"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7f51bc5b9b048d69",
+      "representative_title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "cafe407e15cc20293423f750"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2594c3d0241709b3",
+      "representative_title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "cf18fa2166070d34171e512e"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-26bfe4a1c44193f2",
+      "representative_title": "How to use prompt caching for LLMs on Amazon SageMaker AI",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "a5d50d19e9540f4c9cd0da97"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d704d4472c989426",
+      "representative_title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "4b562a59625064d23bf72783"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-68369ac16d821292",
+      "representative_title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "4716c340cf6c98aca5e12df4"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-33c0fa3d19b04fdd",
+      "representative_title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "a06fa86d21e221af7f165ed5"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-83e4ff5cf62b013a",
+      "representative_title": "Foundation first: an agentic approach to foundation model development",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "f57475ea4bbcf2bde6ad482f"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-803314a2916511df",
+      "representative_title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "55696ae3def32306d68d9fdf"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-46c30bea41eb93d6",
+      "representative_title": "langgraph-cli==0.5.0",
+      "topic": "runtime",
+      "item_ids": [
+        "bc74c95d74d2bc90312deae8"
+      ],
+      "source_ids": [
+        "release:langchain-ai/langgraph"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-af3bda7340a05f57",
+      "representative_title": "Harness Adapters for All, Now!",
+      "topic": "research",
+      "item_ids": [
+        "d46886757902f8d6781075dd"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    }
+  ],
+  "usage_note": "Unverified candidates: verify first-party evidence, actual event time and independent sources before any trend/claim update."
+}

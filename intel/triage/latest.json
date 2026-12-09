@@ -1,42 +1,156 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-08T07:49:44+00:00",
-  "snapshot_generated_at": "2026-12-08T07:49:36+00:00",
-  "beijing_date": "2026-12-08",
+  "generated_at": "2026-12-09T07:00:02+00:00",
+  "snapshot_generated_at": "2026-12-09T06:59:54+00:00",
+  "beijing_date": "2026-12-09",
   "kind": "unverified_editorial_review_queue",
-  "count": 19,
-  "eligible_item_count": 49,
+  "count": 30,
+  "eligible_item_count": 63,
   "topic_distribution": {
-    "cloud-agent": 5,
-    "harness": 6,
-    "research": 7,
-    "runtime": 1
+    "cloud-agent": 9,
+    "harness": 9,
+    "research": 9,
+    "runtime": 2,
+    "sandbox": 1
   },
   "source_distribution": {
     "anthropic-site": 4,
     "arxiv-cs-ai": 5,
     "aws-ml": 5,
+    "claude-announcements": 3,
+    "deepmind-blog": 1,
     "google-ai": 1,
-    "huggingface-blog": 2,
-    "openai-news": 1,
-    "release:langchain-ai/langgraph": 1
+    "huggingface-blog": 3,
+    "openai-news": 3,
+    "release:NVIDIA/OpenShell": 1,
+    "release:OpenHands/software-agent-sdk": 1,
+    "release:langchain-ai/langgraph": 2,
+    "release:openai/codex": 1
   },
   "items": [
     {
-      "item_id": "4f74d0be62886077cb1d8596",
-      "candidate_id": "ec-4f74d0be62886077",
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "item_id": "6e720a665ec56d087e1ee869",
+      "candidate_id": "ec-6e720a665ec56d08",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-05T09:00:00+00:00",
-      "review_order_score": 7,
+      "claimed_published_at": "2026-12-08T08:00:00+00:00",
+      "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "9d9823e93f22dcd61429d201",
+      "candidate_id": "ec-9d9823e93f22dcd6",
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "ed1489c8631c87b39cf4db22",
+      "candidate_id": "ec-ed1489c8631c87b3",
+      "title": "Scaling a coordinated response to critical vulnerabilities",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-08T18:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "d8b919d25b6982d045125666",
+      "candidate_id": "ec-d8b919d25b6982d0",
+      "title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
+      "source_id": "deepmind-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-08T14:20:38+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "20ed51252f665162b775df49",
+      "candidate_id": "ec-20ed51252f665162",
+      "title": "v1.67.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.67.0",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-08T11:42:29+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "ef941f27734bd4e9bad55939",
+      "candidate_id": "ec-ef941f27734bd4e9",
+      "title": "0.175.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.175.0",
+      "source_id": "release:openai/codex",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-09T01:53:45+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "7873e7949cbd3c0073806f98",
+      "candidate_id": "ec-7873e7949cbd3c00",
+      "title": "langgraph==1.3.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.0",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-08T22:33:18+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -50,6 +164,24 @@
       "topic": "runtime",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-07T14:57:46+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "22bf3cf073d482b6566489c8",
+      "candidate_id": "ec-22bf3cf073d482b6",
+      "title": "OpenShell v0.1.12",
+      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.12",
+      "source_id": "release:NVIDIA/OpenShell",
+      "source_kind": "github_release",
+      "topic": "sandbox",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-08T21:06:04+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -95,6 +227,24 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "25cabf7b0ce6901d03edd829",
+      "candidate_id": "ec-25cabf7b0ce6901d",
+      "title": "Deploy AI agents with layered, policy-governed isolation using Strands Box on Amazon Bedrock AgentCore runtime",
+      "url": "https://aws.amazon.com/blogs/machine-learning/deploy-ai-agents-with-layered-policy-governed-isolation-using-strands-box-on-amazon-bedrock-agentcore-runtime",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-08T19:17:05+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "2f2d2e3fd7ebac378d37a388",
       "candidate_id": "ec-2f2d2e3fd7ebac37",
       "title": "Bring dashboards, datasets, and agents into one AWS Quick conversation",
@@ -131,28 +281,64 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "483bcfaa2ccaca1f83316237",
-      "candidate_id": "ec-483bcfaa2ccaca1f",
-      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
+      "item_id": "3c9cb5abeff969ad31cd6c4c",
+      "candidate_id": "ec-3c9cb5abeff969ad",
+      "title": "Article Dec 8, 2026 Claude Tag is now generally available in Slack Tag @Claude in Slack like a teammate or have it monitor a channel to triage, investigate, and finish work alongside your team. Claude Tag",
+      "url": "https://claude.com/resources/articles/claude-tag-generally-available-in-slack",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
       "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-07T21:20:42+00:00",
+      "source_priority": "P0",
+      "claimed_published_at": null,
       "review_order_score": 5,
       "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "4dc1b7a8c0508de0bbdad860",
-      "candidate_id": "ec-4dc1b7a8c0508de0",
-      "title": "Official site update: joint statement cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "item_id": "407ecc61b0307a0a6098a575",
+      "candidate_id": "ec-407ecc61b0307a0a",
+      "title": "Article Dec 8, 2026 Workload Authorization Grant: an open standard for secure agent access Claude Managed Agents Claude Tag",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "ab9cd625da72c11546e9e636",
+      "candidate_id": "ec-ab9cd625da72c115",
+      "title": "Article Dec 8, 2026 Bringing QuickBooks Financial Platform into Claude Intuit’s QuickBooks and Accountant Suite plugins let businesses and accountants manage their books in Claude and review changes before they're saved. Claude",
+      "url": "https://claude.com/resources/articles/intuit-quickbooks-in-claude",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "0f2d1c782b0ce8d4256e5f13",
+      "candidate_id": "ec-0f2d1c782b0ce8d4",
+      "title": "Official site update: new dwarf planet hidden in public data",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -221,15 +407,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "cc0676b033594f75df681dc0",
-      "candidate_id": "ec-cc0676b033594f75",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "item_id": "65949432abcb606cdc9b2665",
+      "candidate_id": "ec-65949432abcb606c",
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
       "source_id": "google-ai",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-07T18:00:00+00:00",
+      "claimed_published_at": "2026-12-08T17:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -239,15 +425,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "141d4b035a351248b80e63d5",
-      "candidate_id": "ec-141d4b035a351248",
-      "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-      "url": "https://arxiv.org/abs/2612.05986",
+      "item_id": "0f9b89e6c71644d7492d0e6d",
+      "candidate_id": "ec-0f9b89e6c71644d7",
+      "title": "UnderPar: A Budget-Capped LLM Agent Harness for Lean Proof Optimization",
+      "url": "https://arxiv.org/abs/2612.07926",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "claimed_published_at": "2026-12-09T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -257,15 +443,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "17f1859d27bd69a9dfea6355",
-      "candidate_id": "ec-17f1859d27bd69a9",
-      "title": "When AI Fails, What's Next? A Data-Driven Taxonomy of Real-World AI Incident Responses",
-      "url": "https://arxiv.org/abs/2603.04259",
+      "item_id": "11961611e4b4838a00456744",
+      "candidate_id": "ec-11961611e4b4838a",
+      "title": "VerticalExploit: Will Agents Exploit to Finish the Job?",
+      "url": "https://arxiv.org/abs/2612.08340",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "claimed_published_at": "2026-12-09T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -275,15 +461,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "2b8920830cb1955eb4bb5641",
-      "candidate_id": "ec-2b8920830cb1955e",
-      "title": "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
-      "url": "https://arxiv.org/abs/2612.01144",
+      "item_id": "26922be9bac95460b8e43318",
+      "candidate_id": "ec-26922be9bac95460",
+      "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
+      "url": "https://arxiv.org/abs/2612.08766",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "claimed_published_at": "2026-12-09T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -293,15 +479,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "46e545a19bbe9945cb12b33e",
-      "candidate_id": "ec-46e545a19bbe9945",
-      "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
-      "url": "https://arxiv.org/abs/2612.05758",
+      "item_id": "3c2319ce4cb5247878b9686d",
+      "candidate_id": "ec-3c2319ce4cb52478",
+      "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+      "url": "https://arxiv.org/abs/2612.08034",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "claimed_published_at": "2026-12-09T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -311,15 +497,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "518a58044e1874df07ce4bc2",
-      "candidate_id": "ec-518a58044e1874df",
-      "title": "Causal Semantic Communications via Constructive Abstractions",
-      "url": "https://arxiv.org/abs/2612.05427",
+      "item_id": "5e4296fa2a56f6bf2e4feac1",
+      "candidate_id": "ec-5e4296fa2a56f6bf",
+      "title": "A Task-Level Analysis of Terminal-Bench-Science",
+      "url": "https://arxiv.org/abs/2612.11203",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-08T05:00:00+00:00",
+      "claimed_published_at": "2026-12-09T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -347,6 +533,24 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "4816f202c85eefc0393d95a3",
+      "candidate_id": "ec-4816f202c85eefc0",
+      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+      "url": "https://huggingface.co/blog/allenai/specter3",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-08T20:06:21+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "d46886757902f8d6781075dd",
       "candidate_id": "ec-d46886757902f8d6",
       "title": "Harness Adapters for All, Now!",
@@ -356,11 +560,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-07T00:00:00+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
