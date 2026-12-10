@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_ingested_snapshot": "2026-12-09T06:59:54+00:00",
+  "last_ingested_snapshot": "2026-12-10T10:41:06+00:00",
   "bootstrap_note": "Two independently verified candidates recovered from the successful 2026-10-22 ingestion artifact. This is not the full 54-item ledger; the next scheduled collector will merge all available items.",
   "candidates": {
     "ec-001cd33c965241bc": {
@@ -1137,7 +1137,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T17:08:31+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "0a6cf23fae54b1592517241f"
       ],
@@ -1735,7 +1735,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "0f2d1c782b0ce8d4256e5f13"
       ],
@@ -2211,6 +2211,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-12b3ccb3a18c97f8": {
+      "id": "ec-12b3ccb3a18c97f8",
+      "title": "v1.68.0",
+      "topic": "cloud-agent",
+      "source_kind": "github_release",
+      "published_at": "2026-12-10T09:26:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "12b3ccb3a18c97f8be2d948b"
+      ],
+      "sources": [
+        {
+          "item_id": "12b3ccb3a18c97f8be2d948b",
+          "source_id": "release:OpenHands/software-agent-sdk",
+          "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.68.0",
+          "published_at": "2026-12-10T09:26:00+00:00",
+          "title": "v1.68.0",
+          "first_discovered_at": "2026-12-10T10:41:06+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-13068fccecc1e20b": {
       "id": "ec-13068fccecc1e20b",
       "title": "Customize answers per tenant in Amazon Bedrock Managed Knowledge Base",
@@ -2326,6 +2349,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-13ca2d5e8a0595b5": {
+      "id": "ec-13ca2d5e8a0595b5",
+      "title": "langgraph-sdk==0.4.15",
+      "topic": "runtime",
+      "source_kind": "github_release",
+      "published_at": "2026-12-10T00:54:58+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "13ca2d5e8a0595b54c9b2ac5"
+      ],
+      "sources": [
+        {
+          "item_id": "13ca2d5e8a0595b54c9b2ac5",
+          "source_id": "release:langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15",
+          "published_at": "2026-12-10T00:54:58+00:00",
+          "title": "langgraph-sdk==0.4.15",
+          "first_discovered_at": "2026-12-10T10:41:06+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-13d3d4d4d5d9715b": {
       "id": "ec-13d3d4d4d5d9715b",
       "title": "Deletion Sensitivity Is a Property of the Model: A Three-Condition Measurement across Seven Open Reasoning Models",
@@ -2402,7 +2448,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:24:27+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "142aa9f43e00ccb60a631001"
       ],
@@ -2552,6 +2598,29 @@
           "published_at": "2026-11-02T05:00:00+00:00",
           "title": "MoLRSI: A Recursive Self-Improving AI agent for Molecular Discovery",
           "first_discovered_at": "2026-10-30T12:45:58+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-165bd755a4e2d7c9": {
+      "id": "ec-165bd755a4e2d7c9",
+      "title": "Enable safe agentic payments through your agent with AgentCore payments",
+      "topic": "cloud-agent",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T17:59:42+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "165bd755a4e2d7c94508b20e"
+      ],
+      "sources": [
+        {
+          "item_id": "165bd755a4e2d7c94508b20e",
+          "source_id": "aws-ml",
+          "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
+          "published_at": "2026-12-09T17:59:42+00:00",
+          "title": "Enable safe agentic payments through your agent with AgentCore payments",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -3646,6 +3715,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-1d9e9ff7a36c0f55": {
+      "id": "ec-1d9e9ff7a36c0f55",
+      "title": "Article Dec 9, 2026 Keep agents working while they wait for tools Claude Platform Claude Managed Agents",
+      "topic": "cloud-agent",
+      "source_kind": "official_listing",
+      "published_at": null,
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "1d9e9ff7a36c0f55144c4998"
+      ],
+      "sources": [
+        {
+          "item_id": "1d9e9ff7a36c0f55144c4998",
+          "source_id": "claude-announcements",
+          "url": "https://claude.com/resources/articles/async-tools",
+          "published_at": null,
+          "title": "Article Dec 9, 2026 Keep agents working while they wait for tools Claude Platform Claude Managed Agents",
+          "first_discovered_at": "2026-12-10T10:41:06+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-1da987a218b173eb": {
       "id": "ec-1da987a218b173eb",
       "title": "Workflow context for AI agents with Smartsheet MCP on AWS",
@@ -3975,7 +4067,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-08T11:42:29+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "20ed51252f665162b775df49"
       ],
@@ -4113,7 +4205,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T00:00:00+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "21baa3a3dd6fd4ff7e596c62"
       ],
@@ -4228,7 +4320,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-08T21:06:04+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "22bf3cf073d482b6566489c8"
       ],
@@ -4309,6 +4401,29 @@
           "published_at": "2026-10-22T16:25:57+00:00",
           "title": "How Rescale built an AI triage agent with Strands Agents and AI-DLC",
           "first_discovered_at": "2026-10-22T17:05:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-23c47f6afdd80ace": {
+      "id": "ec-23c47f6afdd80ace",
+      "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "23c47f6afdd80aceb631c93d"
+      ],
+      "sources": [
+        {
+          "item_id": "23c47f6afdd80aceb631c93d",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.13350",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "The Hegel Machine: Epistemic Recursive Self-Improvement Where the History of Assumptions Is the Theory Itself",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -4497,6 +4612,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-251b5df63c99d695": {
+      "id": "ec-251b5df63c99d695",
+      "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "251b5df63c99d6954bca2881"
+      ],
+      "sources": [
+        {
+          "item_id": "251b5df63c99d6954bca2881",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.06911",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "What Are We Actually Measuring? A Harness Sensitivity Audit (HSA) for Agent Benchmarks",
+          "first_discovered_at": "2026-12-07T07:56:16+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-252684366be4bd9d": {
       "id": "ec-252684366be4bd9d",
       "title": "Official site update: christopher stubbs joins long term benefit trust",
@@ -4573,7 +4711,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T19:17:05+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "25cabf7b0ce6901d03edd829"
       ],
@@ -4635,6 +4773,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-266ec298fa264a25": {
+      "id": "ec-266ec298fa264a25",
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "266ec298fa264a250a2848c5"
+      ],
+      "sources": [
+        {
+          "item_id": "266ec298fa264a250a2848c5",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.13082",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-26922be9bac95460": {
       "id": "ec-26922be9bac95460",
       "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
@@ -4654,6 +4815,29 @@
           "published_at": "2026-12-09T05:00:00+00:00",
           "title": "Social Harness: Continual Self-Improvement for Robot Social Intelligence",
           "first_discovered_at": "2026-12-08T18:09:39+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-26952e65069fcfcc": {
+      "id": "ec-26952e65069fcfcc",
+      "title": "Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "26952e65069fcfccdc92d86f"
+      ],
+      "sources": [
+        {
+          "item_id": "26952e65069fcfccdc92d86f",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.12496",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -4865,6 +5049,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-28093f77227eb7cb": {
+      "id": "ec-28093f77227eb7cb",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T19:14:53+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "28093f77227eb7cb76965558"
+      ],
+      "sources": [
+        {
+          "item_id": "28093f77227eb7cb76965558",
+          "source_id": "huggingface-blog",
+          "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+          "published_at": "2026-12-09T19:14:53+00:00",
+          "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-2881cbbb894ca064": {
       "id": "ec-2881cbbb894ca064",
       "title": "HealthCLBench:Evaluating Context Learning in Health Conversations through Controlled Case Clusters",
@@ -4953,6 +5160,29 @@
           "published_at": "2026-11-25T05:00:00+00:00",
           "title": "mini-psych-agent: Evaluating Human-Like Behavior in LLM Agents through Interactive Psychological Environments",
           "first_discovered_at": "2026-11-24T09:45:39+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-2973dea73102431d": {
+      "id": "ec-2973dea73102431d",
+      "title": "Article Dec 9, 2026 Find and build on artifacts your coworkers share A new Explore page helps your team find what coworkers share, plus a public page for ideas Claude apps",
+      "topic": "cloud-agent",
+      "source_kind": "official_listing",
+      "published_at": null,
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "2973dea73102431d07577942"
+      ],
+      "sources": [
+        {
+          "item_id": "2973dea73102431d07577942",
+          "source_id": "claude-announcements",
+          "url": "https://claude.com/resources/articles/explore-artifacts",
+          "published_at": null,
+          "title": "Article Dec 9, 2026 Find and build on artifacts your coworkers share A new Explore page helps your team find what coworkers share, plus a public page for ideas Claude apps",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -5516,7 +5746,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:24:34+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "2f2d2e3fd7ebac378d37a388"
       ],
@@ -5850,6 +6080,29 @@
           "published_at": "2026-10-30T17:27:45+00:00",
           "title": "Configure the ChatGPT desktop app with Amazon Bedrock in AWS GovCloud (US)",
           "first_discovered_at": "2026-10-30T22:14:19+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-31ce154c793d831c": {
+      "id": "ec-31ce154c793d831c",
+      "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "31ce154c793d831c0cc1b79c"
+      ],
+      "sources": [
+        {
+          "item_id": "31ce154c793d831c0cc1b79c",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.11873",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -6567,6 +6820,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-396a5312683f30c4": {
+      "id": "ec-396a5312683f30c4",
+      "title": "langgraph==1.3.1",
+      "topic": "runtime",
+      "source_kind": "github_release",
+      "published_at": "2026-12-10T01:28:12+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "396a5312683f30c47e9b8667"
+      ],
+      "sources": [
+        {
+          "item_id": "396a5312683f30c47e9b8667",
+          "source_id": "release:langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+          "published_at": "2026-12-10T01:28:12+00:00",
+          "title": "langgraph==1.3.1",
+          "first_discovered_at": "2026-12-10T10:41:06+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-399318a9ca783ebc": {
       "id": "ec-399318a9ca783ebc",
       "title": "SkillEarth: Teaching General-Purpose Agents to Act on Earth via Skill Evolution",
@@ -6586,6 +6862,29 @@
           "published_at": "2026-11-18T05:00:00+00:00",
           "title": "SkillEarth: Teaching General-Purpose Agents to Act on Earth via Skill Evolution",
           "first_discovered_at": "2026-11-13T19:36:21+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-39b148bd8d8c4167": {
+      "id": "ec-39b148bd8d8c4167",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T00:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "39b148bd8d8c41677030d35e"
+      ],
+      "sources": [
+        {
+          "item_id": "39b148bd8d8c41677030d35e",
+          "source_id": "huggingface-blog",
+          "url": "https://huggingface.co/blog/recall-eval",
+          "published_at": "2026-12-09T00:00:00+00:00",
+          "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -6965,7 +7264,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "3c9cb5abeff969ad31cd6c4c"
       ],
@@ -7402,7 +7701,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "407ecc61b0307a0a6098a575"
       ],
@@ -7625,6 +7924,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-42e3253ec9e531e3": {
+      "id": "ec-42e3253ec9e531e3",
+      "title": "Official site update: multi agent governance",
+      "topic": "harness",
+      "source_kind": "official_sitemap",
+      "published_at": null,
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "42e3253ec9e531e3ea42e8b6"
+      ],
+      "sources": [
+        {
+          "item_id": "42e3253ec9e531e3ea42e8b6",
+          "source_id": "anthropic-site",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "published_at": null,
+          "title": "Official site update: multi agent governance",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-4307222bc7e5f2e4": {
       "id": "ec-4307222bc7e5f2e4",
       "title": "Official site update: claude sonnet 5",
@@ -7754,6 +8076,29 @@
           "published_at": "2026-11-13T05:00:00+00:00",
           "title": "AutoQS: Automated Quantization Strategy Design with Large Language Models",
           "first_discovered_at": "2026-11-10T14:46:43+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-43db9794c5546acd": {
+      "id": "ec-43db9794c5546acd",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T17:04:49+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "43db9794c5546acd7bc55447"
+      ],
+      "sources": [
+        {
+          "item_id": "43db9794c5546acd7bc55447",
+          "source_id": "huggingface-blog",
+          "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+          "published_at": "2026-12-09T17:04:49+00:00",
+          "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -7988,6 +8333,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-466881bcb0cbd49c": {
+      "id": "ec-466881bcb0cbd49c",
+      "title": "Detection of AI-generated text in titles and abstracts of fifteen rheumatology journals (2021-2026)",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "466881bcb0cbd49c8ff3344b"
+      ],
+      "sources": [
+        {
+          "item_id": "466881bcb0cbd49c8ff3344b",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.13497",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "Detection of AI-generated text in titles and abstracts of fifteen rheumatology journals (2021-2026)",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-46e545a19bbe9945": {
       "id": "ec-46e545a19bbe9945",
       "title": "Deciding before AI advice: Greater perceived ownership, no later advantage in health-claim verification",
@@ -8018,7 +8386,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:15:32+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "4716c340cf6c98aca5e12df4"
       ],
@@ -8110,7 +8478,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T20:06:21+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "4816f202c85eefc0393d95a3"
       ],
@@ -8156,7 +8524,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T21:20:42+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "483bcfaa2ccaca1f83316237"
       ],
@@ -8386,7 +8754,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:16:39+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "4b562a59625064d23bf72783"
       ],
@@ -8444,6 +8812,29 @@
           "published_at": "2026-12-07T16:01:53+00:00",
           "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
           "first_discovered_at": "2026-12-08T01:53:12+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-4b8a44287f2a44b6": {
+      "id": "ec-4b8a44287f2a44b6",
+      "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "4b8a44287f2a44b6e21c3184"
+      ],
+      "sources": [
+        {
+          "item_id": "4b8a44287f2a44b6e21c3184",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.07555",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "Private in Isolation, Revealing in Sequence: Privacy Games for Multi-Turn LLM Prompts",
+          "first_discovered_at": "2026-12-07T07:56:16+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -9611,6 +10002,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-54189a0cdb2a6dae": {
+      "id": "ec-54189a0cdb2a6dae",
+      "title": "Robin Desktop v0.3.25",
+      "topic": "cloud-agent",
+      "source_kind": "github_release",
+      "published_at": "2026-12-09T16:20:18+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "54189a0cdb2a6dae41776646"
+      ],
+      "sources": [
+        {
+          "item_id": "54189a0cdb2a6dae41776646",
+          "source_id": "release:langchain-ai/open-swe",
+          "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.25",
+          "published_at": "2026-12-09T16:20:18+00:00",
+          "title": "Robin Desktop v0.3.25",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-542ed0bcb34611a3": {
       "id": "ec-542ed0bcb34611a3",
       "title": "Beyond the KV cache: Training and serving i14’s Laplace 3B linear attention model on AWS Trainium2 with native PyTorch",
@@ -9653,6 +10067,29 @@
           "published_at": "2026-12-03T05:00:00+00:00",
           "title": "Personalization of Machine Learning Fear Predictions for Exposure Therapy",
           "first_discovered_at": "2026-12-02T17:44:57+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-5447404dba1b3d5f": {
+      "id": "ec-5447404dba1b3d5f",
+      "title": "TS-Merging:Temporal Feature-Aware Dynamic Model Merging for Time Series Forecasting",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "5447404dba1b3d5fd7612b26"
+      ],
+      "sources": [
+        {
+          "item_id": "5447404dba1b3d5fd7612b26",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.12700",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "TS-Merging:Temporal Feature-Aware Dynamic Model Merging for Time Series Forecasting",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -10630,7 +11067,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-09T05:00:00+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "5e4296fa2a56f6bf2e4feac1"
       ],
@@ -11037,6 +11474,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-61095a3fe4dcfee4": {
+      "id": "ec-61095a3fe4dcfee4",
+      "title": "MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "61095a3fe4dcfee45392a7c8"
+      ],
+      "sources": [
+        {
+          "item_id": "61095a3fe4dcfee45392a7c8",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.13372",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "MotionMontage: Towards Controllable Cinematic Human-Camera Motion Generation",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-6115ca9f4a2ddabe": {
       "id": "ec-6115ca9f4a2ddabe",
       "title": "MAS-Guard: Unified Guardrails from Individual Agents to Multi-Agent LLM Systems",
@@ -11079,6 +11539,29 @@
           "published_at": "2026-11-05T21:04:24+00:00",
           "title": "Getting started with Web Answer on Amazon Bedrock AgentCore",
           "first_discovered_at": "2026-11-06T02:44:03+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-61530c50297d2d9a": {
+      "id": "ec-61530c50297d2d9a",
+      "title": "v2.16.1",
+      "topic": "harness",
+      "source_kind": "github_release",
+      "published_at": "2026-12-09T18:38:31+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "61530c50297d2d9a21f6f72d"
+      ],
+      "sources": [
+        {
+          "item_id": "61530c50297d2d9a21f6f72d",
+          "source_id": "release:google/adk-python",
+          "url": "https://github.com/google/adk-python/releases/tag/v2.16.1",
+          "published_at": "2026-12-09T18:38:31+00:00",
+          "title": "v2.16.1",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -11194,6 +11677,29 @@
           "published_at": "2026-11-19T05:00:00+00:00",
           "title": "Multi-Agent Memory Inconsistency: Where Factual Conflicts Disappear in LLM Agents",
           "first_discovered_at": "2026-11-18T07:16:27+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-62d75eaf1a9fd89d": {
+      "id": "ec-62d75eaf1a9fd89d",
+      "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "62d75eaf1a9fd89d16caa37c"
+      ],
+      "sources": [
+        {
+          "item_id": "62d75eaf1a9fd89d16caa37c",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.07676",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
+          "first_discovered_at": "2026-12-07T07:56:16+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -11665,7 +12171,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T17:00:00+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "65949432abcb606cdc9b2665"
       ],
@@ -11723,6 +12229,29 @@
           "published_at": null,
           "title": "Article Oct 27, 2026 Claude for Financial Advisors Financial advisors can now connect Claude to the custodians, portfolio platforms, CRMs, and planning tools they depend on, along with new skills tailored to the daily work of a financial advisor.",
           "first_discovered_at": "2026-10-27T22:08:09+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-660c2b4af5f1955e": {
+      "id": "ec-660c2b4af5f1955e",
+      "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "660c2b4af5f1955e31bcefc3"
+      ],
+      "sources": [
+        {
+          "item_id": "660c2b4af5f1955e31bcefc3",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.06802",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+          "first_discovered_at": "2026-12-07T07:56:16+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -11994,6 +12523,29 @@
           "published_at": "2026-11-18T00:00:00+00:00",
           "title": "Advancing chip design with OpenAI models",
           "first_discovered_at": "2026-11-18T20:25:44+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-6909a333682d35d0": {
+      "id": "ec-6909a333682d35d0",
+      "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "6909a333682d35d05ef13806"
+      ],
+      "sources": [
+        {
+          "item_id": "6909a333682d35d05ef13806",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.07766",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "Which Facts Deserve a Second Look? Certificate-Guided Evidence Reinspection for Neuro-Symbolic LLM Reasoning",
+          "first_discovered_at": "2026-12-07T07:56:16+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -12534,7 +13086,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T08:00:00+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "6e720a665ec56d087e1ee869"
       ],
@@ -13006,6 +13558,29 @@
           "published_at": "2026-12-01T05:00:00+00:00",
           "title": "Dynamic Reasoning in Next-Gen Detection and Response: An Empirical Study of LLM Triage, Reinforcement Tuning, and Adversarial Evasion",
           "first_discovered_at": "2026-11-26T08:06:19+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-7311b715ac9194c6": {
+      "id": "ec-7311b715ac9194c6",
+      "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "7311b715ac9194c69138e6c1"
+      ],
+      "sources": [
+        {
+          "item_id": "7311b715ac9194c69138e6c1",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.04826",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "OverReach: Permitted MCP Tool Calls That Reach Beyond the Grant",
+          "first_discovered_at": "2026-12-04T07:50:31+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -13539,6 +14114,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-77ca335eb40a330a": {
+      "id": "ec-77ca335eb40a330a",
+      "title": "Robin Desktop v0.3.26",
+      "topic": "cloud-agent",
+      "source_kind": "github_release",
+      "published_at": "2026-12-09T20:30:32+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "77ca335eb40a330a1ab41425"
+      ],
+      "sources": [
+        {
+          "item_id": "77ca335eb40a330a1ab41425",
+          "source_id": "release:langchain-ai/open-swe",
+          "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.26",
+          "published_at": "2026-12-09T20:30:32+00:00",
+          "title": "Robin Desktop v0.3.26",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-77d7d214153f1c79": {
       "id": "ec-77d7d214153f1c79",
       "title": "v1.63.1",
@@ -13569,7 +14167,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-08T22:33:18+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "7873e7949cbd3c0073806f98"
       ],
@@ -13976,6 +14574,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-7c8d3e6a059a5027": {
+      "id": "ec-7c8d3e6a059a5027",
+      "title": "Article Dec 9, 2026 Claude Enterprise supports Microsoft Purview sensitivity labels (MIP) Claude Enterprise Claude apps",
+      "topic": "cloud-agent",
+      "source_kind": "official_listing",
+      "published_at": null,
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "7c8d3e6a059a50274b6fe71c"
+      ],
+      "sources": [
+        {
+          "item_id": "7c8d3e6a059a50274b6fe71c",
+          "source_id": "claude-announcements",
+          "url": "https://claude.com/resources/articles/microsoft-purview-sensitivity-labels",
+          "published_at": null,
+          "title": "Article Dec 9, 2026 Claude Enterprise supports Microsoft Purview sensitivity labels (MIP) Claude Enterprise Claude apps",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-7cbe516dd8f1d6f6": {
       "id": "ec-7cbe516dd8f1d6f6",
       "title": "SplatLab: Autonomous Scientific Discovery for 3DGS Research",
@@ -14351,11 +14972,21 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
-        "7eaeaa77eead07fd0c3ab412"
+        "03869eed392a1481693a7c30",
+        "7eaeaa77eead07fd0c3ab412",
+        "87f4a30668f5329e49154b2f"
       ],
       "sources": [
+        {
+          "item_id": "03869eed392a1481693a7c30",
+          "source_id": "anthropic-site",
+          "url": "https://www.anthropic.com/research/working-papers/2026-01",
+          "published_at": null,
+          "title": "Official site update: 2026 01",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        },
         {
           "item_id": "7eaeaa77eead07fd0c3ab412",
           "source_id": "anthropic-site",
@@ -14363,6 +14994,14 @@
           "published_at": null,
           "title": "Official site update: 2026 03",
           "first_discovered_at": "2026-12-08T01:53:12+00:00"
+        },
+        {
+          "item_id": "87f4a30668f5329e49154b2f",
+          "source_id": "anthropic-site",
+          "url": "https://www.anthropic.com/research/working-papers/2026-02",
+          "published_at": null,
+          "title": "Official site update: 2026 02",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -14374,7 +15013,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:45:13+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "7f1398a1090283f62ae4d3d7"
       ],
@@ -14535,7 +15174,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:25:10+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "8069a655fcba98ba42cde8dc"
       ],
@@ -14965,6 +15604,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-83f53d7fcbd43b0d": {
+      "id": "ec-83f53d7fcbd43b0d",
+      "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T09:18:08+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "83f53d7fcbd43b0dff8ade29"
+      ],
+      "sources": [
+        {
+          "item_id": "83f53d7fcbd43b0dff8ade29",
+          "source_id": "huggingface-blog",
+          "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "published_at": "2026-12-10T09:18:08+00:00",
+          "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
+          "first_discovered_at": "2026-12-10T10:41:06+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-84757a8b6e04ab0d": {
       "id": "ec-84757a8b6e04ab0d",
       "title": "Official site update: roadshow launch",
@@ -15386,7 +16048,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T19:52:51+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "87c407d6c8627645844cb72a"
       ],
@@ -16134,6 +16796,29 @@
           "published_at": null,
           "title": "Official site update: claude for nonprofits",
           "first_discovered_at": "2026-12-02T17:44:57+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-8e6b1c07d0ac437b": {
+      "id": "ec-8e6b1c07d0ac437b",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "topic": "harness",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T16:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "8e6b1c07d0ac437b58100fde"
+      ],
+      "sources": [
+        {
+          "item_id": "8e6b1c07d0ac437b58100fde",
+          "source_id": "openai-news",
+          "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "published_at": "2026-12-09T16:00:00+00:00",
+          "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -17081,6 +17766,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-965a13de89243fa3": {
+      "id": "ec-965a13de89243fa3",
+      "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "965a13de89243fa38f0a8d1d"
+      ],
+      "sources": [
+        {
+          "item_id": "965a13de89243fa38f0a8d1d",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.12500",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-968472e44aae20b1": {
       "id": "ec-968472e44aae20b1",
       "title": "Official site update: economic policy responses",
@@ -17656,6 +18364,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-9aaa3714ce73d712": {
+      "id": "ec-9aaa3714ce73d712",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "topic": "harness",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T18:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "9aaa3714ce73d7126d38cbb6"
+      ],
+      "sources": [
+        {
+          "item_id": "9aaa3714ce73d7126d38cbb6",
+          "source_id": "openai-news",
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "published_at": "2026-12-09T18:00:00+00:00",
+          "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-9afb72f90ef999c6": {
       "id": "ec-9afb72f90ef999c6",
       "title": "CADMAGEDDON: High-Fidelity CAD Reconstruction with Local Inference",
@@ -17870,7 +18601,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:22:10+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "9d04c49e3093fcea1f7db155"
       ],
@@ -17955,6 +18686,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-9d874ddba81c3bbf": {
+      "id": "ec-9d874ddba81c3bbf",
+      "title": "What Memory Do World Models Need?",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "9d874ddba81c3bbf81e9b7ba"
+      ],
+      "sources": [
+        {
+          "item_id": "9d874ddba81c3bbf81e9b7ba",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.13504",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "What Memory Do World Models Need?",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-9d9823e93f22dcd6": {
       "id": "ec-9d9823e93f22dcd6",
       "title": "Millennium expands access to OpenAI models and expertise",
@@ -17962,7 +18716,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T05:00:00+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "9d9823e93f22dcd61429d201"
       ],
@@ -18284,7 +19038,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:13:29+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "a06fa86d21e221af7f165ed5"
       ],
@@ -18434,6 +19188,29 @@
           "published_at": "2026-11-09T05:00:00+00:00",
           "title": "Beyond Accuracy: What Language-Subspace Interventions Capture, Remove, and Improve",
           "first_discovered_at": "2026-11-04T06:07:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-a1d74cdaca3d0ef1": {
+      "id": "ec-a1d74cdaca3d0ef1",
+      "title": "The Nature of Optimization in Deep Learning",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "a1d74cdaca3d0ef1e14de075"
+      ],
+      "sources": [
+        {
+          "item_id": "a1d74cdaca3d0ef1e14de075",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.12284",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "The Nature of Optimization in Deep Learning",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -18652,7 +19429,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "a394222af432e9a5baecc19c"
       ],
@@ -18997,7 +19774,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:19:03+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "a5d50d19e9540f4c9cd0da97"
       ],
@@ -19480,7 +20257,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T21:36:23+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "aa09e4830182a400b8348229"
       ],
@@ -19680,6 +20457,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-ab54aee8fed58cfb": {
+      "id": "ec-ab54aee8fed58cfb",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "topic": "harness",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T17:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "ab54aee8fed58cfbedbc0677"
+      ],
+      "sources": [
+        {
+          "item_id": "ab54aee8fed58cfbedbc0677",
+          "source_id": "google-ai",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research",
+          "published_at": "2026-12-09T17:00:00+00:00",
+          "title": "We’re co-designing an AI research assistant for policymakers.",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-ab93811a40848d5d": {
       "id": "ec-ab93811a40848d5d",
       "title": "Small Heads, Strong Decisions: A Controlled Study of Typed-Decision Models",
@@ -19710,7 +20510,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "ab9cd625da72c11546e9e636"
       ],
@@ -20136,6 +20936,29 @@
           "published_at": "2026-11-11T23:35:47+00:00",
           "title": "OpenAI Codex on Amazon Bedrock",
           "first_discovered_at": "2026-11-12T00:35:12+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-afce53640cc55b89": {
+      "id": "ec-afce53640cc55b89",
+      "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+      "topic": "cloud-agent",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T17:59:36+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "afce53640cc55b89a21af867"
+      ],
+      "sources": [
+        {
+          "item_id": "afce53640cc55b89a21af867",
+          "source_id": "aws-ml",
+          "url": "https://aws.amazon.com/blogs/machine-learning/agentcore-payments-now-supports-agentic-commerce-with-stripe-paypal-and-amazon-pay",
+          "published_at": "2026-12-09T17:59:36+00:00",
+          "title": "AgentCore payments now supports agentic commerce, with Stripe, PayPal and Amazon Pay",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -20653,7 +21476,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-11-25T04:59:02+00:00",
-      "last_seen_at": "2026-11-27T04:26:07+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "b3db646d86cce70fafc8b4dd"
       ],
@@ -20906,7 +21729,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-11-24T06:16:58+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "b53558d620676ec22ad88050"
       ],
@@ -21826,7 +22649,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-07T14:57:46+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "bc74c95d74d2bc90312deae8"
       ],
@@ -23321,7 +24144,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:54:18+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "cae403aa88f4b43af47f035a"
       ],
@@ -23344,7 +24167,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:20:50+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "cafe407e15cc20293423f750"
       ],
@@ -23551,7 +24374,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T18:00:00+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "cc0676b033594f75df681dc0"
       ],
@@ -23896,7 +24719,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-07T16:20:15+00:00",
       "first_seen_at": "2026-12-08T07:49:36+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "cf18fa2166070d34171e512e"
       ],
@@ -24000,6 +24823,29 @@
           "published_at": "2026-10-22T04:00:00+00:00",
           "title": "RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction",
           "first_discovered_at": "2026-10-22T02:13:55+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-d07834eb3d561c92": {
+      "id": "ec-d07834eb3d561c92",
+      "title": "How much water and electricity does AI use?",
+      "topic": "harness",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T09:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "d07834eb3d561c9210d3e331"
+      ],
+      "sources": [
+        {
+          "item_id": "d07834eb3d561c9210d3e331",
+          "source_id": "openai-news",
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+          "published_at": "2026-12-09T09:00:00+00:00",
+          "title": "How much water and electricity does AI use?",
+          "first_discovered_at": "2026-12-10T10:41:06+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -24655,7 +25501,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T14:20:38+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "d8b919d25b6982d045125666"
       ],
@@ -24862,7 +25708,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-09T05:00:00+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "da39e077a2e1536b27a97560"
       ],
@@ -24931,7 +25777,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T21:31:51+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "dbbca72cae11f6bb20b8fffd"
       ],
@@ -25207,7 +26053,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T17:00:00+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "dd8cfd0a4d0efedb24b39632"
       ],
@@ -25890,6 +26736,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-e472e806ce2378d4": {
+      "id": "ec-e472e806ce2378d4",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "topic": "harness",
+      "source_kind": "rss",
+      "published_at": "2026-12-09T22:30:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "e472e806ce2378d49626034f"
+      ],
+      "sources": [
+        {
+          "item_id": "e472e806ce2378d49626034f",
+          "source_id": "google-ai",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+          "published_at": "2026-12-09T22:30:00+00:00",
+          "title": "Try your Google AI Ultra plan in eligible coding agents",
+          "first_discovered_at": "2026-12-10T10:41:06+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-e508e29ae812fe58": {
       "id": "ec-e508e29ae812fe58",
       "title": "Granite Switch 4.1.1 — Update models like you update software",
@@ -26426,7 +27295,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-08T18:00:00+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "ed1489c8631c87b39cf4db22"
       ],
@@ -26695,6 +27564,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-ef488c591331a9f8": {
+      "id": "ec-ef488c591331a9f8",
+      "title": "v0.27.0",
+      "topic": "harness",
+      "source_kind": "github_release",
+      "published_at": "2026-12-09T18:22:19+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "ef488c591331a9f81377af4c"
+      ],
+      "sources": [
+        {
+          "item_id": "ef488c591331a9f81377af4c",
+          "source_id": "release:openai/openai-agents-python",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.27.0",
+          "published_at": "2026-12-09T18:22:19+00:00",
+          "title": "v0.27.0",
+          "first_discovered_at": "2026-12-09T20:43:17+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-ef73bf2ace8ac671": {
       "id": "ec-ef73bf2ace8ac671",
       "title": "FairStress: A deeper evaluation of fairness in LLM decision-making",
@@ -26748,7 +27640,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-09T01:53:45+00:00",
       "first_seen_at": "2026-12-09T06:59:54+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "ef941f27734bd4e9bad55939"
       ],
@@ -27174,6 +28066,29 @@
           "published_at": "2026-12-01T12:00:23+00:00",
           "title": "Voxtral Transcribe 3: Under the hood.",
           "first_discovered_at": "2026-12-02T02:07:30+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-f4b9da5ce572e7fa": {
+      "id": "ec-f4b9da5ce572e7fa",
+      "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "f4b9da5ce572e7fa0a1eb97a"
+      ],
+      "sources": [
+        {
+          "item_id": "f4b9da5ce572e7fa0a1eb97a",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.13675",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -27799,6 +28714,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-fad44d0a7bdba869": {
+      "id": "ec-fad44d0a7bdba869",
+      "title": "Intent Contracts: Taking Tools Away from Agents",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-10T05:00:00+00:00",
+      "first_seen_at": "2026-12-10T10:41:06+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
+      "item_ids": [
+        "fad44d0a7bdba8695d790e1c"
+      ],
+      "sources": [
+        {
+          "item_id": "fad44d0a7bdba8695d790e1c",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2611.24025",
+          "published_at": "2026-12-10T05:00:00+00:00",
+          "title": "Intent Contracts: Taking Tools Away from Agents",
+          "first_discovered_at": "2026-12-09T06:59:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-fafff4292c09fd93": {
       "id": "ec-fafff4292c09fd93",
       "title": "Gemini Intelligence: New features, on more devices",
@@ -28036,7 +28974,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-11-21T03:23:01+00:00",
-      "last_seen_at": "2026-12-09T06:59:54+00:00",
+      "last_seen_at": "2026-12-10T10:41:06+00:00",
       "item_ids": [
         "fd109fdc361c3cd3d5827b79"
       ],
@@ -28449,11 +29387,13 @@
     "11cf6983315e03b571df6538": "ec-11cf6983315e03b5",
     "1259b534687dd8b3171199ff": "ec-1259b534687dd8b3",
     "1274a8235cdb512e4bb70303": "ec-1274a8235cdb512e",
+    "12b3ccb3a18c97f8be2d948b": "ec-12b3ccb3a18c97f8",
     "13068fccecc1e20bf27e0bbb": "ec-13068fccecc1e20b",
     "132a1610954926d47396fad5": "ec-132a1610954926d4",
     "1331f06b08843914d32c96f5": "ec-1331f06b08843914",
     "135951a081c493a8dc098a38": "ec-135951a081c493a8",
     "13a34de7d52df6b34d60df0f": "ec-13a34de7d52df6b3",
+    "13ca2d5e8a0595b54c9b2ac5": "ec-13ca2d5e8a0595b5",
     "13d3d4d4d5d9715ba207e1f7": "ec-13d3d4d4d5d9715b",
     "13e4c95dcbaa6d34090ed25c": "ec-13e4c95dcbaa6d34",
     "141d4b035a351248b80e63d5": "ec-141d4b035a351248",
@@ -28464,6 +29404,7 @@
     "15bddae8a54b7283e7652cc1": "ec-15bddae8a54b7283",
     "15be2ff317bed24c0dcf7014": "ec-15be2ff317bed24c",
     "15db23f231fe269b30407036": "ec-15db23f231fe269b",
+    "165bd755a4e2d7c94508b20e": "ec-165bd755a4e2d7c9",
     "166fd30e0710706ac05ac932": "ec-166fd30e0710706a",
     "1673851a5d77ce2c5516c9f5": "ec-1673851a5d77ce2c",
     "167cc122864d48b1c744ab35": "ec-167cc122864d48b1",
@@ -28512,6 +29453,7 @@
     "1d6c5c59e46e52b936cbc7b9": "ec-1d6c5c59e46e52b9",
     "1d74dce0f0e13e68699ebb85": "ec-1d74dce0f0e13e68",
     "1d80e465e65b9589fb749478": "ec-1d80e465e65b9589",
+    "1d9e9ff7a36c0f55144c4998": "ec-1d9e9ff7a36c0f55",
     "1da987a218b173eb882dffe0": "ec-1da987a218b173eb",
     "1dd4d564a51bc7a725c10c7a": "ec-1dd4d564a51bc7a7",
     "1dda19717c518d488a54cc7f": "ec-1dda19717c518d48",
@@ -28541,6 +29483,7 @@
     "230d7e70e475f7aad0b7693e": "ec-230d7e70e475f7aa",
     "234faaf001c260cca27728a0": "ec-234faaf001c260cc",
     "23aa3d120b551ff011ac2d6d": "ec-23aa3d120b551ff0",
+    "23c47f6afdd80aceb631c93d": "ec-23c47f6afdd80ace",
     "23c4f130369cb97228de4151": "ec-23c4f130369cb972",
     "241a0eb7150b75c2c4dd1c67": "ec-241a0eb7150b75c2",
     "248687c0d7d01c9e238f15a5": "ec-248687c0d7d01c9e",
@@ -28549,13 +29492,16 @@
     "24c1285ad5edaaad29cb254c": "ec-24c1285ad5edaaad",
     "24c6e2121b55d2858d5b21f5": "ec-24c6e2121b55d285",
     "24d6782bb608a7d95d92b481": "ec-24d6782bb608a7d9",
+    "251b5df63c99d6954bca2881": "ec-251b5df63c99d695",
     "252684366be4bd9dc11d1a78": "ec-252684366be4bd9d",
     "25493a43cba550c7fe81484a": "ec-25493a43cba550c7",
     "259ab2eb05b0186eda5bfe18": "ec-259ab2eb05b0186e",
     "25cabf7b0ce6901d03edd829": "ec-25cabf7b0ce6901d",
     "25cd9abe44c04dc31d198ebb": "ec-25cd9abe44c04dc3",
     "25fa4dd18ec78a48a9233cc0": "ec-25fa4dd18ec78a48",
+    "266ec298fa264a250a2848c5": "ec-266ec298fa264a25",
     "26922be9bac95460b8e43318": "ec-26922be9bac95460",
+    "26952e65069fcfccdc92d86f": "ec-26952e65069fcfcc",
     "26b3e231b17f579a62252872": "ec-26b3e231b17f579a",
     "26b4e01c469da5ded83060c3": "ec-26b4e01c469da5de",
     "26ec0c2b091305efd935c920": "ec-26ec0c2b091305ef",
@@ -28565,10 +29511,12 @@
     "27a94ae3e04dac3678ead9ac": "ec-27a94ae3e04dac36",
     "27a9dd31448e30ea2bdc3f24": "ec-27a9dd31448e30ea",
     "27d5fc407b0510b48626dde1": "ec-27d5fc407b0510b4",
+    "28093f77227eb7cb76965558": "ec-28093f77227eb7cb",
     "2881cbbb894ca0640402d91d": "ec-2881cbbb894ca064",
     "29451cfad35c65c6713a33b4": "ec-29451cfad35c65c6",
     "295354ff422b0d4db922748e": "ec-295354ff422b0d4d",
     "296d8db5865e469855901e0e": "ec-296d8db5865e4698",
+    "2973dea73102431d07577942": "ec-2973dea73102431d",
     "2a0eea074486de5dc48b369d": "ec-2a0eea074486de5d",
     "2a38e22ca84c5b257fc835d7": "ec-2a38e22ca84c5b25",
     "2a94205eb176f02ef59ae927": "ec-2a94205eb176f02e",
@@ -28608,6 +29556,7 @@
     "3047d7657748ea760feb4367": "ec-3047d7657748ea76",
     "306779937977416c22a44797": "ec-306779937977416c",
     "30feb7a6b056dc5f2e381edc": "ec-30feb7a6b056dc5f",
+    "31ce154c793d831c0cc1b79c": "ec-31ce154c793d831c",
     "320b1a5d5b94db83508f28b7": "ec-320b1a5d5b94db83",
     "32921a09d12a4cf945a2dfae": "ec-32921a09d12a4cf9",
     "32d4e91d243ef07f0795379b": "ec-32d4e91d243ef07f",
@@ -28639,7 +29588,9 @@
     "39358eeccb703a6614c0864c": "ec-39358eeccb703a66",
     "394c1d937d63f8e3d65c9f73": "ec-394c1d937d63f8e3",
     "395eb2f50bbc7a2cf6a2187c": "ec-395eb2f50bbc7a2c",
+    "396a5312683f30c47e9b8667": "ec-396a5312683f30c4",
     "399318a9ca783ebcab0d78ad": "ec-399318a9ca783ebc",
+    "39b148bd8d8c41677030d35e": "ec-39b148bd8d8c4167",
     "39cad894cdd240fbe2dba606": "ec-39cad894cdd240fb",
     "39d0fa8ab15570a16f24e441": "ec-39d0fa8ab15570a1",
     "39ef67dcebcbe731d115c0c7": "ec-39ef67dcebcbe731",
@@ -28685,6 +29636,7 @@
     "4253eb49870be4f8293c5d1a": "ec-4253eb49870be4f8",
     "4266c9945959565a5246020c": "ec-4266c9945959565a",
     "42a182fd255a151d4be870f9": "ec-42a182fd255a151d",
+    "42e3253ec9e531e3ea42e8b6": "ec-42e3253ec9e531e3",
     "18816edf464a073a0120719e": "ec-4307222bc7e5f2e4",
     "4307222bc7e5f2e471152174": "ec-4307222bc7e5f2e4",
     "c4a45eed67ee9087aae3c9b9": "ec-4307222bc7e5f2e4",
@@ -28692,6 +29644,7 @@
     "4347719159f6259a2fb2b8ee": "ec-4347719159f6259a",
     "43862ef771dfba655e31d47f": "ec-43862ef771dfba65",
     "43ccba7ee32295ec4028117d": "ec-43ccba7ee32295ec",
+    "43db9794c5546acd7bc55447": "ec-43db9794c5546acd",
     "43e19cac5ca4688d79146efe": "ec-43e19cac5ca4688d",
     "4429878c784dc5cc2cd1ea66": "ec-4429878c784dc5cc",
     "4536e10993f7030af8c20201": "ec-4536e10993f7030a",
@@ -28702,6 +29655,7 @@
     "45f4c4639fb83a83a31b5635": "ec-45f4c4639fb83a83",
     "463357464b6d7cac1748e834": "ec-463357464b6d7cac",
     "464babae9e611e2884811a1a": "ec-464babae9e611e28",
+    "466881bcb0cbd49c8ff3344b": "ec-466881bcb0cbd49c",
     "46e545a19bbe9945cb12b33e": "ec-46e545a19bbe9945",
     "4716c340cf6c98aca5e12df4": "ec-4716c340cf6c98ac",
     "4747bab75f16491b47b0142a": "ec-4747bab75f16491b",
@@ -28722,6 +29676,7 @@
     "4b562a59625064d23bf72783": "ec-4b562a59625064d2",
     "4b6a8f23e165d4ca12e85739": "ec-4b6a8f23e165d4ca",
     "4b72a80e36bdb5e2559f87b4": "ec-4b72a80e36bdb5e2",
+    "4b8a44287f2a44b6e21c3184": "ec-4b8a44287f2a44b6",
     "4bb8fbf589ece483d14dca5b": "ec-4bb8fbf589ece483",
     "4bd25713a59c6950204dda58": "ec-4bd25713a59c6950",
     "4bf16e78658a3e3cb1c0cd3d": "ec-4bf16e78658a3e3c",
@@ -28775,8 +29730,10 @@
     "53f9a9bea5bcc5decd948438": "ec-53f9a9bea5bcc5de",
     "53fb3a6eed47f1129fe9c8a5": "ec-53fb3a6eed47f112",
     "5417f2284fdf13a60b18a005": "ec-5417f2284fdf13a6",
+    "54189a0cdb2a6dae41776646": "ec-54189a0cdb2a6dae",
     "542ed0bcb34611a395d9f3fa": "ec-542ed0bcb34611a3",
     "543b6e30c84fffc104b45da2": "ec-543b6e30c84fffc1",
+    "5447404dba1b3d5fd7612b26": "ec-5447404dba1b3d5f",
     "550f4d88633d42452645fe28": "ec-550f4d88633d4245",
     "55696ae3def32306d68d9fdf": "ec-55696ae3def32306",
     "557701413c800582a096c302": "ec-557701413c800582",
@@ -28837,13 +29794,16 @@
     "60bb9d70143d1223452716dc": "ec-60bb9d70143d1223",
     "60c77550730c569822835465": "ec-60c77550730c5698",
     "60f3c7381bc61eae5e3d002a": "ec-60f3c7381bc61eae",
+    "61095a3fe4dcfee45392a7c8": "ec-61095a3fe4dcfee4",
     "6115ca9f4a2ddabe2658208d": "ec-6115ca9f4a2ddabe",
     "614ec411e822a540898f15e5": "ec-614ec411e822a540",
+    "61530c50297d2d9a21f6f72d": "ec-61530c50297d2d9a",
     "616293296550946fa78f0e19": "ec-616293296550946f",
     "616c68177b707eae60eb2b7e": "ec-616c68177b707eae",
     "61909d91bf97bb47684e9719": "ec-61909d91bf97bb47",
     "61972a54d4a98d427bd08733": "ec-61972a54d4a98d42",
     "61ed7582d0a562f5d660cc7b": "ec-61ed7582d0a562f5",
+    "62d75eaf1a9fd89d16caa37c": "ec-62d75eaf1a9fd89d",
     "632659d1d9120c1b0f45c683": "ec-632659d1d9120c1b",
     "632e52e1f57b34a51ef7f765": "ec-632e52e1f57b34a5",
     "63610b904de29506452ac1fb": "ec-63610b904de29506",
@@ -28867,6 +29827,7 @@
     "65949432abcb606cdc9b2665": "ec-65949432abcb606c",
     "65b96c238445cdedc96b3e82": "ec-65b96c238445cded",
     "65ec4e9c8cacc3f6910f3e7f": "ec-65ec4e9c8cacc3f6",
+    "660c2b4af5f1955e31bcefc3": "ec-660c2b4af5f1955e",
     "662faaaeac49f77455d2268b": "ec-662faaaeac49f774",
     "66af235e42475984322168dc": "ec-66af235e42475984",
     "6728ab5448c93c9a0f6731c2": "ec-6728ab5448c93c9a",
@@ -28880,6 +29841,7 @@
     "6841e619fcd7e8d9370258a2": "ec-6841e619fcd7e8d9",
     "6852b0c2f6764cdd54ca8d43": "ec-6852b0c2f6764cdd",
     "68ddb817fe4001c0fc7b7140": "ec-68ddb817fe4001c0",
+    "6909a333682d35d05ef13806": "ec-6909a333682d35d0",
     "6950f6169e819866442dc86a": "ec-6950f6169e819866",
     "6992246778e3c420f9426bda": "ec-6992246778e3c420",
     "69a766607353eb4ce62eb537": "ec-69a766607353eb4c",
@@ -28924,6 +29886,7 @@
     "729a05c9f7be25de74e8993d": "ec-729a05c9f7be25de",
     "72c805579f21b6e81058f27d": "ec-72c805579f21b6e8",
     "72cfb2a56947638b4cd0d027": "ec-72cfb2a56947638b",
+    "7311b715ac9194c69138e6c1": "ec-7311b715ac9194c6",
     "733074f09301f665d6bafab0": "ec-733074f09301f665",
     "734803aa3d8891741cad54a4": "ec-734803aa3d889174",
     "735d1f9416d3ebe29eda2dc6": "ec-735d1f9416d3ebe2",
@@ -28947,6 +29910,7 @@
     "779a280e09684d6b843d82e5": "ec-779a280e09684d6b",
     "779abe288b1c01daf6b71c32": "ec-779abe288b1c01da",
     "779b812b27a55ade0d1aa6e8": "ec-779b812b27a55ade",
+    "77ca335eb40a330a1ab41425": "ec-77ca335eb40a330a",
     "77d7d214153f1c797415a3c2": "ec-77d7d214153f1c79",
     "7873e7949cbd3c0073806f98": "ec-7873e7949cbd3c00",
     "788914e0b8196ca837f5b8da": "ec-788914e0b8196ca8",
@@ -28966,6 +29930,7 @@
     "7c109bf5e7c5155862b1b1b8": "ec-7c109bf5e7c51558",
     "7c2cc3d7e8ae53dcce000a0a": "ec-7c2cc3d7e8ae53dc",
     "7c57ce24cfe85ab577198891": "ec-7c57ce24cfe85ab5",
+    "7c8d3e6a059a50274b6fe71c": "ec-7c8d3e6a059a5027",
     "7cbe516dd8f1d6f6dd46fd95": "ec-7cbe516dd8f1d6f6",
     "7cedfd958b6d7a17aac27279": "ec-7cedfd958b6d7a17",
     "7d1cf62765c510eb83e45f46": "ec-7d1cf62765c510eb",
@@ -28982,7 +29947,9 @@
     "7e203c274434cb6cae50971c": "ec-7e203c274434cb6c",
     "7e648ae5ea5ce53aaa8f6998": "ec-7e648ae5ea5ce53a",
     "7e73eebe3e909303c4c59a7d": "ec-7e73eebe3e909303",
+    "03869eed392a1481693a7c30": "ec-7eaeaa77eead07fd",
     "7eaeaa77eead07fd0c3ab412": "ec-7eaeaa77eead07fd",
+    "87f4a30668f5329e49154b2f": "ec-7eaeaa77eead07fd",
     "7f1398a1090283f62ae4d3d7": "ec-7f1398a1090283f6",
     "7f297abf95ed38797a799d65": "ec-7f297abf95ed3879",
     "7f9f135df680a48af008b076": "ec-7f9f135df680a48a",
@@ -29009,6 +29976,7 @@
     "830da74434e8505c737e91eb": "ec-830da74434e8505c",
     "835c6a6b04c513f42cd61db7": "ec-835c6a6b04c513f4",
     "83d7690781e8e88d58126539": "ec-83d7690781e8e88d",
+    "83f53d7fcbd43b0dff8ade29": "ec-83f53d7fcbd43b0d",
     "84757a8b6e04ab0dc5be5bc1": "ec-84757a8b6e04ab0d",
     "84951ad2971967f8992c4f7a": "ec-84951ad2971967f8",
     "849c7ebc91d4b05c5b4a8ac4": "ec-849c7ebc91d4b05c",
@@ -29060,6 +30028,7 @@
     "8d911eb36001a8ea18e116ea": "ec-8d911eb36001a8ea",
     "8dc1ca775a3702bbbdcddbfa": "ec-8dc1ca775a3702bb",
     "8de7aa6843a713359cdd950b": "ec-8de7aa6843a71335",
+    "8e6b1c07d0ac437b58100fde": "ec-8e6b1c07d0ac437b",
     "8eb088ec74f3ec5eb4e6d502": "ec-8eb088ec74f3ec5e",
     "8eb6001a836a6e50b8fb133e": "ec-8eb6001a836a6e50",
     "8ec21efa2c62273428cb36f4": "ec-8ec21efa2c622734",
@@ -29101,6 +30070,7 @@
     "95dedf578de78f3ec264f66e": "ec-95dedf578de78f3e",
     "960744860e1cca0e5c6c0b62": "ec-960744860e1cca0e",
     "96459ac2e66a9472e95402be": "ec-96459ac2e66a9472",
+    "965a13de89243fa38f0a8d1d": "ec-965a13de89243fa3",
     "968472e44aae20b1d33f961e": "ec-968472e44aae20b1",
     "96bb717697d4896736e250c7": "ec-96bb717697d48967",
     "96c7f67bef86f8316048a87f": "ec-96c7f67bef86f831",
@@ -29126,6 +30096,7 @@
     "9a15b40232fdbf825a34f1cb": "ec-9a15b40232fdbf82",
     "9a16c4f9f4c37588cb6233e7": "ec-9a16c4f9f4c37588",
     "9a594fd90b594426f24cc97e": "ec-9a594fd90b594426",
+    "9aaa3714ce73d7126d38cbb6": "ec-9aaa3714ce73d712",
     "9afb72f90ef999c6dc001200": "ec-9afb72f90ef999c6",
     "9b44c6a129423e3479311f4d": "ec-9b44c6a129423e34",
     "9b8b3808b69b7589be3668ab": "ec-9b8b3808b69b7589",
@@ -29139,6 +30110,7 @@
     "9d075606b1b4da2540357e8b": "ec-9d075606b1b4da25",
     "9d21587d5d36cb3b3ef59c8b": "ec-9d21587d5d36cb3b",
     "9d5efcaf74ad029361db5156": "ec-9d5efcaf74ad0293",
+    "9d874ddba81c3bbf81e9b7ba": "ec-9d874ddba81c3bbf",
     "9d9823e93f22dcd61429d201": "ec-9d9823e93f22dcd6",
     "9db4369fbc58022b0973b2a2": "ec-9db4369fbc58022b",
     "9dbad044ea5f7d221db4f8ad": "ec-9dbad044ea5f7d22",
@@ -29160,6 +30132,7 @@
     "a0db77b024e6281c55a17c93": "ec-a0db77b024e6281c",
     "a15f6ab37c7893ad744089ed": "ec-a15f6ab37c7893ad",
     "a17df3dc39ab2c525ecd9674": "ec-a17df3dc39ab2c52",
+    "a1d74cdaca3d0ef1e14de075": "ec-a1d74cdaca3d0ef1",
     "a1de396d3910fa2e0f79d5fc": "ec-a1de396d3910fa2e",
     "a227dc1447c320a0c7229ab5": "ec-a227dc1447c320a0",
     "a22fd9bbbe2056925d2578d7": "ec-a22fd9bbbe205692",
@@ -29214,6 +30187,7 @@
     "ab187dbe6f4e7007107d1ecf": "ec-ab187dbe6f4e7007",
     "ab36928c7a5646ccf8955a17": "ec-ab36928c7a5646cc",
     "ab3d1aedd7122e77733393cc": "ec-ab3d1aedd7122e77",
+    "ab54aee8fed58cfbedbc0677": "ec-ab54aee8fed58cfb",
     "ab93811a40848d5d77513581": "ec-ab93811a40848d5d",
     "ab9cd625da72c11546e9e636": "ec-ab9cd625da72c115",
     "abf1057627a584ca569379e7": "ec-abf1057627a584ca",
@@ -29234,6 +30208,7 @@
     "af012df99e8de879a4c780b8": "ec-af012df99e8de879",
     "af6f245f558be2b215048462": "ec-af6f245f558be2b2",
     "af92f8b8f091c9ba6921faa9": "ec-af92f8b8f091c9ba",
+    "afce53640cc55b89a21af867": "ec-afce53640cc55b89",
     "afd3f9e57d23c8940a5fb933": "ec-afd3f9e57d23c894",
     "affd8b38317038d7d684361b": "ec-affd8b38317038d7",
     "b04727f084c44ac09d10b18f": "ec-b04727f084c44ac0",
@@ -29402,6 +30377,7 @@
     "cf3bd5b790e73918d34511e8": "ec-cf3bd5b790e73918",
     "cfd3646d8e93859c304100c9": "ec-cfd3646d8e93859c",
     "d03523612a84680b43a1a14d": "ec-d03523612a84680b",
+    "d07834eb3d561c9210d3e331": "ec-d07834eb3d561c92",
     "d0d070d45af0b7949f24e7b1": "ec-d0d070d45af0b794",
     "d165f2449d5931e672e52218": "ec-d165f2449d5931e6",
     "d19e9e9799424a2bf4429e9f": "ec-d19e9e9799424a2b",
@@ -29484,6 +30460,7 @@
     "e3b34c50ac1a4b34e15e1025": "ec-e3b34c50ac1a4b34",
     "e3fb265c4a7f0c03e332381c": "ec-e3fb265c4a7f0c03",
     "e3ff549785cf9623d5594a2c": "ec-e3ff549785cf9623",
+    "e472e806ce2378d49626034f": "ec-e472e806ce2378d4",
     "e508e29ae812fe586e8d0493": "ec-e508e29ae812fe58",
     "e5220d736a5c1487b79fdd1e": "ec-e5220d736a5c1487",
     "e54294d7c674b628d9921aa4": "ec-e54294d7c674b628",
@@ -29519,6 +30496,7 @@
     "eeb92871f1c91dcf31d3a753": "ec-eeb92871f1c91dcf",
     "eed0869550fb59f057477cc5": "ec-eed0869550fb59f0",
     "ef37b1dfd26f981c99863586": "ec-ef37b1dfd26f981c",
+    "ef488c591331a9f81377af4c": "ec-ef488c591331a9f8",
     "ef73bf2ace8ac67192910f29": "ec-ef73bf2ace8ac671",
     "ef90af83544e1ea49520c8f0": "ec-ef90af83544e1ea4",
     "ef941f27734bd4e9bad55939": "ec-ef941f27734bd4e9",
@@ -29540,6 +30518,7 @@
     "f3fc54cd1d78c100d666a9c2": "ec-f3fc54cd1d78c100",
     "f428fd236726746dfb2fd509": "ec-f428fd236726746d",
     "f4a660aad11ca908181d1a60": "ec-f4a660aad11ca908",
+    "f4b9da5ce572e7fa0a1eb97a": "ec-f4b9da5ce572e7fa",
     "f4cb06ce1d51cc690aa2b0c5": "ec-f4cb06ce1d51cc69",
     "f4cbbc5a6a498cf536c75d35": "ec-f4cbbc5a6a498cf5",
     "f5160be78c9a6a7015289454": "ec-f5160be78c9a6a70",
@@ -29567,6 +30546,7 @@
     "fab8e92771598bf260b76a86": "ec-fab8e92771598bf2",
     "fabd8d4ba531638e572b9a63": "ec-fabd8d4ba531638e",
     "fad370bb7b6d436415c6f4dd": "ec-fad370bb7b6d4364",
+    "fad44d0a7bdba8695d790e1c": "ec-fad44d0a7bdba869",
     "fafff4292c09fd9370c59269": "ec-fafff4292c09fd93",
     "fb0117cbcf0e24c7c7764b83": "ec-fb0117cbcf0e24c7",
     "fb0aaa32ca979365537fbef0": "ec-fb0aaa32ca979365",

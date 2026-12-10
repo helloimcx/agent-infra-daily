@@ -1,22 +1,24 @@
 {
   "schema_version": "1.0",
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T06:59:54+00:00",
-  "collection_status": "ok",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T10:41:06+00:00",
+  "collection_status": "partial",
   "source_health": {
-    "healthy": 19,
-    "failed": 0,
+    "healthy": 18,
+    "failed": 1,
     "total": 19,
-    "healthy_fraction": 1.0,
-    "failed_source_ids": []
+    "healthy_fraction": 0.9474,
+    "failed_source_ids": [
+      "deepmind-blog"
+    ]
   },
   "candidate_metrics": {
-    "items_in_snapshot": 63,
-    "clusters_in_snapshot": 63,
-    "duplicate_items_clustered": 0,
-    "clustered_fraction": 0.0,
-    "cross_day_candidates_retained": 1229,
-    "unverified_backlog": 1229
+    "items_in_snapshot": 85,
+    "clusters_in_snapshot": 83,
+    "duplicate_items_clustered": 2,
+    "clustered_fraction": 0.0235,
+    "cross_day_candidates_retained": 1269,
+    "unverified_backlog": 1269
   },
   "curation_metrics": {
     "verified_events": 2,
