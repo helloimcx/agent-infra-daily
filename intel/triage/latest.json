@@ -1,30 +1,27 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-11T11:43:15+00:00",
-  "snapshot_generated_at": "2026-12-11T11:43:06+00:00",
-  "beijing_date": "2026-12-11",
+  "generated_at": "2026-12-12T11:56:21+00:00",
+  "snapshot_generated_at": "2026-12-12T11:56:16+00:00",
+  "beijing_date": "2026-12-12",
   "kind": "unverified_editorial_review_queue",
-  "count": 33,
-  "eligible_item_count": 99,
+  "count": 32,
+  "eligible_item_count": 89,
   "topic_distribution": {
     "cloud-agent": 9,
     "harness": 9,
     "research": 9,
-    "runtime": 5,
-    "sandbox": 1
+    "runtime": 5
   },
   "source_distribution": {
     "arxiv-cs-ai": 5,
     "aws-ml": 5,
+    "claude-announcements": 3,
     "deepmind-blog": 3,
     "huggingface-blog": 1,
     "openai-news": 5,
-    "release:NVIDIA/OpenShell": 1,
-    "release:OpenHands/software-agent-sdk": 1,
-    "release:google/adk-python": 1,
     "release:langchain-ai/langgraph": 5,
-    "release:langchain-ai/open-swe": 3,
-    "release:openai/codex": 3
+    "release:langchain-ai/open-swe": 1,
+    "release:openai/codex": 4
   },
   "items": [
     {
@@ -37,24 +34,6 @@
       "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-10T12:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4009cd96dd72937025034d39",
-      "candidate_id": "ec-4009cd96dd729370",
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-10T08:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -82,15 +61,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "8e6b1c07d0ac437b58100fde",
-      "candidate_id": "ec-8e6b1c07d0ac437b",
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "item_id": "c530ccf1893932c2fbedac9b",
+      "candidate_id": "ec-c530ccf1893932c2",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-09T16:00:00+00:00",
+      "claimed_published_at": "2026-12-11T19:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -100,15 +79,51 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "9aaa3714ce73d7126d38cbb6",
-      "candidate_id": "ec-9aaa3714ce73d712",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "item_id": "cf030aa2cfc262793e890312",
+      "candidate_id": "ec-cf030aa2cfc26279",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-09T18:00:00+00:00",
+      "claimed_published_at": "2026-12-10T14:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "e81222d1930030d56abfa0c1",
+      "candidate_id": "ec-e81222d1930030d5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-11T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "7ca95df875c0ffa18ab1a448",
+      "candidate_id": "ec-7ca95df875c0ffa1",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "source_id": "deepmind-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-11T14:59:34+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -154,42 +169,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "d8b919d25b6982d045125666",
-      "candidate_id": "ec-d8b919d25b6982d0",
-      "title": "Nano Banana 3 brings precise creative control to your images",
-      "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images",
-      "source_id": "deepmind-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-08T14:20:38+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "12b3ccb3a18c97f8be2d948b",
-      "candidate_id": "ec-12b3ccb3a18c97f8",
-      "title": "v1.68.0",
-      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.68.0",
-      "source_id": "release:OpenHands/software-agent-sdk",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T09:26:00+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "2280c08e38f1903136fd1992",
       "candidate_id": "ec-2280c08e38f19031",
       "title": "Robin Desktop v0.3.27",
@@ -208,60 +187,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "54189a0cdb2a6dae41776646",
-      "candidate_id": "ec-54189a0cdb2a6dae",
-      "title": "Robin Desktop v0.3.25",
-      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.25",
-      "source_id": "release:langchain-ai/open-swe",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-09T16:20:18+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "77ca335eb40a330a1ab41425",
-      "candidate_id": "ec-77ca335eb40a330a",
-      "title": "Robin Desktop v0.3.26",
-      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.26",
-      "source_id": "release:langchain-ai/open-swe",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-09T20:30:32+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "61530c50297d2d9a21f6f72d",
-      "candidate_id": "ec-61530c50297d2d9a",
-      "title": "v2.16.1",
-      "url": "https://github.com/google/adk-python/releases/tag/v2.16.1",
-      "source_id": "release:google/adk-python",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-09T18:38:31+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "490fc3710df8175bf13777b6",
       "candidate_id": "ec-490fc3710df8175b",
       "title": "0.177.0",
@@ -271,6 +196,24 @@
       "topic": "harness",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-11T00:32:06+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b60e189355bbb40e5de75c69",
+      "candidate_id": "ec-b60e189355bbb40e",
+      "title": "0.177.3",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+      "source_id": "release:openai/codex",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-11T23:26:08+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -316,24 +259,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "13ca2d5e8a0595b54c9b2ac5",
-      "candidate_id": "ec-13ca2d5e8a0595b5",
-      "title": "langgraph-sdk==0.4.15",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.15",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T00:54:58+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "35fe5616c6ecc02133d285ab",
       "candidate_id": "ec-35fe5616c6ecc021",
       "title": "langgraph-sdk==0.4.16",
@@ -352,15 +277,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "396a5312683f30c47e9b8667",
-      "candidate_id": "ec-396a5312683f30c4",
-      "title": "langgraph==1.3.1",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.1",
+      "item_id": "3f98d17201c981692628d506",
+      "candidate_id": "ec-3f98d17201c98169",
+      "title": "langgraph-sdk==0.4.17",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17",
       "source_id": "release:langchain-ai/langgraph",
       "source_kind": "github_release",
       "topic": "runtime",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T01:28:12+00:00",
+      "claimed_published_at": "2026-12-12T00:27:42+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -406,19 +331,19 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "165bd755a4e2d7c94508b20e",
-      "candidate_id": "ec-165bd755a4e2d7c9",
-      "title": "Enable safe agentic payments through your agent with AgentCore payments",
-      "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
+      "item_id": "486359ea70cbadfa43fb75f7",
+      "candidate_id": "ec-486359ea70cbadfa",
+      "title": "langgraph-checkpoint-postgres==3.3.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-09T17:59:42+00:00",
-      "review_order_score": 5,
+      "claimed_published_at": "2026-12-10T17:27:22+00:00",
+      "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
-        "first_party_feed_record",
+        "official_release_record",
         "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
@@ -496,6 +421,78 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "9ba5e1c529236731cdba7839",
+      "candidate_id": "ec-9ba5e1c529236731",
+      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-10T19:11:01+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "1d9e9ff7a36c0f55144c4998",
+      "candidate_id": "ec-1d9e9ff7a36c0f55",
+      "title": "Article Dec 9, 2026 Keep agents working while they wait for tools Claude Platform Claude Managed Agents",
+      "url": "https://claude.com/resources/articles/async-tools",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "2973dea73102431d07577942",
+      "candidate_id": "ec-2973dea73102431d",
+      "title": "Article Dec 9, 2026 Find and build on artifacts your coworkers share A new Explore page helps your team find what coworkers share, plus a public page for ideas Claude apps",
+      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "449001a5782cb50dd0f73600",
+      "candidate_id": "ec-449001a5782cb50d",
+      "title": "Article Dec 10, 2026 Work has a new rhythm with Claude Duet Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and S",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "11ef92af6808f1bd90bfaf5c",
       "candidate_id": "ec-11ef92af6808f1bd",
       "title": "Which Tool Writes the Bytes? Measuring How AI Agents Produce PDF Documents",
@@ -504,7 +501,7 @@
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T05:00:00+00:00",
+      "claimed_published_at": "2026-12-12T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -522,7 +519,7 @@
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T05:00:00+00:00",
+      "claimed_published_at": "2026-12-12T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -540,7 +537,7 @@
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T05:00:00+00:00",
+      "claimed_published_at": "2026-12-12T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -558,7 +555,7 @@
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T05:00:00+00:00",
+      "claimed_published_at": "2026-12-12T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -576,7 +573,7 @@
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T05:00:00+00:00",
+      "claimed_published_at": "2026-12-12T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -586,38 +583,20 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "28093f77227eb7cb76965558",
-      "candidate_id": "ec-28093f77227eb7cb",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "item_id": "33270ab39ee3c0db26b89504",
+      "candidate_id": "ec-33270ab39ee3c0db",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
       "source_id": "huggingface-blog",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-09T19:14:53+00:00",
+      "claimed_published_at": "2026-12-10T15:05:52+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
         "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "22bf3cf073d482b6566489c8",
-      "candidate_id": "ec-22bf3cf073d482b6",
-      "title": "OpenShell v0.1.12",
-      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.12",
-      "source_id": "release:NVIDIA/OpenShell",
-      "source_kind": "github_release",
-      "topic": "sandbox",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-08T21:06:04+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
