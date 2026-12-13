@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-12T11:56:21+00:00",
-  "snapshot_generated_at": "2026-12-12T11:56:16+00:00",
-  "beijing_date": "2026-12-12",
+  "generated_at": "2026-12-13T09:44:51+00:00",
+  "snapshot_generated_at": "2026-12-13T09:44:43+00:00",
+  "beijing_date": "2026-12-13",
   "kind": "unverified_editorial_review_queue",
   "count": 32,
-  "eligible_item_count": 89,
+  "eligible_item_count": 65,
   "topic_distribution": {
     "cloud-agent": 9,
     "harness": 9,
@@ -13,53 +13,19 @@
     "runtime": 5
   },
   "source_distribution": {
+    "anthropic-site": 2,
     "arxiv-cs-ai": 5,
     "aws-ml": 5,
-    "claude-announcements": 3,
+    "claude-announcements": 2,
     "deepmind-blog": 3,
     "huggingface-blog": 1,
     "openai-news": 5,
+    "release:OpenHands/software-agent-sdk": 1,
     "release:langchain-ai/langgraph": 5,
     "release:langchain-ai/open-swe": 1,
-    "release:openai/codex": 4
+    "release:openai/codex": 2
   },
   "items": [
-    {
-      "item_id": "262bf506e3e1dae9622e476f",
-      "candidate_id": "ec-262bf506e3e1dae9",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-10T12:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "41662e5aecd5b067d63cb06e",
-      "candidate_id": "ec-41662e5aecd5b067",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-10T15:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
     {
       "item_id": "c530ccf1893932c2fbedac9b",
       "candidate_id": "ec-c530ccf1893932c2",
@@ -70,42 +36,6 @@
       "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-11T19:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "cf030aa2cfc262793e890312",
-      "candidate_id": "ec-cf030aa2cfc26279",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-10T14:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "e81222d1930030d56abfa0c1",
-      "candidate_id": "ec-e81222d1930030d5",
-      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-11T00:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -133,6 +63,78 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "262bf506e3e1dae9622e476f",
+      "candidate_id": "ec-262bf506e3e1dae9",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-10T12:00:00+00:00",
+      "review_order_score": 7,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "41662e5aecd5b067d63cb06e",
+      "candidate_id": "ec-41662e5aecd5b067",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-10T15:00:00+00:00",
+      "review_order_score": 7,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "cf030aa2cfc262793e890312",
+      "candidate_id": "ec-cf030aa2cfc26279",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-10T14:00:00+00:00",
+      "review_order_score": 7,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "e81222d1930030d56abfa0c1",
+      "candidate_id": "ec-e81222d1930030d5",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-11T00:00:00+00:00",
+      "review_order_score": 7,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "a66c1182f9780ed0e404e200",
       "candidate_id": "ec-a66c1182f9780ed0",
       "title": "Accurate, robust transcription for real-world audio",
@@ -142,11 +144,11 @@
       "topic": "research",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-10T17:06:40+00:00",
-      "review_order_score": 8,
+      "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -160,24 +162,24 @@
       "topic": "research",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-10T13:59:25+00:00",
-      "review_order_score": 8,
+      "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "2280c08e38f1903136fd1992",
-      "candidate_id": "ec-2280c08e38f19031",
-      "title": "Robin Desktop v0.3.27",
-      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.27",
-      "source_id": "release:langchain-ai/open-swe",
+      "item_id": "d9841d3081f51f847eeef456",
+      "candidate_id": "ec-d9841d3081f51f84",
+      "title": "v1.69.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.69.0",
+      "source_id": "release:OpenHands/software-agent-sdk",
       "source_kind": "github_release",
       "topic": "cloud-agent",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T18:04:05+00:00",
+      "claimed_published_at": "2026-12-12T17:46:20+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -187,15 +189,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "490fc3710df8175bf13777b6",
-      "candidate_id": "ec-490fc3710df8175b",
-      "title": "0.177.0",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.0",
+      "item_id": "5beae0da5c6e386902ee69ed",
+      "candidate_id": "ec-5beae0da5c6e3869",
+      "title": "0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
       "source_id": "release:openai/codex",
       "source_kind": "github_release",
       "topic": "harness",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T00:32:06+00:00",
+      "claimed_published_at": "2026-12-12T21:59:07+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -223,60 +225,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "e2dc7d6c2b6f2a8212f94847",
-      "candidate_id": "ec-e2dc7d6c2b6f2a82",
-      "title": "0.176.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.176.1",
-      "source_id": "release:openai/codex",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T04:46:14+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "f298ad4f7ea3ce8235ed6548",
-      "candidate_id": "ec-f298ad4f7ea3ce82",
-      "title": "0.177.1",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.1",
-      "source_id": "release:openai/codex",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T05:52:49+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "35fe5616c6ecc02133d285ab",
-      "candidate_id": "ec-35fe5616c6ecc021",
-      "title": "langgraph-sdk==0.4.16",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.16",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T17:22:19+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "3f98d17201c981692628d506",
       "candidate_id": "ec-3f98d17201c98169",
       "title": "langgraph-sdk==0.4.17",
@@ -295,15 +243,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "41a7e968f18431120a8d3572",
-      "candidate_id": "ec-41a7e968f1843112",
-      "title": "langgraph-cli==0.5.1",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+      "item_id": "899ef80483cc608e2e321403",
+      "candidate_id": "ec-899ef80483cc608e",
+      "title": "langgraph==1.3.3",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
       "source_id": "release:langchain-ai/langgraph",
       "source_kind": "github_release",
       "topic": "runtime",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T00:26:40+00:00",
+      "claimed_published_at": "2026-12-12T00:30:23+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -313,123 +261,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "44f74ecbf70b8d2e19187356",
-      "candidate_id": "ec-44f74ecbf70b8d2e",
-      "title": "langgraph-checkpoint-sqlite==3.2.0",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T17:30:16+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "486359ea70cbadfa43fb75f7",
-      "candidate_id": "ec-486359ea70cbadfa",
-      "title": "langgraph-checkpoint-postgres==3.3.0",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointpostgres%3D%3D3.3.0",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T17:27:22+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "3baa282a83f6b37a867cf2c8",
-      "candidate_id": "ec-3baa282a83f6b37a",
-      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
+      "item_id": "e27a1dbbe2b6f08aae198154",
+      "candidate_id": "ec-e27a1dbbe2b6f08a",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
       "source_id": "aws-ml",
       "source_kind": "rss",
       "topic": "cloud-agent",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T21:29:28+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4012272751c6d9f4f0c87dba",
-      "candidate_id": "ec-4012272751c6d9f4",
-      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T17:02:23+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "551632e0f72aebf3273c3ab5",
-      "candidate_id": "ec-551632e0f72aebf3",
-      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
-      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T18:52:09+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "585b0585129e8983686bf5ba",
-      "candidate_id": "ec-585b0585129e8983",
-      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
-      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T17:09:29+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "9ba5e1c529236731cdba7839",
-      "candidate_id": "ec-9ba5e1c529236731",
-      "title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-10T19:11:01+00:00",
+      "claimed_published_at": "2026-12-11T16:12:47+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -457,10 +297,10 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "2973dea73102431d07577942",
-      "candidate_id": "ec-2973dea73102431d",
-      "title": "Article Dec 9, 2026 Find and build on artifacts your coworkers share A new Explore page helps your team find what coworkers share, plus a public page for ideas Claude apps",
-      "url": "https://claude.com/resources/articles/explore-artifacts",
+      "item_id": "449001a5782cb50dd0f73600",
+      "candidate_id": "ec-449001a5782cb50d",
+      "title": "Article Dec 10, 2026 Work has a new rhythm with Claude Duet Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and S",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
       "source_id": "claude-announcements",
       "source_kind": "official_listing",
       "topic": "cloud-agent",
@@ -475,13 +315,49 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "449001a5782cb50dd0f73600",
-      "candidate_id": "ec-449001a5782cb50d",
-      "title": "Article Dec 10, 2026 Work has a new rhythm with Claude Duet Claude Duet is now out of research preview and available in more than 150 countries for Pro, Max, Ultra, and Team plans, with no waitlist. We're working to bring it to the EEA, the UK, and S",
-      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
-      "source_id": "claude-announcements",
-      "source_kind": "official_listing",
+      "item_id": "2280c08e38f1903136fd1992",
+      "candidate_id": "ec-2280c08e38f19031",
+      "title": "Robin Desktop v0.3.27",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.27",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
       "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-10T18:04:05+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "239eb0f2751ab3ac549a05a2",
+      "candidate_id": "ec-239eb0f2751ab3ac",
+      "title": "Official site update: acceleration in ai capabilities",
+      "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "35305757066a6f711440489b",
+      "candidate_id": "ec-35305757066a6f71",
+      "title": "Official site update: model hardware standard research preview",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
       "source_priority": "P0",
       "claimed_published_at": null,
       "review_order_score": 5,
@@ -583,6 +459,132 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "35fe5616c6ecc02133d285ab",
+      "candidate_id": "ec-35fe5616c6ecc021",
+      "title": "langgraph-sdk==0.4.16",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.16",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-10T17:22:19+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "41a7e968f18431120a8d3572",
+      "candidate_id": "ec-41a7e968f1843112",
+      "title": "langgraph-cli==0.5.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.1",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-11T00:26:40+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "44f74ecbf70b8d2e19187356",
+      "candidate_id": "ec-44f74ecbf70b8d2e",
+      "title": "langgraph-checkpoint-sqlite==3.2.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointsqlite%3D%3D3.2.0",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-10T17:30:16+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "3baa282a83f6b37a867cf2c8",
+      "candidate_id": "ec-3baa282a83f6b37a",
+      "title": "Build conversational voice agents on WebRTC with Amazon IVS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-conversational-voice-agents-on-webrtc-with-amazon-ivs",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-10T21:29:28+00:00",
+      "review_order_score": 4,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "4012272751c6d9f4f0c87dba",
+      "candidate_id": "ec-4012272751c6d9f4",
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-10T17:02:23+00:00",
+      "review_order_score": 4,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "551632e0f72aebf3273c3ab5",
+      "candidate_id": "ec-551632e0f72aebf3",
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-10T18:52:09+00:00",
+      "review_order_score": 4,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "585b0585129e8983686bf5ba",
+      "candidate_id": "ec-585b0585129e8983",
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-10T17:09:29+00:00",
+      "review_order_score": 4,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "33270ab39ee3c0db26b89504",
       "candidate_id": "ec-33270ab39ee3c0db",
       "title": "Training the next Olmo with Google Cloud TPUs",
@@ -592,11 +594,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-10T15:05:52+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
