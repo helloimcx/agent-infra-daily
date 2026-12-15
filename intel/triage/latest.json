@@ -1,61 +1,279 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-14T10:08:22+00:00",
-  "snapshot_generated_at": "2026-12-14T10:08:12+00:00",
-  "beijing_date": "2026-12-14",
+  "generated_at": "2026-12-15T16:10:37+00:00",
+  "snapshot_generated_at": "2026-12-15T16:10:26+00:00",
+  "beijing_date": "2026-12-16",
   "kind": "unverified_editorial_review_queue",
-  "count": 14,
-  "eligible_item_count": 29,
+  "count": 28,
+  "eligible_item_count": 47,
   "topic_distribution": {
-    "cloud-agent": 2,
-    "harness": 4,
-    "research": 6,
+    "cloud-agent": 8,
+    "harness": 9,
+    "research": 9,
     "runtime": 2
   },
   "source_distribution": {
-    "anthropic-site": 1,
+    "anthropic-site": 2,
     "arxiv-cs-ai": 5,
-    "aws-ml": 1,
-    "deepmind-blog": 1,
-    "openai-news": 1,
-    "release:OpenHands/software-agent-sdk": 1,
+    "aws-ml": 2,
+    "claude-announcements": 2,
+    "google-ai": 2,
+    "huggingface-blog": 4,
+    "openai-news": 5,
+    "release:OpenHands/software-agent-sdk": 3,
     "release:langchain-ai/langgraph": 2,
-    "release:openai/codex": 2
+    "release:langchain-ai/open-swe": 1
   },
   "items": [
     {
-      "item_id": "c530ccf1893932c2fbedac9b",
-      "candidate_id": "ec-c530ccf1893932c2",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "item_id": "062ab09e0119b326dbd6b47a",
+      "candidate_id": "ec-062ab09e0119b326",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-11T19:00:00+00:00",
-      "review_order_score": 7,
+      "claimed_published_at": "2026-12-14T12:00:00+00:00",
+      "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "7ca95df875c0ffa18ab1a448",
-      "candidate_id": "ec-7ca95df875c0ffa1",
-      "title": "Easing power grid congestion",
-      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
-      "source_id": "deepmind-blog",
+      "item_id": "07658956d3a447949aaa42a8",
+      "candidate_id": "ec-07658956d3a44794",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source_id": "openai-news",
       "source_kind": "rss",
-      "topic": "research",
+      "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-11T14:59:34+00:00",
-      "review_order_score": 7,
+      "claimed_published_at": "2026-12-14T18:00:00+00:00",
+      "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "297804c941d40c1c012f72d7",
+      "candidate_id": "ec-297804c941d40c1c",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-15T06:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "5410625b4f9dcddccce55f13",
+      "candidate_id": "ec-5410625b4f9dcddc",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-14T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "974ad9b2839a5e5f6e747d1b",
+      "candidate_id": "ec-974ad9b2839a5e5f",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-14T20:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "7b297f5d5771c075292de4c8",
+      "candidate_id": "ec-7b297f5d5771c075",
+      "title": "v1.70.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.70.0",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-14T18:14:29+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "d963ea3fd6657074939b6a7c",
+      "candidate_id": "ec-d963ea3fd6657074",
+      "title": "v1.71.1",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.71.1",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-14T22:29:45+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "73bc088922f98cac3d510084",
+      "candidate_id": "ec-73bc088922f98cac",
+      "title": "Robin Desktop v0.3.28",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.28",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-15T04:20:55+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "ddf8ed4e434c92c09c458344",
+      "candidate_id": "ec-ddf8ed4e434c92c0",
+      "title": "langgraph-checkpoint-conformance==0.0.3",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-14T23:05:17+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "ea00eea6d3250ad261760c35",
+      "candidate_id": "ec-ea00eea6d3250ad2",
+      "title": "langgraph-checkpoint==4.4.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-14T22:29:11+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "2d7364aee2f870a58f751984",
+      "candidate_id": "ec-2d7364aee2f870a5",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-14T18:44:07+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "3ed42d96398929bee573cd40",
+      "candidate_id": "ec-3ed42d96398929be",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-14T20:02:11+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "02f5b25d105574f2a3e2c33d",
+      "candidate_id": "ec-02f5b25d105574f2",
+      "title": "Article Dec 14, 2026 Make your own phone widgets with Claude You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get starte",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "e9c6b6d4486520e1df408867",
+      "candidate_id": "ec-e9c6b6d4486520e1",
+      "title": "Article Dec 14, 2026 Introducing a model router for Claude Enterprise Claude Enterprise Claude apps",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -69,37 +287,19 @@
       "topic": "cloud-agent",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-12T17:46:20+00:00",
-      "review_order_score": 6,
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "5beae0da5c6e386902ee69ed",
-      "candidate_id": "ec-5beae0da5c6e3869",
-      "title": "0.177.4",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
-      "source_id": "release:openai/codex",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-12T21:59:07+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "35305757066a6f711440489b",
-      "candidate_id": "ec-35305757066a6f71",
-      "title": "Official site update: model hardware standard research preview",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
+      "item_id": "aa3f083048a4981c1b1807ac",
+      "candidate_id": "ec-aa3f083048a4981c",
+      "title": "Official site update: economic index december 2026 report",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -114,33 +314,33 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "b60e189355bbb40e5de75c69",
-      "candidate_id": "ec-b60e189355bbb40e",
-      "title": "0.177.3",
-      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
-      "source_id": "release:openai/codex",
-      "source_kind": "github_release",
+      "item_id": "d45b7e372b6c2dbeff674958",
+      "candidate_id": "ec-d45b7e372b6c2dbe",
+      "title": "Official site update: economic index data release december 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "8ab900543df3dcc01ff47d56",
+      "candidate_id": "ec-8ab900543df3dcc0",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "source_id": "google-ai",
+      "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T23:26:08+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "08db5c471496e19cb3cf7aa8",
-      "candidate_id": "ec-08db5c471496e19c",
-      "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
-      "url": "https://arxiv.org/abs/2612.16912",
-      "source_id": "arxiv-cs-ai",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T05:00:00+00:00",
+      "claimed_published_at": "2026-12-15T15:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -150,15 +350,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "092c1abfbab49e26da5cd5a0",
-      "candidate_id": "ec-092c1abfbab49e26",
-      "title": "Improving the Improver: Does Recursive Harness Improvement Emerge in Web Search Agents?",
-      "url": "https://arxiv.org/abs/2612.14010",
-      "source_id": "arxiv-cs-ai",
+      "item_id": "b0ddd4a0b8bbb833b466fcad",
+      "candidate_id": "ec-b0ddd4a0b8bbb833",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "source_id": "google-ai",
       "source_kind": "rss",
-      "topic": "research",
+      "topic": "harness",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T05:00:00+00:00",
+      "claimed_published_at": "2026-12-15T14:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -168,15 +368,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0ce4928ba2e431056dd56e09",
-      "candidate_id": "ec-0ce4928ba2e43105",
-      "title": "Real-Time VLAs with World Model Foresight",
-      "url": "https://arxiv.org/abs/2612.17132",
+      "item_id": "03d49f780640e42d06e51b63",
+      "candidate_id": "ec-03d49f780640e42d",
+      "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+      "url": "https://arxiv.org/abs/2612.18192",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T05:00:00+00:00",
+      "claimed_published_at": "2026-12-15T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -186,15 +386,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "10d181d194be2cf0adc5edd3",
-      "candidate_id": "ec-10d181d194be2cf0",
-      "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
-      "url": "https://arxiv.org/abs/2612.16990",
+      "item_id": "0a6fbb2939497112126058e2",
+      "candidate_id": "ec-0a6fbb2939497112",
+      "title": "RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality",
+      "url": "https://arxiv.org/abs/2612.17794",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T05:00:00+00:00",
+      "claimed_published_at": "2026-12-15T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -204,15 +404,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "148d1bc00559192276c0489c",
-      "candidate_id": "ec-148d1bc005591922",
-      "title": "On a joint simultaneous learning of relevant feature subsets and subspaces in regression-like problems",
-      "url": "https://arxiv.org/abs/2607.28080",
+      "item_id": "3611be0f73787f8658182bf0",
+      "candidate_id": "ec-3611be0f73787f86",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "url": "https://arxiv.org/abs/2612.17541",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T05:00:00+00:00",
+      "claimed_published_at": "2026-12-15T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -222,56 +422,110 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "3f98d17201c981692628d506",
-      "candidate_id": "ec-3f98d17201c98169",
-      "title": "langgraph-sdk==0.4.17",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.17",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-12T00:27:42+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "899ef80483cc608e2e321403",
-      "candidate_id": "ec-899ef80483cc608e",
-      "title": "langgraph==1.3.3",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.3",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-12T00:30:23+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "e27a1dbbe2b6f08aae198154",
-      "candidate_id": "ec-e27a1dbbe2b6f08a",
-      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
-      "source_id": "aws-ml",
+      "item_id": "41621a66ee7f1bb0c324b2d5",
+      "candidate_id": "ec-41621a66ee7f1bb0",
+      "title": "PicoVMs: Deterministic, Branchable Agent Environments via Kernel-VMM Co-Design",
+      "url": "https://arxiv.org/abs/2612.16603",
+      "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
-      "topic": "cloud-agent",
+      "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-11T16:12:47+00:00",
-      "review_order_score": 4,
+      "claimed_published_at": "2026-12-15T05:00:00+00:00",
+      "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "49c0b009ffa98f4427f807e4",
+      "candidate_id": "ec-49c0b009ffa98f44",
+      "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+      "url": "https://arxiv.org/abs/2612.18699",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-15T05:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "227cc7531f91ba329ec0cb52",
+      "candidate_id": "ec-227cc7531f91ba32",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-14T21:49:44+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "a83e276b86e03943633c2af1",
+      "candidate_id": "ec-a83e276b86e03943",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-15T15:13:08+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b0322f4778df8572a9539599",
+      "candidate_id": "ec-b0322f4778df8572",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-15T15:47:52+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b8d15c129b8995d54fb4d67d",
+      "candidate_id": "ec-b8d15c129b8995d5",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-15T00:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     }

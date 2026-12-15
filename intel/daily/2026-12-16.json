@@ -1,0 +1,1279 @@
+{
+  "schema_version": "1.0",
+  "beijing_date": "2026-12-16",
+  "generated_at": "2026-12-15T16:10:26+00:00",
+  "lookback_hours": 72,
+  "status": "ok",
+  "source_checks": {
+    "ok": [
+      {
+        "id": "aws-ml",
+        "entries": 20
+      },
+      {
+        "id": "huggingface-blog",
+        "entries": 938
+      },
+      {
+        "id": "openai-news",
+        "entries": 1467
+      },
+      {
+        "id": "deepmind-blog",
+        "entries": 100
+      },
+      {
+        "id": "google-ai",
+        "entries": 20
+      },
+      {
+        "id": "release:openai/codex",
+        "entries": 2
+      },
+      {
+        "id": "release:langchain-ai/langgraph",
+        "entries": 10
+      },
+      {
+        "id": "release:openai/openai-agents-python",
+        "entries": 4
+      },
+      {
+        "id": "release:google/adk-python",
+        "entries": 10
+      },
+      {
+        "id": "release:OpenHands/software-agent-sdk",
+        "entries": 10
+      },
+      {
+        "id": "release:NVIDIA/OpenShell",
+        "entries": 9
+      },
+      {
+        "id": "release:anthropics/sandbox-runtime",
+        "entries": 10
+      },
+      {
+        "id": "release:langchain-ai/open-swe",
+        "entries": 1
+      },
+      {
+        "id": "release:modelcontextprotocol/specification",
+        "entries": 7
+      },
+      {
+        "id": "release:a2aproject/A2A",
+        "entries": 10
+      },
+      {
+        "id": "anthropic-site",
+        "entries": 11
+      },
+      {
+        "id": "claude-announcements",
+        "entries": 9
+      }
+    ],
+    "not_modified": [
+      "arxiv-cs-ai",
+      "mistral-news"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "item_count": 47,
+  "items": [
+    {
+      "id": "d45b7e372b6c2dbeff674958",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: economic index data release december 2026",
+      "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+      "published_at": null,
+      "first_discovered_at": "2026-12-15T16:10:26+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-15T10:00:13+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "aa3f083048a4981c1b1807ac",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: economic index december 2026 report",
+      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+      "published_at": null,
+      "first_discovered_at": "2026-12-15T16:10:26+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-15T10:00:13+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "b0322f4778df8572a9539599",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+      "published_at": "2026-12-15T15:47:52+00:00",
+      "first_discovered_at": "2026-12-15T16:10:26+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a83e276b86e03943633c2af1",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+      "published_at": "2026-12-15T15:13:08+00:00",
+      "first_discovered_at": "2026-12-15T16:10:26+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "8ab900543df3dcc01ff47d56",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
+      "published_at": "2026-12-15T15:00:00+00:00",
+      "first_discovered_at": "2026-12-15T16:10:26+00:00",
+      "excerpt": "New Google, Google DeepMind, and MIT FutureTech research shows how scientists use AI to save time and answer new questions.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b0ddd4a0b8bbb833b466fcad",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "3 things we learned from 60 million AI interactions",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-economy-atlas-december-2026",
+      "published_at": "2026-12-15T14:00:00+00:00",
+      "first_discovered_at": "2026-12-15T16:10:26+00:00",
+      "excerpt": "AI now touches nearly 4 in 5 occupations, but 9 in 10 conversations happen outside of work. Here’s what else our latest ATLAS data shows.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "e9c6b6d4486520e1df408867",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Dec 14, 2026 Introducing a model router for Claude Enterprise Claude Enterprise Claude apps",
+      "url": "https://claude.com/resources/articles/auto-model-router",
+      "published_at": null,
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "02f5b25d105574f2a3e2c33d",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Dec 14, 2026 Make your own phone widgets with Claude You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get starte",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "published_at": null,
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "297804c941d40c1c012f72d7",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "published_at": "2026-12-15T06:00:00+00:00",
+      "first_discovered_at": "2026-12-15T16:10:26+00:00",
+      "excerpt": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "4d0a82ad6a33557fa79856ef",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes",
+      "url": "https://arxiv.org/abs/2612.16913",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-11T09:09:19+00:00",
+      "excerpt": "arXiv:2612.16913v3 Announce Type: replace-cross Abstract: 3D scene editing enables users to modify existing 3D content through instructions, providing a convenient way to create 3D assets. Reconstructing edited scenes into refined meshes can further enhance visual realism in game asset creation and shape fidelity in 3D printing. However, existing 2D-prior-guided editing methods fail to translate appearance-level fine",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a1ca670e71c92f1431a77040",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "url": "https://arxiv.org/abs/2612.18668",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2612.18668v2 Announce Type: replace Abstract: Building autonomous humanoid robots requires not only diverse motor skills but also the ability to reason, coordinate, and improve through experience. We introduce Thinker-RSI, a self-improving agentic robot harness that unifies high-level reasoning, skill orchestration, and real-time control for tabletop manipulation and whole-body loco-manipulation. {Thinker-RSI a",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "49c0b009ffa98f4427f807e4",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+      "url": "https://arxiv.org/abs/2612.18699",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2612.18699v2 Announce Type: replace Abstract: Scaling laws reliably predict pretraining loss of large language models (LLMs). But before deployment, they are often subject to post-training alignment and quantization, which is known to introduce substantial drifts in parameter space, leading to high variability in downstream task performances uncorrelated with the drifted pretraining loss. This makes the outcome",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "c68d0bcac4f7051657ce4f32",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding",
+      "url": "https://arxiv.org/abs/2612.18861",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2612.18861v2 Announce Type: replace Abstract: Modern EEG decoders increasingly exploit complementary temporal, spectral, and spatial representations of neural activity, particularly in motor imagery (MI) EEG studies. Yet existing multi-view approaches typically integrate these representations without explicitly accounting for heterogeneity across views and how it affects fusion. We propose DVClf, a dual-view co",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "88033422823d1c23d4a23bd1",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "url": "https://arxiv.org/abs/2612.19017",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2612.19017v2 Announce Type: replace Abstract: Mathematics has long depended on problem-solving as a guidepost for structuring and measuring progress--a methodology that is strongly reflected in the development of mathematical AIs. However, open-ended exploration, as well as the related activities of theory building and asking new research questions, remain under-studied capabilities of language models. In order",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "ad8caed7a5475f79dd5a0bd1",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant",
+      "url": "https://arxiv.org/abs/2612.17480",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2612.17480v2 Announce Type: replace-cross Abstract: Speech recognisers trained mostly on Western English make many errors on East African accented English, and offline phone assistants cannot fix this with larger models. We adapt English-only Whisper tiny, base and small models in two steps, first to the accent and then to the individual user, and run the second step on the phone. On the East African subset of ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "3611be0f73787f8658182bf0",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "url": "https://arxiv.org/abs/2612.17541",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2612.17541v2 Announce Type: replace-cross Abstract: A robot arm that works with an uncontrolled partner, such as another robot or a person, must keep pace with that partner. We ask whether a policy learned from demonstrations can keep pace with a partner whose timing differs from that of its demonstrations. To find out, we introduce CollaParte, a benchmark built from bimanual demonstrations in which the two arm",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0a6fbb2939497112126058e2",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality",
+      "url": "https://arxiv.org/abs/2612.17794",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2612.17794v2 Announce Type: replace-cross Abstract: Mobile augmented reality needs accurate, timely object poses to keep virtual content attached to moving objects. For depth-assisted tracking, generating depth for every frame can exceed mobile compute budgets, while waiting for offloaded inferences delays pose updates. We present RivetAR, a client-edge system for continuous dynamic anchoring through prior-free",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "03d49f780640e42d06e51b63",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+      "url": "https://arxiv.org/abs/2612.18192",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2612.18192v2 Announce Type: replace-cross Abstract: To solve long-horizon tasks, agentic approaches often leverage a high-level planner powered by a large pretrained model. The planner decomposes a task into skills and invokes low-level controllers to execute them. These controllers can be specialized deep models, code programs, or tools. However, the planner's skill decomposition may not match the capabilities",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "baea3fd9f3b319b6dd3872c5",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents",
+      "url": "https://arxiv.org/abs/2602.13214",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-14T07:45:44+00:00",
+      "excerpt": "arXiv:2602.13214v3 Announce Type: replace Abstract: Large Language Models (LLMs) are increasingly used as interactive agents, but evaluating their strategic decision-making remains difficult: static benchmarks do not capture multi-step interaction, while closed-pool LLM -vs-LLM tournaments yield relative rankings that change whenever the model pool changes. We introduce BotzoneBench, an anchored evaluation framework ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a1d74cdaca3d0ef1e14de075",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "The Nature of Optimization in Deep Learning",
+      "url": "https://arxiv.org/abs/2612.12284",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-09T06:59:54+00:00",
+      "excerpt": "arXiv:2612.12284v4 Announce Type: replace-cross Abstract: Consider a setting that isolates optimization dynamics from generalization and data distribution shifts. Classical optimization theory treats training as a local convergence problem near a stationary minimum. In this work, we argue and demonstrate that a defining regime of deep learning optimization is instead stability-constrained traversal: preserving net pr",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "9632e13aaae9898f66ae1ac3",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening",
+      "url": "https://arxiv.org/abs/2612.15285",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-10T10:41:06+00:00",
+      "excerpt": "arXiv:2612.15285v3 Announce Type: replace Abstract: Learning and communication disorders affect approximately 5% and 8-9% of children worldwide, respectively, yet many remain unidentified due to limited access to developmental and allied health specialists. In the Philippines, 61% of students with disabilities in the public education system lack formal diagnoses, two out of three teachers report insufficient training",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "fc0c629afa94fafa526d5c12",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning",
+      "url": "https://arxiv.org/abs/2612.14455",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-10T10:41:06+00:00",
+      "excerpt": "arXiv:2612.14455v3 Announce Type: replace-cross Abstract: A robot holding a parcel can feel the same joint torques when someone pulls down on its empty gripper. Only the parcel adds inertia to the next lift. How can the robot learn which effects will follow its motion and use that knowledge to act? PhysSelf predicts the effort required by a proposed motion from the robot's structure, mechanics, and controller. It com",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f3067497edc6439e4a696752",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "SHD-MEIS: When to Limit and When to Debunk an Online Rumor",
+      "url": "https://arxiv.org/abs/2612.16489",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-11T09:09:19+00:00",
+      "excerpt": "arXiv:2612.16489v2 Announce Type: replace Abstract: Containing an online rumor requires deciding when to limit its visibility and when to rebut it. Models that treat the discussion as one stream do not show which part of it an intervention changes. This paper views the discussion as Fourier analysis views a waveform, as a weighted superposition of components, and estimates the components and schedules interventions o",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f71e5fdf3249bbef11298e62",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Planning with Horn Inclusions under Coherence Update Semantics in DL-Lite (Extended Version)",
+      "url": "https://arxiv.org/abs/2612.17000",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-11T09:09:19+00:00",
+      "excerpt": "arXiv:2612.17000v2 Announce Type: replace Abstract: Combining automated planning with Description Logic (DL) ontologies facilitates the modelling of real-world domains, but raises the problem of updating an ontology during action application. Coherent explicit-input knowledge and action bases (ceKABs) address this by pairing epistemic action conditions with the coherence update semantics (CUS), ensuring that implicit",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f5978ee6a48b7adb8e65df73",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
+      "url": "https://arxiv.org/abs/2612.17207",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-11T09:09:19+00:00",
+      "excerpt": "arXiv:2612.17207v2 Announce Type: replace Abstract: Flow matching specifies the regression target of a neural velocity field but leaves its parameterization largely unconstrained. We introduce Algebraic Velocity Fields (AVF), which expose learned, observation-mediated and state-mediated interactions within the instantaneous velocity, without changing the underlying probability path or aggregate regression target. Amo",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6d6a797dfa49c382b53a1bc8",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding",
+      "url": "https://arxiv.org/abs/2612.16158",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-11T09:09:19+00:00",
+      "excerpt": "arXiv:2612.16158v2 Announce Type: replace-cross Abstract: Vision-language models struggle to recover precise geometry from rasterized engineering drawings. We introduce AutoMind-DCAD, which combines rendered drawings with their native Drawing Exchange Format (DXF) representations for geometric question answering. DXF entities are serialized into compact geo tokens using base-1000 numeric encoding. These tokens enter ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "576fcc7828f5ec62037d0dce",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Evidence-Driven Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents",
+      "url": "https://arxiv.org/abs/2612.16358",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-11T09:09:19+00:00",
+      "excerpt": "arXiv:2612.16358v2 Announce Type: replace-cross Abstract: CFD agents can detect solver failures and incorrect results, but it is not always obvious what change to make when similar symptoms have different causes. Repeated trial and error is inefficient. Reusing repairs without checking their causal basis can propagate unnecessary changes and incorrect diagnoses. We have implemented a plug-in combining Evidence-Driven",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "7e185076955d52996d7cb218",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "url": "https://arxiv.org/abs/2612.16433",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-11T09:09:19+00:00",
+      "excerpt": "arXiv:2612.16433v2 Announce Type: replace-cross Abstract: Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so their scores cannot tell when costly screenshots beat text. A task tests pixel memory only when a visual item cannot be reopened and no text recorded at the time suffices. Auditing 5,152 tasks across 14 benchmarks, we ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "41621a66ee7f1bb0c324b2d5",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "PicoVMs: Deterministic, Branchable Agent Environments via Kernel-VMM Co-Design",
+      "url": "https://arxiv.org/abs/2612.16603",
+      "published_at": "2026-12-15T05:00:00+00:00",
+      "first_discovered_at": "2026-12-11T09:09:19+00:00",
+      "excerpt": "arXiv:2612.16603v2 Announce Type: replace-cross Abstract: AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past states hard to reproduce. We introduce picoVMs, virtual machines that run these environments as determi",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "73bc088922f98cac3d510084",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Robin Desktop v0.3.28",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.28",
+      "published_at": "2026-12-15T04:20:55+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "**Full Changelog**: https://github.com/langchain-ai/open-swe/compare/desktop-ui-02f14d2553b4e86b7bdf60178c63fa75faf88373...desktop-v0.3.28",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "desktop-v0.3.28"
+    },
+    {
+      "id": "b8d15c129b8995d54fb4d67d",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "url": "https://huggingface.co/blog/phonon-small",
+      "published_at": "2026-12-15T00:00:00+00:00",
+      "first_discovered_at": "2026-12-15T16:10:26+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "ddf8ed4e434c92c09c458344",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "priority": "P1",
+      "title": "langgraph-checkpoint-conformance==0.0.3",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+      "published_at": "2026-12-14T23:05:17+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "Initial release",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "checkpointconformance==0.0.3"
+    },
+    {
+      "id": "d963ea3fd6657074939b6a7c",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "v1.71.1",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.71.1",
+      "published_at": "2026-12-14T22:29:45+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "## What's Changed * docs(verify): map maintenance 2026-12-14 by @enyst in https://github.com/OpenHands/software-agent-sdk/pull/7559 * Graduate conversation reactions: user reactions always on, react tools user-picked by @enyst in https://github.com/OpenHands/software-agent-sdk/pull/7526 * docs(verify): map switch_reasoning_effort (F09, S03) by @enyst in https://github.com/OpenHands/software-agent-sdk/pull/7573 * fix:",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v1.71.1"
+    },
+    {
+      "id": "ea00eea6d3250ad261760c35",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "priority": "P1",
+      "title": "langgraph-checkpoint==4.4.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+      "published_at": "2026-12-14T22:29:11+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "Changes since checkpoint==4.3.2 * release(checkpoint): 4.4.0, checkpoint-conformance 0.0.3 (#10136) * chore(deps-dev): bump ty from 0.0.94 to 1.2.0 in /libs/checkpoint in the ty group across 1 directory (#10052) * chore(deps): bump langsmith to 0.16.12 to drop orjson from the locks (#10116) * chore(deps-dev): bump the major group in /libs/checkpoint with 2 updates (#10061) * feat(langgraph): add TranscriptChannel (#1",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "checkpoint==4.4.0"
+    },
+    {
+      "id": "227cc7531f91ba329ec0cb52",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "published_at": "2026-12-14T21:49:44+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "3ed42d96398929bee573cd40",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
+      "published_at": "2026-12-14T20:02:11+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "After a successful AWS Quick pilot, taking it to production is a different challenge: more people, more data, and higher expectations for security and real results. This post organizes the lessons into four dimensions you revisit for every new team or use case: Govern, Integrate, Enable, and Measure.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "974ad9b2839a5e5f6e747d1b",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_at": "2026-12-14T20:00:00+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "2d7364aee2f870a58f751984",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+      "published_at": "2026-12-14T18:44:07+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "At re:Invent 2026, agents were at the center of the conversation. Learn how new launches across Amazon Bedrock, Amazon Bedrock AgentCore and Strands Agents help you control AI costs, govern agent fleets, let agents act in your business systems, and choose where to build and run agents.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "7b297f5d5771c075292de4c8",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "v1.70.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.70.0",
+      "published_at": "2026-12-14T18:14:29+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "## What's Changed * chore(deps): bump @openrouter/sdk from 1.5.180 to 1.5.184 in /clients/typescript by @dependabot[bot] in https://github.com/OpenHands/software-agent-sdk/pull/7523 * chore(deps): bump authlib from 1.9.10 to 1.9.11 by @dependabot[bot] in https://github.com/OpenHands/software-agent-sdk/pull/7522 * fix(sdk): keep plugin fetch network failures retryable by @VascoSch92 in https://github.com/OpenHands/sof",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v1.70.0"
+    },
+    {
+      "id": "db0dc8bb8f48915592025c28",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "07658956d3a447949aaa42a8",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published_at": "2026-12-14T18:00:00+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "062ab09e0119b326dbd6b47a",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published_at": "2026-12-14T12:00:00+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "be7dd943d58146611d41c5ec",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "MIXI uses Codex to test mobile games and build tools across teams. One employee who had never coded connected a robot to a sensor for a trial in about a week.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "5410625b4f9dcddccce55f13",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cf43bdf1328935a67eb62f09",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "published_at": "2026-12-14T00:00:00+00:00",
+      "first_discovered_at": "2026-12-15T09:59:35+00:00",
+      "excerpt": "Ollive AI is building an insurance layer for AI liability using the Decisions API to flag potential violations and Codex to test fixes.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "5beae0da5c6e386902ee69ed",
+      "source_id": "release:openai/codex",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "0.177.4",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.177.4",
+      "published_at": "2026-12-12T21:59:07+00:00",
+      "first_discovered_at": "2026-12-12T21:59:13+00:00",
+      "excerpt": "## Changelog Full Changelog: https://github.com/openai/codex/compare/rust-v0.177.3...rust-v0.177.4",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "rust-v0.177.4"
+    },
+    {
+      "id": "d9841d3081f51f847eeef456",
+      "source_id": "release:OpenHands/software-agent-sdk",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "v1.69.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.69.0",
+      "published_at": "2026-12-12T17:46:20+00:00",
+      "first_discovered_at": "2026-12-12T21:59:13+00:00",
+      "excerpt": "## What's Changed * docs(verify): map maintenance 2026-12-09 by @enyst in https://github.com/OpenHands/software-agent-sdk/pull/7445 * fix(ts-client): allow GET /api/projects/summaries in the endpoint audit by @enyst in https://github.com/OpenHands/software-agent-sdk/pull/7444 * fix(conversation): pause does not wait for a running tool step by @simonrosenberg in https://github.com/OpenHands/software-agent-sdk/pull/744",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v1.69.0"
+    }
+  ],
+  "event_candidates": [
+    {
+      "event_candidate_id": "ec-d04d4cc470b3df7d",
+      "representative_title": "Official site update: economic index data release december 2026",
+      "topic": "harness",
+      "item_ids": [
+        "d45b7e372b6c2dbeff674958"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-3b408d028397c237",
+      "representative_title": "Official site update: economic index december 2026 report",
+      "topic": "harness",
+      "item_ids": [
+        "aa3f083048a4981c1b1807ac"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0e6b45cf5b5f8fc3",
+      "representative_title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "topic": "research",
+      "item_ids": [
+        "b0322f4778df8572a9539599"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-db723e456560bdd8",
+      "representative_title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+      "topic": "research",
+      "item_ids": [
+        "a83e276b86e03943633c2af1"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-cf05059ce396a9e9",
+      "representative_title": "How scientists really use AI, according to new data",
+      "topic": "harness",
+      "item_ids": [
+        "8ab900543df3dcc01ff47d56"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e11b965329cd85ab",
+      "representative_title": "3 things we learned from 60 million AI interactions",
+      "topic": "harness",
+      "item_ids": [
+        "b0ddd4a0b8bbb833b466fcad"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d6f02cc3c7dc150e",
+      "representative_title": "Article Dec 14, 2026 Introducing a model router for Claude Enterprise Claude Enterprise Claude apps",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "e9c6b6d4486520e1df408867"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1ed7dcbd74abbe0a",
+      "representative_title": "Article Dec 14, 2026 Make your own phone widgets with Claude You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get starte",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "02f5b25d105574f2a3e2c33d"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1d93346d64d8a279",
+      "representative_title": "AI use is accelerating. So is the gap between companies.",
+      "topic": "harness",
+      "item_ids": [
+        "297804c941d40c1c012f72d7"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-84d5141b1ca8620c",
+      "representative_title": "SculptGS: Sculpting Gaussian Scene Edits into Refined Meshes",
+      "topic": "research",
+      "item_ids": [
+        "4d0a82ad6a33557fa79856ef"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e0f707631a96a9c1",
+      "representative_title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+      "topic": "research",
+      "item_ids": [
+        "a1ca670e71c92f1431a77040"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a121fe78bddb260d",
+      "representative_title": "Pretraining Loss Landscape Predicts Downstream Task Performance of Instruction-tuned and Quantized Large Language Models",
+      "topic": "research",
+      "item_ids": [
+        "49c0b009ffa98f4427f807e4"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5a253b7d78bd6bc3",
+      "representative_title": "Dual-View Temporal-Spectral-Spatial Coupling with Logit-Level Fusion for MI-EEG Decoding",
+      "topic": "research",
+      "item_ids": [
+        "c68d0bcac4f7051657ce4f32"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6d96cd95397117ea",
+      "representative_title": "Mathematica Incognita: Characterizing Open-Ended Mathematical Exploration in Language Models",
+      "topic": "research",
+      "item_ids": [
+        "88033422823d1c23d4a23bd1"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6739443d88073ac3",
+      "representative_title": "On-Device Adaptation of Whisper to East African Accented English for an Offline Personal Assistant",
+      "topic": "research",
+      "item_ids": [
+        "ad8caed7a5475f79dd5a0bd1"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1a8a96bac069896e",
+      "representative_title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
+      "topic": "research",
+      "item_ids": [
+        "3611be0f73787f8658182bf0"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-63bdda71cbe0074a",
+      "representative_title": "RivetAR: Continuous Dynamic Anchoring for Mobile Augmented Reality",
+      "topic": "research",
+      "item_ids": [
+        "0a6fbb2939497112126058e2"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b9dc09db5c5384c3",
+      "representative_title": "CoGrow: Agentic Co-Evolution for Mastering Long-Horizon Tasks",
+      "topic": "research",
+      "item_ids": [
+        "03d49f780640e42d06e51b63"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9f45499a7a1503bd",
+      "representative_title": "BotzoneBench: Calibrated External Anchors for Evaluating LLM Strategic Agents",
+      "topic": "research",
+      "item_ids": [
+        "baea3fd9f3b319b6dd3872c5"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-535dd5a9ad1adbea",
+      "representative_title": "The Nature of Optimization in Deep Learning",
+      "topic": "research",
+      "item_ids": [
+        "a1d74cdaca3d0ef1e14de075"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-aa10d2afca332557",
+      "representative_title": "Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening",
+      "topic": "research",
+      "item_ids": [
+        "9632e13aaae9898f66ae1ac3"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e4b3afc60d704c59",
+      "representative_title": "PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning",
+      "topic": "research",
+      "item_ids": [
+        "fc0c629afa94fafa526d5c12"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-82cf1f447289fb93",
+      "representative_title": "SHD-MEIS: When to Limit and When to Debunk an Online Rumor",
+      "topic": "research",
+      "item_ids": [
+        "f3067497edc6439e4a696752"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-cca1c66b9d72f12f",
+      "representative_title": "Planning with Horn Inclusions under Coherence Update Semantics in DL-Lite (Extended Version)",
+      "topic": "research",
+      "item_ids": [
+        "f71e5fdf3249bbef11298e62"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bcffb9a434c374fd",
+      "representative_title": "Algebraic Velocity Fields: Structured Neural Parameterizations for Flow Matching",
+      "topic": "research",
+      "item_ids": [
+        "f5978ee6a48b7adb8e65df73"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0b278521dc7f2ed1",
+      "representative_title": "AutoMind-DCAD: Precise Geometric Question Answering on Engineering Drawings with DXF-Native Geometric Understanding",
+      "topic": "research",
+      "item_ids": [
+        "6d6a797dfa49c382b53a1bc8"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5fc9f19f70bd057c",
+      "representative_title": "Evidence-Driven Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents",
+      "topic": "research",
+      "item_ids": [
+        "576fcc7828f5ec62037d0dce"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-896d3bafcdca5637",
+      "representative_title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "topic": "research",
+      "item_ids": [
+        "7e185076955d52996d7cb218"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-160475d645609ded",
+      "representative_title": "PicoVMs: Deterministic, Branchable Agent Environments via Kernel-VMM Co-Design",
+      "topic": "research",
+      "item_ids": [
+        "41621a66ee7f1bb0c324b2d5"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-27fa457e24821709",
+      "representative_title": "Robin Desktop v0.3.28",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "73bc088922f98cac3d510084"
+      ],
+      "source_ids": [
+        "release:langchain-ai/open-swe"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bf7c63d5a7de3e10",
+      "representative_title": "Phonon gets smaller: open-sourcing three Text-to-Speech models from 12 MB to 22 MB",
+      "topic": "research",
+      "item_ids": [
+        "b8d15c129b8995d54fb4d67d"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e5062fe7a5322c0a",
+      "representative_title": "langgraph-checkpoint-conformance==0.0.3",
+      "topic": "runtime",
+      "item_ids": [
+        "ddf8ed4e434c92c09c458344"
+      ],
+      "source_ids": [
+        "release:langchain-ai/langgraph"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-176d54e9ab598a77",
+      "representative_title": "v1.71.1",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "d963ea3fd6657074939b6a7c"
+      ],
+      "source_ids": [
+        "release:OpenHands/software-agent-sdk"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-16e6f42ab4c5c408",
+      "representative_title": "langgraph-checkpoint==4.4.0",
+      "topic": "runtime",
+      "item_ids": [
+        "ea00eea6d3250ad261760c35"
+      ],
+      "source_ids": [
+        "release:langchain-ai/langgraph"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0526171efe924210",
+      "representative_title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "topic": "research",
+      "item_ids": [
+        "227cc7531f91ba329ec0cb52"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-eaf1a1a3ad20442d",
+      "representative_title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "3ed42d96398929bee573cd40"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b24dfd1ce04fd292",
+      "representative_title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "topic": "harness",
+      "item_ids": [
+        "974ad9b2839a5e5f6e747d1b"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8ce5aaef82c5c7cc",
+      "representative_title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "2d7364aee2f870a58f751984"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4dbb89a109eb91d7",
+      "representative_title": "v1.70.0",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "7b297f5d5771c075292de4c8"
+      ],
+      "source_ids": [
+        "release:OpenHands/software-agent-sdk"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a07b79e387d749a7",
+      "representative_title": "Meet Skydive",
+      "topic": "harness",
+      "item_ids": [
+        "db0dc8bb8f48915592025c28"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-49e088cccbbb6e79",
+      "representative_title": "Is insurance the answer?",
+      "topic": "harness",
+      "item_ids": [
+        "07658956d3a447949aaa42a8"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2521fb4abffebcea",
+      "representative_title": "Preserving human understanding in the age of superintelligence",
+      "topic": "harness",
+      "item_ids": [
+        "062ab09e0119b326dbd6b47a"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bfd9c333879b9075",
+      "representative_title": "How teams across MIXI build software with Codex",
+      "topic": "harness",
+      "item_ids": [
+        "be7dd943d58146611d41c5ec"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a04f2e9a15c3bd1a",
+      "representative_title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "topic": "harness",
+      "item_ids": [
+        "5410625b4f9dcddccce55f13"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7032e77b7bd8f29a",
+      "representative_title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "topic": "harness",
+      "item_ids": [
+        "cf43bdf1328935a67eb62f09"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-049d0e5b4e5fd0af",
+      "representative_title": "0.177.4",
+      "topic": "harness",
+      "item_ids": [
+        "5beae0da5c6e386902ee69ed"
+      ],
+      "source_ids": [
+        "release:openai/codex"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7ab44d50d874b875",
+      "representative_title": "v1.69.0",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "d9841d3081f51f847eeef456"
+      ],
+      "source_ids": [
+        "release:OpenHands/software-agent-sdk"
+      ],
+      "status": "needs_verification"
+    }
+  ],
+  "usage_note": "Unverified candidates: verify first-party evidence, actual event time and independent sources before any trend/claim update."
+}
