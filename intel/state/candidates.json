@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_ingested_snapshot": "2026-12-16T09:55:59+00:00",
+  "last_ingested_snapshot": "2026-12-17T02:41:18+00:00",
   "bootstrap_note": "Two independently verified candidates recovered from the successful 2026-10-22 ingestion artifact. This is not the full 54-item ledger; the next scheduled collector will merge all available items.",
   "candidates": {
     "ec-001cd33c965241bc": {
@@ -114,6 +114,29 @@
           "published_at": "2026-11-03T16:32:54+00:00",
           "title": "Introducing India-based inference for Kimi K3 on Amazon Bedrock",
           "first_discovered_at": "2026-11-03T23:15:43+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-016842e75eab4521": {
+      "id": "ec-016842e75eab4521",
+      "title": "langgraph==1.3.4",
+      "topic": "runtime",
+      "source_kind": "github_release",
+      "published_at": "2026-12-16T17:53:02+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "016842e75eab45212147c536"
+      ],
+      "sources": [
+        {
+          "item_id": "016842e75eab45212147c536",
+          "source_id": "release:langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+          "published_at": "2026-12-16T17:53:02+00:00",
+          "title": "langgraph==1.3.4",
+          "first_discovered_at": "2026-12-16T23:58:30+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -355,7 +378,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "02f5b25d105574f2a3e2c33d"
       ],
@@ -746,7 +769,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-14T12:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "062ab09e0119b326dbd6b47a"
       ],
@@ -930,7 +953,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-14T18:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "07658956d3a447949aaa42a8"
       ],
@@ -1459,7 +1482,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "0bfba434506190bb82eb1da5"
       ],
@@ -2747,7 +2770,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "14788c95e809239993d498eb"
       ],
@@ -3469,7 +3492,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "18c4d44b746c5f8c78752765"
       ],
@@ -3699,7 +3722,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "1a247f948c341d92fd36e02f"
       ],
@@ -4320,7 +4343,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T00:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "1e8315f87ebad291c6264fd0"
       ],
@@ -4366,7 +4389,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "1eabbfdc1f6ecd263bd2cb52"
       ],
@@ -4727,6 +4750,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-21f8014500f758da": {
+      "id": "ec-21f8014500f758da",
+      "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "21f8014500f758da61894386"
+      ],
+      "sources": [
+        {
+          "item_id": "21f8014500f758da61894386",
+          "source_id": "huggingface-blog",
+          "url": "https://huggingface.co/blog/tokenizers-v1-release",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-222aab3a65a47795": {
       "id": "ec-222aab3a65a47795",
       "title": "Tiny but Trusted: Efficient Vision-Language Reasoning for Time-Series Anomaly Detection",
@@ -4780,7 +4826,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-14T21:49:44+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "227cc7531f91ba329ec0cb52"
       ],
@@ -4987,7 +5033,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "23d964407a5d98f3300560ff"
       ],
@@ -5171,7 +5217,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "24ef0fb1e08246ffc0817ba8"
       ],
@@ -5792,7 +5838,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T06:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "297804c941d40c1c012f72d7"
       ],
@@ -6160,7 +6206,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-14T18:44:07+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "2d7364aee2f870a58f751984"
       ],
@@ -6965,7 +7011,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T09:55:26+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "33f75fa8623c51b024d4cc1c"
       ],
@@ -8368,7 +8414,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-14T20:02:11+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "3ed42d96398929bee573cd40"
       ],
@@ -8982,6 +9028,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-426d0015ac991523": {
+      "id": "ec-426d0015ac991523",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T20:03:38+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "426d0015ac9915237d670771"
+      ],
+      "sources": [
+        {
+          "item_id": "426d0015ac9915237d670771",
+          "source_id": "deepmind-blog",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+          "published_at": "2026-12-16T20:03:38+00:00",
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "first_discovered_at": "2026-12-16T23:58:30+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-42a182fd255a151d": {
       "id": "ec-42a182fd255a151d",
       "title": "EvoTeam: Multi-Agent Collaboration via Evolving Teams",
@@ -9214,7 +9283,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T16:39:10+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "440fecda3ab782e1f8408c13"
       ],
@@ -9536,7 +9605,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T18:00:53+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "470c3da240f30e89a18916ad"
       ],
@@ -10219,6 +10288,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-4cebee8e00bfdb0d": {
+      "id": "ec-4cebee8e00bfdb0d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T16:00:35+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "4cebee8e00bfdb0d777c3d23"
+      ],
+      "sources": [
+        {
+          "item_id": "4cebee8e00bfdb0d777c3d23",
+          "source_id": "deepmind-blog",
+          "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+          "published_at": "2026-12-16T16:00:35+00:00",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "first_discovered_at": "2026-12-16T23:58:30+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-4cf4f83ddade6774": {
       "id": "ec-4cf4f83ddade6774",
       "title": "Scale your existing agent CLI with AWS Batch and Amazon Bedrock",
@@ -10410,7 +10502,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T18:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "4e15380ee7ce05b52ce0f9e5"
       ],
@@ -10479,7 +10571,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T08:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "4e8d7ac29fe69b03c9dcc68b"
       ],
@@ -10985,7 +11077,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "52202c9c97549c5a88b6dabd"
       ],
@@ -11796,6 +11888,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-5721f67a50816978": {
+      "id": "ec-5721f67a50816978",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "topic": "cloud-agent",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T20:36:31+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "5721f67a5081697833db9dbb"
+      ],
+      "sources": [
+        {
+          "item_id": "5721f67a5081697833db9dbb",
+          "source_id": "aws-ml",
+          "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+          "published_at": "2026-12-16T20:36:31+00:00",
+          "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+          "first_discovered_at": "2026-12-16T23:58:30+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-57363b60fec23f24": {
       "id": "ec-57363b60fec23f24",
       "title": "How Octave built a secure multi-tenant AI foundation on Amazon Bedrock",
@@ -12286,7 +12401,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-15T22:13:51+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "5b7bf61dc2b7f0333d92603d"
       ],
@@ -12746,7 +12861,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "5eddb14e7cb42a7315aeb15d"
       ],
@@ -13245,6 +13360,52 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-620dd4cd8a62a45f": {
+      "id": "ec-620dd4cd8a62a45f",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "topic": "harness",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "620dd4cd8a62a45fc0100628"
+      ],
+      "sources": [
+        {
+          "item_id": "620dd4cd8a62a45fc0100628",
+          "source_id": "openai-news",
+          "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "title": "How Brex is testing Daybreak to speed up security reviews",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-624afa75f327c5f9": {
+      "id": "ec-624afa75f327c5f9",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "topic": "harness",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T16:00:00+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "624afa75f327c5f9ad8d2e78"
+      ],
+      "sources": [
+        {
+          "item_id": "624afa75f327c5f9ad8d2e78",
+          "source_id": "google-ai",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+          "published_at": "2026-12-16T16:00:00+00:00",
+          "title": "Advancing frontier cyber defense with Gemini Titanium",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-62d75eaf1a9fd89d": {
       "id": "ec-62d75eaf1a9fd89d",
       "title": "Minimalist Recursive Self-Improvement: Autonomous Strategy Evolution and Its Stability Limits",
@@ -13678,6 +13839,29 @@
           "published_at": "2026-11-05T05:00:00+00:00",
           "title": "RetryBench: Separating Retry Permission from Recovery Outcomes in GPT Tool Use",
           "first_discovered_at": "2026-10-23T04:41:06+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-653d71324fd85fc9": {
+      "id": "ec-653d71324fd85fc9",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "topic": "cloud-agent",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T16:43:51+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "653d71324fd85fc9536e35ce"
+      ],
+      "sources": [
+        {
+          "item_id": "653d71324fd85fc9536e35ce",
+          "source_id": "aws-ml",
+          "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+          "published_at": "2026-12-16T16:43:51+00:00",
+          "title": "Trust in Depth at work: Let agents do more, on your terms",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -14156,6 +14340,29 @@
           "published_at": null,
           "title": "Official site update: open call guest investigators life sciences",
           "first_discovered_at": "2026-11-10T23:13:56+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-6975bd1651651b32": {
+      "id": "ec-6975bd1651651b32",
+      "title": "Article Dec 16, 2026 Let users sign up and connect to your plugin with their Claude account Developers can now add Claude as a sign in option for their plugin. Available today in beta. Claude apps",
+      "topic": "cloud-agent",
+      "source_kind": "official_listing",
+      "published_at": null,
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "6975bd1651651b32638cbda4"
+      ],
+      "sources": [
+        {
+          "item_id": "6975bd1651651b32638cbda4",
+          "source_id": "claude-announcements",
+          "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+          "published_at": null,
+          "title": "Article Dec 16, 2026 Let users sign up and connect to your plugin with their Claude account Developers can now add Claude as a sign in option for their plugin. Available today in beta. Claude apps",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -15356,6 +15563,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-73b197ed3a760d5e": {
+      "id": "ec-73b197ed3a760d5e",
+      "title": "v1.72.0",
+      "topic": "cloud-agent",
+      "source_kind": "github_release",
+      "published_at": "2026-12-16T14:43:13+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "73b197ed3a760d5e11e3f5dc"
+      ],
+      "sources": [
+        {
+          "item_id": "73b197ed3a760d5e11e3f5dc",
+          "source_id": "release:OpenHands/software-agent-sdk",
+          "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.72.0",
+          "published_at": "2026-12-16T14:43:13+00:00",
+          "title": "v1.72.0",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-73bc088922f98cac": {
       "id": "ec-73bc088922f98cac",
       "title": "Robin Desktop v0.3.28",
@@ -15363,7 +15593,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-15T04:20:55+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "73bc088922f98cac3d510084"
       ],
@@ -15524,7 +15754,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "75419cdb72652d5c165c5264"
       ],
@@ -16214,7 +16444,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-14T18:14:29+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "7b297f5d5771c075292de4c8"
       ],
@@ -16977,7 +17207,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-16T02:00:05+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "7fe377ccb7a0354da429b58b"
       ],
@@ -17851,7 +18081,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "8613b98d30c20058ed6a42d1"
       ],
@@ -18495,7 +18725,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T15:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "8ab900543df3dcc01ff47d56"
       ],
@@ -19001,7 +19231,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-15T17:57:10+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "8eddf7d72cac2ccd65cdaee6"
       ],
@@ -19185,7 +19415,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T19:38:01+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "90a6e61d9c1204ba5066a701"
       ],
@@ -19852,7 +20082,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-12-01T11:06:50+00:00",
-      "last_seen_at": "2026-12-03T21:43:08+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "95a2094aeeaf3ba5e299ad93"
       ],
@@ -20151,7 +20381,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "9745663256ed9eaef777993d"
       ],
@@ -20174,7 +20404,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-14T20:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "974ad9b2839a5e5f6e747d1b"
       ],
@@ -20427,7 +20657,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "993879b4c89770b6c5091de0"
       ],
@@ -21117,7 +21347,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "9e447fcbf91cab715685865b"
       ],
@@ -21232,7 +21462,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T16:34:45+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "9ec102d0819d0c761945e052"
       ],
@@ -21577,7 +21807,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T18:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "a1bd67d3452098ef5127f855"
       ],
@@ -21600,7 +21830,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T05:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "a1ca670e71c92f1431a77040"
       ],
@@ -21623,7 +21853,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-10T05:00:00+00:00",
       "first_seen_at": "2026-12-10T10:41:06+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "a1d74cdaca3d0ef1e14de075"
       ],
@@ -22474,7 +22704,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T15:13:08+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "a83e276b86e03943633c2af1"
       ],
@@ -22681,7 +22911,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T17:30:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "a97f5886210b87424268ae4c"
       ],
@@ -22704,7 +22934,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "a990be618dbd39457d53e27d"
       ],
@@ -22842,7 +23072,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "aa3f083048a4981c1b1807ac"
       ],
@@ -23394,7 +23624,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "aea05961fdb42ef7c513a8b8"
       ],
@@ -23670,7 +23900,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "b02f8abbd02302c8b1db56b7"
       ],
@@ -23693,7 +23923,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T15:47:52+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "b0322f4778df8572a9539599"
       ],
@@ -23877,7 +24107,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T14:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "b0ddd4a0b8bbb833b466fcad"
       ],
@@ -24096,6 +24326,29 @@
           "published_at": "2026-11-24T05:01:14+00:00",
           "title": "Introducing the Amazon Bedrock Trusted Access API with Anthropic’s Enterprise Frontier Safeguards and Enterprise Data Controls",
           "first_discovered_at": "2026-11-24T06:16:58+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-b274f631b75044d1": {
+      "id": "ec-b274f631b75044d1",
+      "title": "Hugging Face Memo Series",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T12:20:44+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "b274f631b75044d1dbb70e34"
+      ],
+      "sources": [
+        {
+          "item_id": "b274f631b75044d1dbb70e34",
+          "source_id": "huggingface-blog",
+          "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+          "published_at": "2026-12-16T12:20:44+00:00",
+          "title": "Hugging Face Memo Series",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -24349,6 +24602,29 @@
           "published_at": "2026-10-27T16:50:55+00:00",
           "title": "Exowatt beats frontier models on accuracy with SageMaker serverless model customization",
           "first_discovered_at": "2026-10-27T17:56:04+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-b4f3bb928ad983be": {
+      "id": "ec-b4f3bb928ad983be",
+      "title": "langgraph-checkpoint==4.4.1",
+      "topic": "runtime",
+      "source_kind": "github_release",
+      "published_at": "2026-12-16T17:15:24+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "b4f3bb928ad983beba2d30da"
+      ],
+      "sources": [
+        {
+          "item_id": "b4f3bb928ad983beba2d30da",
+          "source_id": "release:langchain-ai/langgraph",
+          "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+          "published_at": "2026-12-16T17:15:24+00:00",
+          "title": "langgraph-checkpoint==4.4.1",
+          "first_discovered_at": "2026-12-16T23:58:30+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -24958,7 +25234,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T00:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "b8d15c129b8995d54fb4d67d"
       ],
@@ -25050,7 +25326,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "b8fb481d327360653e5cc181"
       ],
@@ -25177,6 +25453,29 @@
           "published_at": "2026-11-05T05:00:00+00:00",
           "title": "Testing concept-level audits of melanoma classifiers with diffusion counterfactuals and matched positive controls",
           "first_discovered_at": "2026-11-03T14:03:56+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-b9e09e746230010f": {
+      "id": "ec-b9e09e746230010f",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "topic": "harness",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T00:00:00+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "b9e09e746230010f2793a560"
+      ],
+      "sources": [
+        {
+          "item_id": "b9e09e746230010f2793a560",
+          "source_id": "openai-news",
+          "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+          "published_at": "2026-12-16T00:00:00+00:00",
+          "title": "How Deutsche Telekom turns conversation into connection",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -25315,6 +25614,29 @@
           "published_at": "2026-12-08T05:00:00+00:00",
           "title": "EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning",
           "first_discovered_at": "2026-12-04T07:50:31+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-baf5e9e877884a39": {
+      "id": "ec-baf5e9e877884a39",
+      "title": "Article Dec 16, 2026 Advancing Claude for Microsoft 365 Claude Enterprise",
+      "topic": "cloud-agent",
+      "source_kind": "official_listing",
+      "published_at": null,
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "baf5e9e877884a39e958585b"
+      ],
+      "sources": [
+        {
+          "item_id": "baf5e9e877884a39e958585b",
+          "source_id": "claude-announcements",
+          "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+          "published_at": null,
+          "title": "Article Dec 16, 2026 Advancing Claude for Microsoft 365 Claude Enterprise",
+          "first_discovered_at": "2026-12-16T23:58:30+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -25579,7 +25901,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "bd5bbee8ec7f4698dbc66828"
       ],
@@ -26844,7 +27166,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T17:53:30+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "c6f69cb6981c8bfd8f3562b8"
       ],
@@ -27005,7 +27327,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T20:43:18+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "c937b1d1e967a8ee406242bc"
       ],
@@ -27734,6 +28056,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-cf141fdc12f8c7b1": {
+      "id": "ec-cf141fdc12f8c7b1",
+      "title": "Official site update: model hardware standard arm",
+      "topic": "harness",
+      "source_kind": "official_sitemap",
+      "published_at": null,
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "cf141fdc12f8c7b19cbcf645"
+      ],
+      "sources": [
+        {
+          "item_id": "cf141fdc12f8c7b19cbcf645",
+          "source_id": "anthropic-site",
+          "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+          "published_at": null,
+          "title": "Official site update: model hardware standard arm",
+          "first_discovered_at": "2026-12-16T17:04:32+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-cf18fa2166070d34": {
       "id": "ec-cf18fa2166070d34",
       "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
@@ -28109,7 +28454,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "d45b7e372b6c2dbeff674958"
       ],
@@ -28470,6 +28815,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-d78cbd0e7ca3591e": {
+      "id": "ec-d78cbd0e7ca3591e",
+      "title": "v2.17.0",
+      "topic": "harness",
+      "source_kind": "github_release",
+      "published_at": "2026-12-17T00:11:34+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "d78cbd0e7ca3591ecd92d3d0"
+      ],
+      "sources": [
+        {
+          "item_id": "d78cbd0e7ca3591ecd92d3d0",
+          "source_id": "release:google/adk-python",
+          "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+          "published_at": "2026-12-17T00:11:34+00:00",
+          "title": "v2.17.0",
+          "first_discovered_at": "2026-12-17T02:41:18+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-d7c1da8cb7dc41da": {
       "id": "ec-d7c1da8cb7dc41da",
       "title": "Supporting research on AI and children’s safety",
@@ -28730,7 +29098,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-14T22:29:45+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "d963ea3fd6657074939b6a7c"
       ],
@@ -28914,7 +29282,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-14T18:00:00+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "db0dc8bb8f48915592025c28"
       ],
@@ -29305,7 +29673,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-14T23:05:17+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "ddf8ed4e434c92c09c458344"
       ],
@@ -29942,6 +30310,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-e3010c50a3fa0f6b": {
+      "id": "ec-e3010c50a3fa0f6b",
+      "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+      "topic": "cloud-agent",
+      "source_kind": "rss",
+      "published_at": "2026-12-16T19:53:32+00:00",
+      "first_seen_at": "2026-12-17T02:41:18+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
+      "item_ids": [
+        "e3010c50a3fa0f6bb65850fd"
+      ],
+      "sources": [
+        {
+          "item_id": "e3010c50a3fa0f6bb65850fd",
+          "source_id": "aws-ml",
+          "url": "https://aws.amazon.com/blogs/machine-learning/how-sevii-builds-autonomous-cyber-defense-agents-with-amazon-bedrock",
+          "published_at": "2026-12-16T19:53:32+00:00",
+          "title": "How Sevii builds autonomous cyber defense agents with Amazon Bedrock",
+          "first_discovered_at": "2026-12-16T23:58:30+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-e308a84a77ae00d8": {
       "id": "ec-e308a84a77ae00d8",
       "title": "Official site update: anthropic prices initial public offering",
@@ -30110,7 +30501,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "e4848362f1062b51296b69be"
       ],
@@ -30363,7 +30754,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T18:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "e86aae62215a24bc76a7862c"
       ],
@@ -30478,7 +30869,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "e9c6b6d4486520e1df408867"
       ],
@@ -30501,7 +30892,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-14T22:29:11+00:00",
       "first_seen_at": "2026-12-15T16:10:26+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "ea00eea6d3250ad261760c35"
       ],
@@ -31398,7 +31789,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "f25644aa1e112a4cdbdeced1"
       ],
@@ -31536,7 +31927,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T18:01:30+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "f32437f6f03eec581593db01"
       ],
@@ -31720,7 +32111,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T19:22:56+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "f4a6c4cb88ef771000e83c45"
       ],
@@ -31835,7 +32226,7 @@
       "source_kind": "official_listing",
       "published_at": null,
       "first_seen_at": "2026-10-24T00:57:39+00:00",
-      "last_seen_at": "2026-12-03T21:43:08+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "f5220dab8f55b741ff6e0de2"
       ],
@@ -32571,7 +32962,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-16T05:00:00+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "fbcb9df89c7fb2457c963b23"
       ],
@@ -33077,7 +33468,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-15T16:32:34+00:00",
       "first_seen_at": "2026-12-16T09:55:59+00:00",
-      "last_seen_at": "2026-12-16T09:55:59+00:00",
+      "last_seen_at": "2026-12-17T02:41:18+00:00",
       "item_ids": [
         "ffc12d7c8745da54f3be9eb3"
       ],
@@ -33100,6 +33491,7 @@
     "0077e07924e43bf73f6b214e": "ec-0077e07924e43bf7",
     "00d52199bef25f9eda98fa79": "ec-00d52199bef25f9e",
     "0102caec8d7f80a0c4a39289": "ec-0102caec8d7f80a0",
+    "016842e75eab45212147c536": "ec-016842e75eab4521",
     "017641e3c5bc186163568c62": "ec-017641e3c5bc1861",
     "0191a8cf5007a7e305ee6ecc": "ec-0191a8cf5007a7e3",
     "019edb616369c3322f4c44a5": "ec-019edb616369c332",
@@ -33301,6 +33693,7 @@
     "21baa3a3dd6fd4ff7e596c62": "ec-21baa3a3dd6fd4ff",
     "21e886491b30cfff0403f0b9": "ec-21e886491b30cfff",
     "21e96d4f9b19988eb59b63a0": "ec-21e96d4f9b19988e",
+    "21f8014500f758da61894386": "ec-21f8014500f758da",
     "222aab3a65a47795108b4dae": "ec-222aab3a65a47795",
     "225fb5a9da194f15d1149705": "ec-225fb5a9da194f15",
     "227cc7531f91ba329ec0cb52": "ec-227cc7531f91ba32",
@@ -33486,6 +33879,7 @@
     "4225d8e77be35d0964bad58d": "ec-4225d8e77be35d09",
     "4253eb49870be4f8293c5d1a": "ec-4253eb49870be4f8",
     "4266c9945959565a5246020c": "ec-4266c9945959565a",
+    "426d0015ac9915237d670771": "ec-426d0015ac991523",
     "42a182fd255a151d4be870f9": "ec-42a182fd255a151d",
     "42e3253ec9e531e3ea42e8b6": "ec-42e3253ec9e531e3",
     "18816edf464a073a0120719e": "ec-4307222bc7e5f2e4",
@@ -33541,6 +33935,7 @@
     "4c35d043191b5be66bd79a6e": "ec-4c35d043191b5be6",
     "4cb0c7e800cdcdc0ecc75596": "ec-4cb0c7e800cdcdc0",
     "4cb875fa8c036c79f5f03afb": "ec-4cb875fa8c036c79",
+    "4cebee8e00bfdb0d777c3d23": "ec-4cebee8e00bfdb0d",
     "4cf4f83ddade6774fe9a8156": "ec-4cf4f83ddade6774",
     "4d0a82ad6a33557fa79856ef": "ec-4d0a82ad6a33557f",
     "4d233fcb8e8623e42c81533a": "ec-4d233fcb8e8623e4",
@@ -33612,6 +34007,7 @@
     "56237de3bc7a00933c13b10e": "ec-56237de3bc7a0093",
     "5658e2b1c86c9f8a7558d38b": "ec-5658e2b1c86c9f8a",
     "565b5fa1fe378b99c96415d1": "ec-565b5fa1fe378b99",
+    "5721f67a5081697833db9dbb": "ec-5721f67a50816978",
     "57363b60fec23f24d81968a1": "ec-57363b60fec23f24",
     "574dbaf7fc8731e405753fdd": "ec-574dbaf7fc8731e4",
     "576fcc7828f5ec62037d0dce": "ec-576fcc7828f5ec62",
@@ -33675,6 +34071,8 @@
     "61909d91bf97bb47684e9719": "ec-61909d91bf97bb47",
     "61972a54d4a98d427bd08733": "ec-61972a54d4a98d42",
     "61ed7582d0a562f5d660cc7b": "ec-61ed7582d0a562f5",
+    "620dd4cd8a62a45fc0100628": "ec-620dd4cd8a62a45f",
+    "624afa75f327c5f9ad8d2e78": "ec-624afa75f327c5f9",
     "62d75eaf1a9fd89d16caa37c": "ec-62d75eaf1a9fd89d",
     "632659d1d9120c1b0f45c683": "ec-632659d1d9120c1b",
     "632e52e1f57b34a51ef7f765": "ec-632e52e1f57b34a5",
@@ -33694,6 +34092,7 @@
     "64f0fed010d8e05e954e6580": "ec-64f0fed010d8e05e",
     "651273c9af5bc4aaf29b477f": "ec-651273c9af5bc4aa",
     "65178e254d21f9c10006ba32": "ec-65178e254d21f9c1",
+    "653d71324fd85fc9536e35ce": "ec-653d71324fd85fc9",
     "65473a5e58fa760357656d86": "ec-65473a5e58fa7603",
     "655235a8f0a364326aa02d01": "ec-655235a8f0a36432",
     "65949432abcb606cdc9b2665": "ec-65949432abcb606c",
@@ -33716,6 +34115,7 @@
     "68ddb817fe4001c0fc7b7140": "ec-68ddb817fe4001c0",
     "6909a333682d35d05ef13806": "ec-6909a333682d35d0",
     "6950f6169e819866442dc86a": "ec-6950f6169e819866",
+    "6975bd1651651b32638cbda4": "ec-6975bd1651651b32",
     "6992246778e3c420f9426bda": "ec-6992246778e3c420",
     "69a766607353eb4ce62eb537": "ec-69a766607353eb4c",
     "69d4d9d74efa01629a6c751d": "ec-69d4d9d74efa0162",
@@ -33768,6 +34168,7 @@
     "734803aa3d8891741cad54a4": "ec-734803aa3d889174",
     "735d1f9416d3ebe29eda2dc6": "ec-735d1f9416d3ebe2",
     "737954dac6a7900275aa5e87": "ec-737954dac6a79002",
+    "73b197ed3a760d5e11e3f5dc": "ec-73b197ed3a760d5e",
     "73bc088922f98cac3d510084": "ec-73bc088922f98cac",
     "74002fd24c358eb86de3befb": "ec-74002fd24c358eb8",
     "742d30efdc4090c11a97794f": "ec-742d30efdc4090c1",
@@ -34150,6 +34551,7 @@
     "b205cd86d4ec238df483928e": "ec-b205cd86d4ec238d",
     "b22d8c99fffc95fe1ddbbc18": "ec-b22d8c99fffc95fe",
     "b24333cc89f9425e4c7b7f37": "ec-b24333cc89f9425e",
+    "b274f631b75044d1dbb70e34": "ec-b274f631b75044d1",
     "b28a06ef950a1f61dcf4a774": "ec-b28a06ef950a1f61",
     "b29cd02dde08de0185ebe863": "ec-b29cd02dde08de01",
     "b39131c17298f1111bc3a78c": "ec-b39131c17298f111",
@@ -34161,6 +34563,7 @@
     "b452070c7a90e2aa1ea2dc00": "ec-b452070c7a90e2aa",
     "b47584a6c89b5823261078d3": "ec-b47584a6c89b5823",
     "b4af5d547e592189c47807a1": "ec-b4af5d547e592189",
+    "b4f3bb928ad983beba2d30da": "ec-b4f3bb928ad983be",
     "b5111dc2cef1cde98c00d7d4": "ec-b5111dc2cef1cde9",
     "b5129d6fc89af52dbb221093": "ec-b5129d6fc89af52d",
     "b5192911b2bfdbd383b0433e": "ec-b5192911b2bfdbd3",
@@ -34197,12 +34600,14 @@
     "b9840fd67063a36a400d5e1d": "ec-b9840fd67063a36a",
     "b9843ad88f05a84c240bfc25": "ec-b9843ad88f05a84c",
     "b99500c91969de09a40c921b": "ec-b99500c91969de09",
+    "b9e09e746230010f2793a560": "ec-b9e09e746230010f",
     "b9f37e238ed8209bfda7ec18": "ec-b9f37e238ed8209b",
     "b9f9e32e694d9a37f7c2a1d5": "ec-b9f9e32e694d9a37",
     "ba078383aae93e94e3bb88de": "ec-ba078383aae93e94",
     "ba0fcf4e325b4115c73c9ef8": "ec-ba0fcf4e325b4115",
     "baea3fd9f3b319b6dd3872c5": "ec-baea3fd9f3b319b6",
     "baf17b661fa3847b8c8171ca": "ec-baf17b661fa3847b",
+    "baf5e9e877884a39e958585b": "ec-baf5e9e877884a39",
     "bb514053ebf471234dbdc6d6": "ec-bb514053ebf47123",
     "bbd492caba72ca544b8bac32": "ec-bbd492caba72ca54",
     "bbf7ca6d9478c92a7c22c90c": "ec-bbf7ca6d9478c92a",
@@ -34308,6 +34713,7 @@
     "cedb0cbac88c02cdee48d336": "ec-cedb0cbac88c02cd",
     "cefc48cf69e7d9b72f0db15a": "ec-cefc48cf69e7d9b7",
     "cf030aa2cfc262793e890312": "ec-cf030aa2cfc26279",
+    "cf141fdc12f8c7b19cbcf645": "ec-cf141fdc12f8c7b1",
     "cf18fa2166070d34171e512e": "ec-cf18fa2166070d34",
     "cf3bd3dc31c3f29b66d46b46": "ec-cf3bd3dc31c3f29b",
     "cf3bd5b790e73918d34511e8": "ec-cf3bd5b790e73918",
@@ -34340,6 +34746,7 @@
     "d75153884b30e14448434aa3": "ec-d75153884b30e144",
     "d762df67a1c93fa46e127e8b": "ec-d762df67a1c93fa4",
     "d76f183a671bea4f6f55d02f": "ec-d76f183a671bea4f",
+    "d78cbd0e7ca3591ecd92d3d0": "ec-d78cbd0e7ca3591e",
     "d7c1da8cb7dc41da688b7a99": "ec-d7c1da8cb7dc41da",
     "d7c237cc133940eeccf4595e": "ec-d7c237cc133940ee",
     "d828cd7ef3f3584ac26e3147": "ec-d828cd7ef3f3584a",
@@ -34404,6 +34811,7 @@
     "e2e8e42f7fd1b5706a02f7d9": "ec-e2e8e42f7fd1b570",
     "e2ed7680c50ae3f074e04f96": "ec-e2ed7680c50ae3f0",
     "e2fd0a83f06ba4d35b09917d": "ec-e2fd0a83f06ba4d3",
+    "e3010c50a3fa0f6bb65850fd": "ec-e3010c50a3fa0f6b",
     "e308a84a77ae00d83193b951": "ec-e308a84a77ae00d8",
     "e322477198287949c3423e8b": "ec-e322477198287949",
     "e35f1b9db0c287fd526830c7": "ec-e35f1b9db0c287fd",

@@ -1,69 +1,33 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-16T09:56:09+00:00",
-  "snapshot_generated_at": "2026-12-16T09:55:59+00:00",
-  "beijing_date": "2026-12-16",
+  "generated_at": "2026-12-17T02:41:25+00:00",
+  "snapshot_generated_at": "2026-12-17T02:41:18+00:00",
+  "beijing_date": "2026-12-17",
   "kind": "unverified_editorial_review_queue",
-  "count": 31,
-  "eligible_item_count": 68,
+  "count": 33,
+  "eligible_item_count": 84,
   "topic_distribution": {
     "cloud-agent": 9,
     "harness": 9,
     "research": 9,
-    "runtime": 3,
+    "runtime": 5,
     "sandbox": 1
   },
   "source_distribution": {
-    "anthropic-site": 3,
-    "arxiv-cs-ai": 5,
+    "anthropic-site": 2,
+    "arxiv-cs-ai": 4,
     "aws-ml": 5,
-    "claude-announcements": 1,
-    "deepmind-blog": 3,
-    "huggingface-blog": 1,
+    "claude-announcements": 2,
+    "deepmind-blog": 5,
     "openai-news": 5,
     "release:NVIDIA/OpenShell": 1,
-    "release:OpenHands/software-agent-sdk": 2,
-    "release:langchain-ai/langgraph": 3,
+    "release:OpenHands/software-agent-sdk": 1,
+    "release:google/adk-python": 1,
+    "release:langchain-ai/langgraph": 5,
     "release:langchain-ai/open-swe": 1,
     "release:openai/codex": 1
   },
   "items": [
-    {
-      "item_id": "062ab09e0119b326dbd6b47a",
-      "candidate_id": "ec-062ab09e0119b326",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-14T12:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "07658956d3a447949aaa42a8",
-      "candidate_id": "ec-07658956d3a44794",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-14T18:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
     {
       "item_id": "297804c941d40c1c012f72d7",
       "candidate_id": "ec-297804c941d40c1c",
@@ -119,6 +83,42 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "620dd4cd8a62a45fc0100628",
+      "candidate_id": "ec-620dd4cd8a62a45f",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-16T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b9e09e746230010f2793a560",
+      "candidate_id": "ec-b9e09e746230010f",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-16T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "33f75fa8623c51b024d4cc1c",
       "candidate_id": "ec-33f75fa8623c51b0",
       "title": "Gemini Decision 2: A frontier decision model",
@@ -128,6 +128,42 @@
       "topic": "research",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-15T09:55:26+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "426d0015ac9915237d670771",
+      "candidate_id": "ec-426d0015ac991523",
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "source_id": "deepmind-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-16T20:03:38+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "4cebee8e00bfdb0d777c3d23",
+      "candidate_id": "ec-4cebee8e00bfdb0d",
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "source_id": "deepmind-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-16T16:00:35+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -173,33 +209,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "7b297f5d5771c075292de4c8",
-      "candidate_id": "ec-7b297f5d5771c075",
-      "title": "v1.70.0",
-      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.70.0",
+      "item_id": "73b197ed3a760d5e11e3f5dc",
+      "candidate_id": "ec-73b197ed3a760d5e",
+      "title": "v1.72.0",
+      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.72.0",
       "source_id": "release:OpenHands/software-agent-sdk",
       "source_kind": "github_release",
       "topic": "cloud-agent",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T18:14:29+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "d963ea3fd6657074939b6a7c",
-      "candidate_id": "ec-d963ea3fd6657074",
-      "title": "v1.71.1",
-      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.71.1",
-      "source_id": "release:OpenHands/software-agent-sdk",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T22:29:45+00:00",
+      "claimed_published_at": "2026-12-16T14:43:13+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -227,6 +245,24 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "d78cbd0e7ca3591ecd92d3d0",
+      "candidate_id": "ec-d78cbd0e7ca3591e",
+      "title": "v2.17.0",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+      "source_id": "release:google/adk-python",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-17T00:11:34+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "5b7bf61dc2b7f0333d92603d",
       "candidate_id": "ec-5b7bf61dc2b7f033",
       "title": "0.178.0",
@@ -236,6 +272,24 @@
       "topic": "harness",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-15T22:13:51+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "016842e75eab45212147c536",
+      "candidate_id": "ec-016842e75eab4521",
+      "title": "langgraph==1.3.4",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-16T17:53:02+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -263,33 +317,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "ddf8ed4e434c92c09c458344",
-      "candidate_id": "ec-ddf8ed4e434c92c0",
-      "title": "langgraph-checkpoint-conformance==0.0.3",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+      "item_id": "b4f3bb928ad983beba2d30da",
+      "candidate_id": "ec-b4f3bb928ad983be",
+      "title": "langgraph-checkpoint==4.4.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
       "source_id": "release:langchain-ai/langgraph",
       "source_kind": "github_release",
       "topic": "runtime",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T23:05:17+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "ea00eea6d3250ad261760c35",
-      "candidate_id": "ec-ea00eea6d3250ad2",
-      "title": "langgraph-checkpoint==4.4.0",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T22:29:11+00:00",
+      "claimed_published_at": "2026-12-16T17:15:24+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -317,42 +353,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "2d7364aee2f870a58f751984",
-      "candidate_id": "ec-2d7364aee2f870a5",
-      "title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
-      "url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T18:44:07+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "3ed42d96398929bee573cd40",
-      "candidate_id": "ec-3ed42d96398929be",
-      "title": "From pilot to production: What it takes to deploy AWS Quick at enterprise scale",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-pilot-to-production-what-it-takes-to-deploy-aws-quick-at-enterprise-scale",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-14T20:02:11+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "440fecda3ab782e1f8408c13",
       "candidate_id": "ec-440fecda3ab782e1",
       "title": "When answering isn’t enough: Moving from Q&A to chat agents in AWS Quick",
@@ -362,6 +362,42 @@
       "topic": "cloud-agent",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-15T16:39:10+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "5721f67a5081697833db9dbb",
+      "candidate_id": "ec-5721f67a50816978",
+      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-16T20:36:31+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "653d71324fd85fc9536e35ce",
+      "candidate_id": "ec-653d71324fd85fc9",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-16T16:43:51+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -425,6 +461,24 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
+      "item_id": "6975bd1651651b32638cbda4",
+      "candidate_id": "ec-6975bd1651651b32",
+      "title": "Article Dec 16, 2026 Let users sign up and connect to your plugin with their Claude account Developers can now add Claude as a sign in option for their plugin. Available today in beta. Claude apps",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
       "item_id": "18c4d44b746c5f8c78752765",
       "candidate_id": "ec-18c4d44b746c5f8c",
       "title": "Official site update: policy principles embedded evaluators",
@@ -447,24 +501,6 @@
       "candidate_id": "ec-8613b98d30c20058",
       "title": "Official site update: disrupting deceptive recruitment russia",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "source_id": "anthropic-site",
-      "source_kind": "official_sitemap",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "aa3f083048a4981c1b1807ac",
-      "candidate_id": "ec-aa3f083048a4981c",
-      "title": "Official site update: economic index december 2026 report",
-      "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
       "source_id": "anthropic-site",
       "source_kind": "official_sitemap",
       "topic": "harness",
@@ -551,38 +587,38 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "23d964407a5d98f3300560ff",
-      "candidate_id": "ec-23d964407a5d98f3",
-      "title": "SMetric: Rethink LLM Scheduling for Serving Agents with Balanced Session-centric Scheduling",
-      "url": "https://arxiv.org/abs/2607.08565",
-      "source_id": "arxiv-cs-ai",
-      "source_kind": "rss",
-      "topic": "research",
+      "item_id": "ddf8ed4e434c92c09c458344",
+      "candidate_id": "ec-ddf8ed4e434c92c0",
+      "title": "langgraph-checkpoint-conformance==0.0.3",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpointconformance%3D%3D0.0.3",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-16T05:00:00+00:00",
+      "claimed_published_at": "2026-12-14T23:05:17+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "1e8315f87ebad291c6264fd0",
-      "candidate_id": "ec-1e8315f87ebad291",
-      "title": "Introducing Diffusers.js: local image, video and music generation in your browser",
-      "url": "https://huggingface.co/blog/diffusersjs",
-      "source_id": "huggingface-blog",
-      "source_kind": "rss",
-      "topic": "research",
+      "item_id": "ea00eea6d3250ad261760c35",
+      "candidate_id": "ec-ea00eea6d3250ad2",
+      "title": "langgraph-checkpoint==4.4.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.0",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-15T00:00:00+00:00",
+      "claimed_published_at": "2026-12-14T22:29:11+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
