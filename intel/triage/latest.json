@@ -1,32 +1,88 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-18T01:39:02+00:00",
-  "snapshot_generated_at": "2026-12-18T01:38:54+00:00",
-  "beijing_date": "2026-12-18",
+  "generated_at": "2026-12-19T01:31:40+00:00",
+  "snapshot_generated_at": "2026-12-19T01:31:32+00:00",
+  "beijing_date": "2026-12-19",
   "kind": "unverified_editorial_review_queue",
-  "count": 31,
-  "eligible_item_count": 95,
+  "count": 33,
+  "eligible_item_count": 86,
   "topic_distribution": {
     "cloud-agent": 9,
     "harness": 9,
     "research": 9,
-    "runtime": 3,
-    "sandbox": 1
+    "runtime": 4,
+    "sandbox": 2
   },
   "source_distribution": {
-    "anthropic-site": 1,
-    "arxiv-cs-ai": 4,
+    "arxiv-cs-ai": 5,
     "aws-ml": 5,
-    "claude-announcements": 1,
-    "deepmind-blog": 5,
+    "claude-announcements": 2,
+    "deepmind-blog": 2,
+    "huggingface-blog": 2,
     "openai-news": 5,
     "release:NVIDIA/OpenShell": 1,
-    "release:OpenHands/software-agent-sdk": 3,
+    "release:OpenHands/software-agent-sdk": 2,
+    "release:anthropics/sandbox-runtime": 1,
     "release:google/adk-python": 2,
-    "release:langchain-ai/langgraph": 3,
-    "release:openai/codex": 1
+    "release:langchain-ai/langgraph": 4,
+    "release:openai/codex": 1,
+    "release:openai/openai-agents-python": 1
   },
   "items": [
+    {
+      "item_id": "30bc467cf00aa22895aa281c",
+      "candidate_id": "ec-30bc467cf00aa228",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-18T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "59a3bc9939b05d6be576fd5b",
+      "candidate_id": "ec-59a3bc9939b05d6b",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-18T08:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "5bd559d3620895a8d14f1b8d",
+      "candidate_id": "ec-5bd559d3620895a8",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-18T00:00:00+00:00",
+      "review_order_score": 8,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
     {
       "item_id": "87588e29dd0215bb95082882",
       "candidate_id": "ec-87588e29dd0215bb",
@@ -46,15 +102,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "a9e79e8ade0e86345d99eb78",
-      "candidate_id": "ec-a9e79e8ade0e8634",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
+      "item_id": "88243b2551bd3a7bd598ae39",
+      "candidate_id": "ec-88243b2551bd3a7b",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-17T00:00:00+00:00",
+      "claimed_published_at": "2026-12-18T08:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -73,11 +129,11 @@
       "topic": "research",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-16T20:03:38+00:00",
-      "review_order_score": 8,
+      "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -91,114 +147,6 @@
       "topic": "research",
       "source_priority": "P0",
       "claimed_published_at": "2026-12-16T16:00:35+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "297804c941d40c1c012f72d7",
-      "candidate_id": "ec-297804c941d40c1c",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-15T06:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4e15380ee7ce05b52ce0f9e5",
-      "candidate_id": "ec-4e15380ee7ce05b5",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-15T18:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4e8d7ac29fe69b03c9dcc68b",
-      "candidate_id": "ec-4e8d7ac29fe69b03",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-15T08:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "33f75fa8623c51b024d4cc1c",
-      "candidate_id": "ec-33f75fa8623c51b0",
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "source_id": "deepmind-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-15T09:55:26+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "c6f69cb6981c8bfd8f3562b8",
-      "candidate_id": "ec-c6f69cb6981c8bfd",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "source_id": "deepmind-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-15T17:53:30+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "f32437f6f03eec581593db01",
-      "candidate_id": "ec-f32437f6f03eec58",
-      "title": "Lyria 4: Evolving music generation into co-production",
-      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production",
-      "source_id": "deepmind-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-15T18:01:30+00:00",
       "review_order_score": 7,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -226,24 +174,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "73b197ed3a760d5e11e3f5dc",
-      "candidate_id": "ec-73b197ed3a760d5e",
-      "title": "v1.72.0",
-      "url": "https://github.com/OpenHands/software-agent-sdk/releases/tag/v1.72.0",
-      "source_id": "release:OpenHands/software-agent-sdk",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-16T14:43:13+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "da57a53e237bb439b04c144f",
       "candidate_id": "ec-da57a53e237bb439",
       "title": "v1.73.0",
@@ -262,15 +192,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "d78cbd0e7ca3591ecd92d3d0",
-      "candidate_id": "ec-d78cbd0e7ca3591e",
-      "title": "v2.17.0",
-      "url": "https://github.com/google/adk-python/releases/tag/v2.17.0",
+      "item_id": "04f365e3534c7676b173e6b2",
+      "candidate_id": "ec-04f365e3534c7676",
+      "title": "v1.40.0",
+      "url": "https://github.com/google/adk-python/releases/tag/v1.40.0",
       "source_id": "release:google/adk-python",
       "source_kind": "github_release",
       "topic": "harness",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-17T00:11:34+00:00",
+      "claimed_published_at": "2026-12-18T01:52:40+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -316,15 +246,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "016842e75eab45212147c536",
-      "candidate_id": "ec-016842e75eab4521",
-      "title": "langgraph==1.3.4",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
-      "source_id": "release:langchain-ai/langgraph",
+      "item_id": "fb12ccf47eab03c6ed1a6087",
+      "candidate_id": "ec-fb12ccf47eab03c6",
+      "title": "v0.28.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.28.0",
+      "source_id": "release:openai/openai-agents-python",
       "source_kind": "github_release",
-      "topic": "runtime",
+      "topic": "harness",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-16T17:53:02+00:00",
+      "claimed_published_at": "2026-12-18T17:02:54+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -334,15 +264,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "b4f3bb928ad983beba2d30da",
-      "candidate_id": "ec-b4f3bb928ad983be",
-      "title": "langgraph-checkpoint==4.4.1",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+      "item_id": "337746ef97c24561fa567b28",
+      "candidate_id": "ec-337746ef97c24561",
+      "title": "langgraph==1.3.5",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.5",
       "source_id": "release:langchain-ai/langgraph",
       "source_kind": "github_release",
       "topic": "runtime",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-16T17:15:24+00:00",
+      "claimed_published_at": "2026-12-18T16:12:26+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -352,15 +282,33 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "7fe377ccb7a0354da429b58b",
-      "candidate_id": "ec-7fe377ccb7a0354d",
-      "title": "OpenShell v0.1.13",
-      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.13",
-      "source_id": "release:NVIDIA/OpenShell",
+      "item_id": "d98d371cc7927751d12004fb",
+      "candidate_id": "ec-d98d371cc7927751",
+      "title": "langgraph-prebuilt==1.2.0",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/prebuilt%3D%3D1.2.0",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-18T16:06:58+00:00",
+      "review_order_score": 6,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "c51f0640d65586de02f1ff3d",
+      "candidate_id": "ec-c51f0640d65586de",
+      "title": "v0.0.84",
+      "url": "https://github.com/anthropics/sandbox-runtime/releases/tag/v0.0.84",
+      "source_id": "release:anthropics/sandbox-runtime",
       "source_kind": "github_release",
       "topic": "sandbox",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-16T02:00:05+00:00",
+      "claimed_published_at": "2026-12-18T22:00:00+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -424,24 +372,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "5721f67a5081697833db9dbb",
-      "candidate_id": "ec-5721f67a50816978",
-      "title": "Build agentic customer research workflows with AWS Quick and Listen Labs",
-      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-customer-research-workflows-with-aws-quick-and-listen-labs",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-16T20:36:31+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "5c8eda3f0ea97798a8086c36",
       "candidate_id": "ec-5c8eda3f0ea97798",
       "title": "Where to split large models across GPU nodes, Part 1: Training",
@@ -460,10 +390,28 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "02f5b25d105574f2a3e2c33d",
-      "candidate_id": "ec-02f5b25d105574f2",
-      "title": "Article Dec 14, 2026 Make your own phone widgets with Claude You can now ask Claude to build custom widgets for your iPhone, iPad, or Android Home Screen. Widgets are available in beta on Pro, Max, and Ultra plans. Update the Claude app to get starte",
-      "url": "https://claude.com/resources/articles/make-widgets",
+      "item_id": "669172bab176eec0eae978cc",
+      "candidate_id": "ec-669172bab176eec0",
+      "title": "How operations teams use AWS Quick to achieve operational excellence",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-operations-teams-use-aws-quick-to-achieve-operational-excellence",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-17T18:12:48+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "2fc4686162fc2a23d10dab02",
+      "candidate_id": "ec-2fc4686162fc2a23",
+      "title": "Article Dec 17, 2026 Talk instead of type with Claude in more apps and languages Dictate in almost any app on your computer, have Claude help you write, and translate conversations out loud. Claude apps",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
       "source_id": "claude-announcements",
       "source_kind": "official_listing",
       "topic": "cloud-agent",
@@ -478,13 +426,13 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "18c4d44b746c5f8c78752765",
-      "candidate_id": "ec-18c4d44b746c5f8c",
-      "title": "Official site update: policy principles embedded evaluators",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "source_id": "anthropic-site",
-      "source_kind": "official_sitemap",
-      "topic": "harness",
+      "item_id": "6975bd1651651b32638cbda4",
+      "candidate_id": "ec-6975bd1651651b32",
+      "title": "Article Dec 16, 2026 Let users sign up and connect to your plugin with their Claude account Developers can now add Claude as a sign in option for their plugin. Available today in beta. Claude apps",
+      "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
       "source_priority": "P0",
       "claimed_published_at": null,
       "review_order_score": 5,
@@ -496,15 +444,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0e826d44616e10f96ef68e16",
-      "candidate_id": "ec-0e826d44616e10f9",
-      "title": "Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training",
-      "url": "https://arxiv.org/abs/2612.19411",
+      "item_id": "028d3da54fa049627cec27d9",
+      "candidate_id": "ec-028d3da54fa04962",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "url": "https://arxiv.org/abs/2612.27115",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-17T05:00:00+00:00",
+      "claimed_published_at": "2026-12-18T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -514,15 +462,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "155d879de53bcd0b9d061569",
-      "candidate_id": "ec-155d879de53bcd0b",
-      "title": "Akvan: An AI Worm with no Off Switch - and No Clear Way to Find One",
-      "url": "https://arxiv.org/abs/2612.24445",
+      "item_id": "0de1a4f538e49a1ae4bdf4e9",
+      "candidate_id": "ec-0de1a4f538e49a1a",
+      "title": "Unsupervised Learning of Self-Consistent Dual Prices for Column Generation",
+      "url": "https://arxiv.org/abs/2612.22972",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-17T05:00:00+00:00",
+      "claimed_published_at": "2026-12-18T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -532,15 +480,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "16782d5d6b6acfc6bb0300e8",
-      "candidate_id": "ec-16782d5d6b6acfc6",
-      "title": "StableTrack: Stabilizing Multi-Object Tracking on Low-Frequency Detections",
-      "url": "https://arxiv.org/abs/2511.20418",
+      "item_id": "0f525672fc51aba072c31b5c",
+      "candidate_id": "ec-0f525672fc51aba0",
+      "title": "Reinforcement Learning with Decision Models",
+      "url": "https://arxiv.org/abs/2611.27068",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-17T05:00:00+00:00",
+      "claimed_published_at": "2026-12-18T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -550,15 +498,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "1a0727ca55461ad2965d80cc",
-      "candidate_id": "ec-1a0727ca55461ad2",
-      "title": "SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents",
-      "url": "https://arxiv.org/abs/2612.12436",
+      "item_id": "1c8b2a6d6cb1444665e3f092",
+      "candidate_id": "ec-1c8b2a6d6cb14446",
+      "title": "Analysis of Inverse Relation Directionality in Large Language Models",
+      "url": "https://arxiv.org/abs/2608.03512",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-17T05:00:00+00:00",
+      "claimed_published_at": "2026-12-18T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -568,15 +516,105 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "8eddf7d72cac2ccd65cdaee6",
-      "candidate_id": "ec-8eddf7d72cac2ccd",
-      "title": "langgraph-cli==0.5.2",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/cli%3D%3D0.5.2",
+      "item_id": "25bc1822b584259634425e63",
+      "candidate_id": "ec-25bc1822b5842596",
+      "title": "Multi-Agent Differentiable Simulators",
+      "url": "https://arxiv.org/abs/2612.22657",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-18T05:00:00+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "26040c66e29ca444920fb7a5",
+      "candidate_id": "ec-26040c66e29ca444",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-17T19:24:18+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "2a314de7e8671607f3d5be0a",
+      "candidate_id": "ec-2a314de7e8671607",
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-17T22:51:03+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "016842e75eab45212147c536",
+      "candidate_id": "ec-016842e75eab4521",
+      "title": "langgraph==1.3.4",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.4",
       "source_id": "release:langchain-ai/langgraph",
       "source_kind": "github_release",
       "topic": "runtime",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-15T17:57:10+00:00",
+      "claimed_published_at": "2026-12-16T17:53:02+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "b4f3bb928ad983beba2d30da",
+      "candidate_id": "ec-b4f3bb928ad983be",
+      "title": "langgraph-checkpoint==4.4.1",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.1",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-16T17:15:24+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "7fe377ccb7a0354da429b58b",
+      "candidate_id": "ec-7fe377ccb7a0354d",
+      "title": "OpenShell v0.1.13",
+      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.13",
+      "source_id": "release:NVIDIA/OpenShell",
+      "source_kind": "github_release",
+      "topic": "sandbox",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-16T02:00:05+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
