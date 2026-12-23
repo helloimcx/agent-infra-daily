@@ -1,0 +1,1714 @@
+{
+  "schema_version": "1.0",
+  "beijing_date": "2026-12-23",
+  "generated_at": "2026-12-23T02:45:48+00:00",
+  "lookback_hours": 72,
+  "status": "ok",
+  "source_checks": {
+    "ok": [
+      {
+        "id": "aws-ml",
+        "entries": 20
+      },
+      {
+        "id": "openai-news",
+        "entries": 1490
+      },
+      {
+        "id": "deepmind-blog",
+        "entries": 100
+      },
+      {
+        "id": "google-ai",
+        "entries": 20
+      },
+      {
+        "id": "release:openai/codex",
+        "entries": 1
+      },
+      {
+        "id": "release:langchain-ai/langgraph",
+        "entries": 10
+      },
+      {
+        "id": "release:openai/openai-agents-python",
+        "entries": 5
+      },
+      {
+        "id": "release:google/adk-python",
+        "entries": 10
+      },
+      {
+        "id": "release:OpenHands/software-agent-sdk",
+        "entries": 10
+      },
+      {
+        "id": "release:NVIDIA/OpenShell",
+        "entries": 9
+      },
+      {
+        "id": "release:anthropics/sandbox-runtime",
+        "entries": 10
+      },
+      {
+        "id": "release:langchain-ai/open-swe",
+        "entries": 0
+      },
+      {
+        "id": "release:modelcontextprotocol/specification",
+        "entries": 7
+      },
+      {
+        "id": "release:a2aproject/A2A",
+        "entries": 10
+      },
+      {
+        "id": "anthropic-site",
+        "entries": 20
+      },
+      {
+        "id": "claude-announcements",
+        "entries": 9
+      }
+    ],
+    "not_modified": [
+      "huggingface-blog",
+      "arxiv-cs-ai",
+      "mistral-news"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "item_count": 64,
+  "items": [
+    {
+      "id": "8b68d78a2e1131b365ffb226",
+      "source_id": "release:openai/codex",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "0.180.0",
+      "url": "https://github.com/openai/codex/releases/tag/rust-v0.180.0",
+      "published_at": "2026-12-23T01:47:07+00:00",
+      "first_discovered_at": "2026-12-23T02:45:48+00:00",
+      "excerpt": "## New Features - Set reasoning effort with `--effort` in `codex exec` and `codex review`. Local runs also support `--verbosity` and `--reasoning-summary`. (#68370, #68374, #68378) - Control service tier, approval reviewer, web search, and memory reads directly from local `codex exec` commands. (#68914, #68935, #68944, #68947) - Eligible `workspace-write` sessions now default to automatic approval review, while respe",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "rust-v0.180.0"
+    },
+    {
+      "id": "68528b694e405a53ce2f98b4",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "published_at": "2026-12-22T23:26:22+00:00",
+      "first_discovered_at": "2026-12-23T02:45:48+00:00",
+      "excerpt": "Zuora moved its on-call incident-triage agent from Claude Sonnet 4.5 to the open-weight Qwen3.6-27B model using only production traces. With Amazon Bedrock AgentCore optimization and Amazon SageMaker AI multi-turn reinforcement learning, Zuora raised P2 incident recall from 45.3% to 93.3% on live shadow traffic, with no human-labeled data required.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "216f30a3fac952d30efe8d06",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
+      "published_at": "2026-12-22T23:03:22+00:00",
+      "first_discovered_at": "2026-12-23T02:45:48+00:00",
+      "excerpt": "Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-powered semantic search on Amazon Bedrock and Amazon OpenSearch Service. See how the team built intent-aware Arabic search, the pragmatic engineering choices they made, and the results it delivered for customers.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b852890527f356530b6cb701",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: contextual retrieval",
+      "url": "https://www.anthropic.com/research/contextual-retrieval",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-22T19:16:50+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "ea7cfd31aaf21dbe86ca6ff1",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: multi agent research system",
+      "url": "https://www.anthropic.com/research/multi-agent-research-system",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-22T19:16:39+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "e3e6b7a6d6598b9ecb1454da",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: oss scanner dec 2026",
+      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-22T20:55:46+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "6502fab165bc9cf8bf62d2e6",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: will claude discover dark matter",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-23T01:42:36+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "f104d5e32f2602b08381d726",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
+      "published_at": "2026-12-22T22:45:37+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Deploy a self-correcting Text-to-SQL agent on Amazon Bedrock with the Strands Agents SDK. A single AWS CloudFormation template provisions the vector store, semantic cache, and multi-engine connectors for Amazon Redshift, Amazon RDS, and Snowflake, deployable in under 30 minutes on AgentCore runtime with full observability.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cb9bb8557ff3099be40b7033",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
+      "published_at": "2026-12-22T21:40:14+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "The writing-agentcore-policy skill turns natural language policy rules into validated Dogwood policies for Amazon Bedrock AgentCore, right inside your coding agent. This post shows how the skill translates a bank's policy document, which authoring decisions it makes, and how the wording of a rule shapes the policy you get.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "389e577095550bbb4c6cefe7",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "published_at": "2026-12-22T19:42:53+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Code LLMs do well on languages common in public data and poorly on those that aren't. This post covers a joint AWS and SAP engagement that post-trained Amazon Nova 2 Lite for ABAP and the SAP Ariba codebase using a two-stage continued pre-training and supervised fine-tuning recipe, with execution-based evaluation on a live SAP system.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b633fb25d60ca413c03ee85c",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
+      "published_at": "2026-12-22T19:38:45+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Learn how in-house legal teams can use the Harvey Legal AI connector in AWS Quick to get cited responses from Harvey Vaults and research knowledge sources, and combine them with business data. We walk through two agentic workflows, a cross-border tax memo and a clause review across agreements, then save the process as a reusable Skill.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "485b3725f878d0a2ea3e616c",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "41f69273b0f052fc3017e551",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "priority": "P1",
+      "title": "langgraph==1.3.6",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
+      "published_at": "2026-12-22T18:54:43+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Changes since 1.3.5 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282) * fix(langgraph): keep a thread's messages when its channel changes to or from TranscriptChannel (#10221)",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "1.3.6"
+    },
+    {
+      "id": "72705164306d01ac62d74b41",
+      "source_id": "release:langchain-ai/langgraph",
+      "source_kind": "github_release",
+      "topic": "runtime",
+      "priority": "P1",
+      "title": "langgraph-checkpoint==4.4.2",
+      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
+      "published_at": "2026-12-22T18:40:04+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Changes since checkpoint==4.4.1 * release(checkpoint): 4.4.2, langgraph 1.3.6 (#10290) * feat(langgraph): let TranscriptChannel give each entry its search text (#10282)",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "checkpoint==4.4.2"
+    },
+    {
+      "id": "05d43112a359f656bda6ca9d",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+      "published_at": "2026-12-22T16:48:34+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "The migrating-evaluators-to-agentcore skill in Agent Toolkit for AWS migrates your existing custom evaluators to Amazon Bedrock AgentCore Evaluations. It maps each evaluator to a deployment path, generates handlers, packages with AWS CDK, and validates every migration against your original scores.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "d1768e4133ef3be99f0456cd",
+      "source_id": "release:NVIDIA/OpenShell",
+      "source_kind": "github_release",
+      "topic": "sandbox",
+      "priority": "P1",
+      "title": "OpenShell v0.1.14",
+      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.14",
+      "published_at": "2026-12-22T16:02:49+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "## OpenShell v0.1.14 ### Quick install ```bash curl -LsSf https://raw.githubusercontent.com/ai-openshell/openshell/main/install.sh | OPENSHELL_VERSION=v0.1.14 sh ``` ### Upgrade notes - Kubernetes warm pools no longer use `warm_pool.enabled` or `warm_pool.revision`, and the gateway ignores them with a warning. Creating a sandbox template with `--ready-within` and `--max-burst` now starts its pool, and runtime changes",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v0.1.14"
+    },
+    {
+      "id": "405742c61e44c0a92470f34c",
+      "source_id": "deepmind-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P0",
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "published_at": "2026-12-22T14:02:46+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "2a519ed88fc78ce24f5d6447",
+      "source_id": "mistral-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "published_at": "2026-12-22T12:00:42+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "bcb138e2775990be69911346",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "ead0f9e413c045501c2c856e",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+      "url": "https://arxiv.org/abs/2611.38050",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-01T11:06:50+00:00",
+      "excerpt": "arXiv:2611.38050v5 Announce Type: replace-cross Abstract: Coding agents have progressed from writing single functions to resolving issues in real repositories and, most recently, to building entire repositories from natural-language requirements. As these repositories grow to the size of a production library, benchmarks face two challenges: specifying requirements that depend on one another, and measuring how much of",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "980159d83fbb0ca911a17aa2",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Mask Visibility as a Control Interface for Molecular Diffusion",
+      "url": "https://arxiv.org/abs/2609.34301",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2609.34301v4 Announce Type: replace-cross Abstract: Iterative small-molecule design requires coordinating three coupled decisions: which properties to steer, where in a molecule to intervene, and which analogs warrant costly evaluation. Existing pipelines scatter these roles across disjoint models or delegate chemistry to opaque text prompts. We propose turning mask visibility inside one frozen masked discrete-",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "bcac7d15f1c5ec4a41d82159",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+      "url": "https://arxiv.org/abs/2612.30546",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "arXiv:2612.30546v2 Announce Type: replace Abstract: Reinforcement learning with verifiable rewards trains coding and terminal agents from expensive rollouts, yet a task on which every rollout fails yields no group-relative solver signal and is discarded. Such failures need not mark the model's limits: with the weights frozen, different harnesses--the programs that organize the agent's planning, tool use, and verifica",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "3c908489b1326b7d2d85858f",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+      "url": "https://arxiv.org/abs/2612.30989",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "arXiv:2612.30989v2 Announce Type: replace Abstract: Large language models are increasingly deployed as collaborative partners in the clinical domain, supporting clinicians through interaction. Yet their evaluation often relies on MedQA-style benchmarks that assess LLM knowledge in non-interactive, standalone settings. This evaluation-deployment gap raises a question: does an LLM's standalone performance reflect its a",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "5bc6672d84f1d4412933f68e",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "url": "https://arxiv.org/abs/2612.31313",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "arXiv:2612.31313v2 Announce Type: replace Abstract: Ride-hailing dispatch engines must continually adapt to changing demand, supply, and driver behavior while protecting multiple coupled business objectives. Remaining gains are concentrated in specific operating scenarios, yet which scenarios and policies to modify are unknown, and locally promising edits often conflict when integrated. We formulate this task as cons",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "e6da39b52199afa429e0ada9",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "url": "https://arxiv.org/abs/2612.29884",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "arXiv:2612.29884v2 Announce Type: replace-cross Abstract: AI agents do millisecond-scale work between second-scale LLM waits. A bare-metal Claude Code trace makes the mismatch concrete: 54.31 s of LLM calls, 0.30 s of exclusive tool execution, and 1.1-1.3 ms for a Python source-file read or write. Stateful sandbox systems resume a full microVM before such work; published reference figures are approximately 570 ms on ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "24568c88e2bcdfdc4aa91ba0",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding",
+      "url": "https://arxiv.org/abs/2612.30324",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "arXiv:2612.30324v2 Announce Type: replace-cross Abstract: Block-diffusion drafters accelerate speculative decoding through parallel token prediction, but repeatedly attending to long video contexts can make drafting a bottleneck to overall speedup. Existing approaches reduce this overhead by restricting the draft context through sliding-window attention or visual token pruning. However, permanently discarding context",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0fdfb963ba4020f69f54dcf4",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Factored Q-Chunking",
+      "url": "https://arxiv.org/abs/2612.30343",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "arXiv:2612.30343v2 Announce Type: replace-cross Abstract: Reinforcement learning (RL) from demonstrations can teach robots long-horizon manipulation skills despite sparse rewards. Q-chunking, a simple and effective recipe for this setting, has the policy output a short sequence (a chunk) of future actions and scores the whole chunk with one critic. However, it commits every joint of the robot to the same chunk, even ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "65008b388d58b3328b560098",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "On-Policy Visual Evidence Distillation",
+      "url": "https://arxiv.org/abs/2609.36838",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "arXiv:2609.36838v4 Announce Type: replace-cross Abstract: Visual agents solve problems by interleaving reasoning with image operations, and on-policy distillation (OPD) provides guidance from a strong teacher on student-generated interaction trajectories. However, image operations change the evidence available for subsequent reasoning, so local errors in evidence acquisition (Acquire), reading (Read), or answer groun",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "028d3da54fa049627cec27d9",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "url": "https://arxiv.org/abs/2612.27115",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-17T05:42:29+00:00",
+      "excerpt": "arXiv:2612.27115v3 Announce Type: replace-cross Abstract: Visual reasoning often benefits from intermediate visual steps. Multimodal models can obtain them through one of two routes: generating images themselves (visual imagination) or calling external programs that return images (visual tool use). However, existing visual reasoning models typically rely on a single route, which has two drawbacks. No route works best",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6371aa88fcfe0795b33b6b74",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "url": "https://arxiv.org/abs/2612.27611",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.27611v2 Announce Type: replace Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly understood. We introduce LACE to systematically evaluate how low-rank factorization affects five agentic capabilities---workflow generation, tool use, complex instruction following, long-context under",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a7bc74305b4d2865b316bbca",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+      "url": "https://arxiv.org/abs/2612.27619",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.27619v2 Announce Type: replace Abstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to large numbers of design variables are solved using gradient-based MDO workflows. Implementing these workflows requires coding three components: the primal model mapping design variables to the obje",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "d78592fad257638cdf4b7e68",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+      "url": "https://arxiv.org/abs/2612.28765",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.28765v2 Announce Type: replace Abstract: Interactive agents need world models that predict how actions change a partially observed environment, infer the rule governing each object, and reuse those rules in new layouts. Synthesizing a separate program for each scene couples an object's local law to its surrounding context and repeats search whenever the layout changes. When states, actions, and observation",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6a3686956d8c91bb8ad5e3b8",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://arxiv.org/abs/2612.28863",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.28863v2 Announce Type: replace Abstract: Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterogeneous hosts. We introduce TwinEnv-Bench, a counterfactual benchmark of 93 scripting, systems, and data-engineering tasks",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "477d14e3e9b74efb0d3444e4",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "The Idealization Spiral: How Moving the Goalposts for AI 'Intelligence' Inflates Our Picture of the Human Mind",
+      "url": "https://arxiv.org/abs/2612.28891",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.28891v2 Announce Type: replace Abstract: The so-called 'Tesler's Theorem' (the barbed witticism that 'intelligence is whatever hasn't been done yet by a machine') states the well-known shifting criterion of intelligence recognition: as soon as an artificial system does something that used to be seen as a sign of mental ability, it is then described as ordinary, automated, computational. In this paper, we p",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0af291326eba9c2f46d0a6b0",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+      "url": "https://arxiv.org/abs/2612.29124",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.29124v2 Announce Type: replace Abstract: Coding agents spend substantial token budgets exploring repositories through text searches and code reads. These operations return line-based fragments, often prompting additional queries to identify complete definitions and follow relationships between symbols. Existing approaches reduce this overhead through context pruning or structured navigation, but may introd",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "11e0da5f12624adae84adbe4",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+      "url": "https://arxiv.org/abs/2612.29305",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.29305v2 Announce Type: replace Abstract: In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires rendering and scoring multiple videos. We propose ReelBranch, a reinforcement learning framework that enables local credit assignment and policy updates before the corresponding videos are complete. At ea",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "ff86d116dcfc268d6d2c53ca",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior",
+      "url": "https://arxiv.org/abs/2612.27328",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.27328v2 Announce Type: replace-cross Abstract: Concept erasure removes an attribute from a model's representations, and leakage, the accuracy of a fresh probe on the edited data, says whether it worked. We study how leakage depends on the number $n$ of labelled examples used to fit the eraser. Fitting the eraser on the probe's own data gives leakage below chance (0.33 to 0.40 across two models and three da",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "47830e923a014ff1274dba81",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "url": "https://arxiv.org/abs/2612.27713",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.27713v2 Announce Type: replace-cross Abstract: Asynchronous reinforcement learning (RL) lets a language model keep learning while its rollouts are still being generated, at the price of a mismatch: the rollout engine and the learner assign different probabilities to the same token, because the engine's weights are older (weight lag) and its numerical kernels differ (kernel mismatch). Common corrections suc",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "34d23f449ad95fdc48b91402",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound",
+      "url": "https://arxiv.org/abs/2612.28165",
+      "published_at": "2026-12-22T05:00:00+00:00",
+      "first_discovered_at": "2026-12-18T12:33:03+00:00",
+      "excerpt": "arXiv:2612.28165v2 Announce Type: replace-cross Abstract: Fetal cardiac ultrasound interpretation is particularly challenging for semi-supervised learning due to small, low-contrast structures, substantial variation in fetal pose, acoustic shadowing, and the scarcity of labeled data. We present a View-Aware Semi-supervised Multi-Task(VAST) framework for fetal cardiac ultrasound segmentation and classification. VAST c",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "dddb47cfb9befdde06702ce4",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: piloting a speed limit",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-22T00:51:34+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "324818f1b837d9e5ce3cb6a5",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: updating claudes constitution",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-21T18:40:56+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "2c3b122ae57e3cebf8480f8a",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: ai changing ai research",
+      "url": "https://www.anthropic.com/research/ai-changing-ai-research",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-22T16:46:53+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "c9e015605be1a0a905e3430b",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: aligning claude",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-21T17:47:59+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "a01aee818330be8c2154fe8f",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: measuring capabilities pacing frontier",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-16T13:43:19+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "cdbe1e428de9183a46f51504",
+      "source_id": "claude-announcements",
+      "source_kind": "official_listing",
+      "topic": "cloud-agent",
+      "priority": "P0",
+      "title": "Article Dec 21, 2026 Turn ideas into physical objects with Claude 3D Builds Go from idea to 3D model with Claude 3D Builds, now in beta. Claude apps",
+      "url": "https://claude.com/resources/articles/claude-3d-builds",
+      "published_at": null,
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Official website listing. Verify actual publication date and claims on the original.",
+      "evidence_status": "unverified_candidate",
+      "date_basis": "official_listing_no_verified_publication_time"
+    },
+    {
+      "id": "f0d10c2831494cc6f6aca051",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Opening an OpenAI Office in Canada",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "published_at": "2026-12-22T00:00:00+00:00",
+      "first_discovered_at": "2026-12-22T22:58:19+00:00",
+      "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "49e1c00078dbc30dd8b47780",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Robin Desktop v0.3.30",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.30",
+      "published_at": "2026-12-21T23:29:43+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "**Full Changelog**: https://github.com/langchain-ai/open-swe/compare/desktop-ui-40cc06792acd338258e59ee619052217f6bd1100...desktop-v0.3.30",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "desktop-v0.3.30"
+    },
+    {
+      "id": "695ac4b79f5277eca554c958",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "url": "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
+      "published_at": "2026-12-21T21:20:55+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Align an LLM-as-a-judge evaluator with human expert ratings using dataset generation in Amazon Bedrock AgentCore. Build a calibration set from stored sessions, capture SME ground truth and scores, compare candidate judges against that reference, and version the judge and dataset so future agent changes are measured against the same standard.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "eb973781eaccfab945dcf5df",
+      "source_id": "release:openai/openai-agents-python",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "v0.29.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
+      "published_at": "2026-12-21T21:11:58+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "## [0.29.0](https://github.com/openai/openai-agents-python/compare/v0.28.0...v0.29.0) (2026-12-21) ### Features * add an optional A2A Agent executor ([#6670](https://github.com/openai/openai-agents-python/issues/6670)) ([838fd6d](https://github.com/openai/openai-agents-python/commit/838fd6d3b7f1c8b0b27c40284f9a816235376d15)) * add camera-assisted clothing stock checks to the GPT-Live example ([c671013](https://github",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v0.29.0"
+    },
+    {
+      "id": "df07f0946063f670d3a1e6a0",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
+      "published_at": "2026-12-21T19:58:28+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 are now available on Amazon Bedrock and Claude Platform on AWS. Learn what's new in each model, how the two work together, and how to start building with them on Amazon Bedrock.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "0cad844ca666f567bbbd069d",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+      "published_at": "2026-12-21T19:48:44+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "SnapLogic built SLIM (SnapLogic Intelligent Modernizer), an AI-powered ETL and legacy-migration tool on Amazon Bedrock AgentCore that automates the full five-phase migration lifecycle. Learn how a managed agent runtime let SnapLogic cut migration costs by up to 80% and go from concept to production without building its own agent infrastructure.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b99044d568ce43858f3dab34",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making",
+      "published_at": "2026-12-21T19:01:49+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "EFAv5 is the fifth generation of the AWS Elastic Fabric Adapter, built on the AWS Nitro System and available on Amazon EC2 P7n UltraServers along with Trn3SR, Trn4, and C9gn instances. It delivers up to a 10x message rate improvement, 4x more throughput, and a step change in latency over EFAv4. We look back at the principles that got us here.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "d2096e0d252338baf69f76d3",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "url": "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
+      "published_at": "2026-12-21T19:00:09+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "To defend every financial transaction during an audit, businesses must link documents that share no common identifier. This post shows a pattern that uses generative AI once to discover linkage rules from sample document bundles, then runs them as deterministic SQL in Amazon Redshift, keeping each linkage decision traceable and cheap to repeat at scale.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "a5f3fd9c45c2d89f94bf68a0",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Cyber security LLM training and long-context inference at TrendAI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
+      "published_at": "2026-12-21T18:57:41+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Learn how TrendAI and the AWS Forward Deployed Engineering improved reasoning quality and long-context inference efficiency for a production cyber security LLM, cutting P95 latency in us-east-1 from 214 seconds to 25 seconds while improving detection across every evaluated task.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "5d9ac9548a57a0decb41b9fc",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+      "published_at": "2026-12-21T18:55:13+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "cross-app-local-ai is an open source native macOS app that brings text generation, speech-to-text, and text-to-speech to any application through a single hotkey. All three AI capabilities can run entirely on-device, with optional Amazon Bedrock cloud inference. A per-app memory system learns your writing preferences over time.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "67626c11204e8ab4f9dea6b1",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published_at": "2026-12-21T18:12:39+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "52890464b930b8e67fe19c59",
+      "source_id": "huggingface-blog",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published_at": "2026-12-21T17:08:49+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "f4ae65540302e79dac62dbcb",
+      "source_id": "google-ai",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "70 of our most helpful tips and prompts of 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026",
+      "published_at": "2026-12-21T16:00:00+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "9935b53850acd7226995d226",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "9dfe36a64c5110567fe3d80f",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Robin Desktop v0.3.29",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.29",
+      "published_at": "2026-12-21T13:58:44+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "**Full Changelog**: https://github.com/langchain-ai/open-swe/compare/desktop-ui-9f188092080bdb16a78e203b641e817c35ad0e68...desktop-v0.3.29",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "desktop-v0.3.29"
+    },
+    {
+      "id": "446ffdd3202a17c57ae8693b",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "published_at": "2026-12-21T06:00:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "7686e777aa8296aa1571d7e9",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published_at": "2026-12-21T05:44:00+00:00",
+      "first_discovered_at": "2026-12-21T14:58:45+00:00",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "7bcfd617ed679f324479c874",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "first_discovered_at": "2026-12-22T00:26:29+00:00",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "8d12fe1fc95325c9ac779a82",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "published_at": "2026-12-21T00:00:00+00:00",
+      "first_discovered_at": "2026-12-22T03:27:30+00:00",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "evidence_status": "unverified_candidate"
+    }
+  ],
+  "event_candidates": [
+    {
+      "event_candidate_id": "ec-5e56c15877f08f9d",
+      "representative_title": "0.180.0",
+      "topic": "harness",
+      "item_ids": [
+        "8b68d78a2e1131b365ffb226"
+      ],
+      "source_ids": [
+        "release:openai/codex"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1daa9b564feaddcb",
+      "representative_title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "68528b694e405a53ce2f98b4"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-4d58219289697e15",
+      "representative_title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "216f30a3fac952d30efe8d06"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f617536eca686f34",
+      "representative_title": "Official site update: contextual retrieval",
+      "topic": "harness",
+      "item_ids": [
+        "b852890527f356530b6cb701"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-88212a0373a090c4",
+      "representative_title": "Official site update: multi agent research system",
+      "topic": "harness",
+      "item_ids": [
+        "ea7cfd31aaf21dbe86ca6ff1"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bd1c1dbdcbd6b287",
+      "representative_title": "Official site update: oss scanner dec 2026",
+      "topic": "harness",
+      "item_ids": [
+        "e3e6b7a6d6598b9ecb1454da"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-11d42251d507f953",
+      "representative_title": "Official site update: will claude discover dark matter",
+      "topic": "harness",
+      "item_ids": [
+        "6502fab165bc9cf8bf62d2e6"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e13b02a6814cbae8",
+      "representative_title": "Build a self-correcting Text-to-SQL agent with semantic caching on Amazon Bedrock",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "f104d5e32f2602b08381d726"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d22c62a76834cb06",
+      "representative_title": "Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "cb9bb8557ff3099be40b7033"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-fe850a38cd8d76f7",
+      "representative_title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "389e577095550bbb4c6cefe7"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-53caf8b3a97d4ef8",
+      "representative_title": "Build agentic workflows for in-house legal teams with AWS Quick and Harvey",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "b633fb25d60ca413c03ee85c"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7e5ebeee45ba82a0",
+      "representative_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "topic": "harness",
+      "item_ids": [
+        "485b3725f878d0a2ea3e616c"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-43b0e949ed44e996",
+      "representative_title": "langgraph==1.3.6",
+      "topic": "runtime",
+      "item_ids": [
+        "41f69273b0f052fc3017e551"
+      ],
+      "source_ids": [
+        "release:langchain-ai/langgraph"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6d2a4119598168c8",
+      "representative_title": "langgraph-checkpoint==4.4.2",
+      "topic": "runtime",
+      "item_ids": [
+        "72705164306d01ac62d74b41"
+      ],
+      "source_ids": [
+        "release:langchain-ai/langgraph"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-455f5a8757c50d6c",
+      "representative_title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "05d43112a359f656bda6ca9d"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f42e249ab0aa6d7f",
+      "representative_title": "OpenShell v0.1.14",
+      "topic": "sandbox",
+      "item_ids": [
+        "d1768e4133ef3be99f0456cd"
+      ],
+      "source_ids": [
+        "release:NVIDIA/OpenShell"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2dd8a92f78baaa87",
+      "representative_title": "Bringing real-time security oversight to AI agents",
+      "topic": "research",
+      "item_ids": [
+        "405742c61e44c0a92470f34c"
+      ],
+      "source_ids": [
+        "deepmind-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-32e7dc6d1fd4d42c",
+      "representative_title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "topic": "harness",
+      "item_ids": [
+        "2a519ed88fc78ce24f5d6447"
+      ],
+      "source_ids": [
+        "mistral-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-3d7defb0b6f2af3b",
+      "representative_title": "An update on OpenAI’s approach to safety cases",
+      "topic": "harness",
+      "item_ids": [
+        "bcb138e2775990be69911346"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-54b485fb5b1fc481",
+      "representative_title": "NL2Repo-Pro: Benchmarking Multilingual Production-Scale Library Development Feature by Feature",
+      "topic": "research",
+      "item_ids": [
+        "ead0f9e413c045501c2c856e"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7df58f29995166c2",
+      "representative_title": "Mask Visibility as a Control Interface for Molecular Diffusion",
+      "topic": "research",
+      "item_ids": [
+        "980159d83fbb0ca911a17aa2"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bb4417d08446ad8b",
+      "representative_title": "InScribe: Internalizing Scaffolds through Agentic Reinforcement Learning",
+      "topic": "research",
+      "item_ids": [
+        "bcac7d15f1c5ec4a41d82159"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-c041934a62532ace",
+      "representative_title": "MedCOBE: Diagnosing LLMs' Collaboration Failures before Clinical Deployment",
+      "topic": "research",
+      "item_ids": [
+        "3c908489b1326b7d2d85858f"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-079eebd184c05be3",
+      "representative_title": "DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints",
+      "topic": "research",
+      "item_ids": [
+        "5bc6672d84f1d4412933f68e"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-378476d94121a029",
+      "representative_title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
+      "topic": "research",
+      "item_ids": [
+        "e6da39b52199afa429e0ada9"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1a1a46d453bd8e4a",
+      "representative_title": "SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding",
+      "topic": "research",
+      "item_ids": [
+        "24568c88e2bcdfdc4aa91ba0"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d109b84a3d4e32c4",
+      "representative_title": "Factored Q-Chunking",
+      "topic": "research",
+      "item_ids": [
+        "0fdfb963ba4020f69f54dcf4"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d4cd0d1de5a11f2c",
+      "representative_title": "On-Policy Visual Evidence Distillation",
+      "topic": "research",
+      "item_ids": [
+        "65008b388d58b3328b560098"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6e53ae6917816038",
+      "representative_title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "topic": "research",
+      "item_ids": [
+        "028d3da54fa049627cec27d9"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-05483fb30e85c5e8",
+      "representative_title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "topic": "research",
+      "item_ids": [
+        "6371aa88fcfe0795b33b6b74"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-676ca42d9fa7a789",
+      "representative_title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+      "topic": "research",
+      "item_ids": [
+        "a7bc74305b4d2865b316bbca"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-afde726f6671852b",
+      "representative_title": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+      "topic": "research",
+      "item_ids": [
+        "d78592fad257638cdf4b7e68"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-eebf380bda0a0c4a",
+      "representative_title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "topic": "research",
+      "item_ids": [
+        "6a3686956d8c91bb8ad5e3b8"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9f256f2a7c98b943",
+      "representative_title": "The Idealization Spiral: How Moving the Goalposts for AI 'Intelligence' Inflates Our Picture of the Human Mind",
+      "topic": "research",
+      "item_ids": [
+        "477d14e3e9b74efb0d3444e4"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8a5c0fe774d74bab",
+      "representative_title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
+      "topic": "research",
+      "item_ids": [
+        "0af291326eba9c2f46d0a6b0"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8f1323b56572061e",
+      "representative_title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+      "topic": "research",
+      "item_ids": [
+        "11e0da5f12624adae84adbe4"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-596d95da7d5d1d34",
+      "representative_title": "How Many Labels Does Concept Erasure Need? A Lower Bound for Prior-Free Erasers and the Price of a Dictionary Prior",
+      "topic": "research",
+      "item_ids": [
+        "ff86d116dcfc268d6d2c53ca"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-34eafb806633ee19",
+      "representative_title": "REINFORCE-K: Stable Asynchronous RL with KL-Regularized Importance Sampling",
+      "topic": "research",
+      "item_ids": [
+        "47830e923a014ff1274dba81"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-534052473798943e",
+      "representative_title": "View-aware Semi-supervised Multi-task Learning Framework for Fetal Cardiac Ultrasound",
+      "topic": "research",
+      "item_ids": [
+        "34d23f449ad95fdc48b91402"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-fe88df48dfa5b7d6",
+      "representative_title": "Official site update: piloting a speed limit",
+      "topic": "harness",
+      "item_ids": [
+        "dddb47cfb9befdde06702ce4"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-feca74fe3e81838a",
+      "representative_title": "Official site update: updating claudes constitution",
+      "topic": "harness",
+      "item_ids": [
+        "324818f1b837d9e5ce3cb6a5"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6d97f67b80ee3f83",
+      "representative_title": "Official site update: ai changing ai research",
+      "topic": "harness",
+      "item_ids": [
+        "2c3b122ae57e3cebf8480f8a"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e162ba0d37eaca5d",
+      "representative_title": "Official site update: aligning claude",
+      "topic": "harness",
+      "item_ids": [
+        "c9e015605be1a0a905e3430b"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-31a8c4df988615a7",
+      "representative_title": "Official site update: measuring capabilities pacing frontier",
+      "topic": "harness",
+      "item_ids": [
+        "a01aee818330be8c2154fe8f"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9368bba276219b42",
+      "representative_title": "Article Dec 21, 2026 Turn ideas into physical objects with Claude 3D Builds Go from idea to 3D model with Claude 3D Builds, now in beta. Claude apps",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "cdbe1e428de9183a46f51504"
+      ],
+      "source_ids": [
+        "claude-announcements"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-15f8d3a9ae986807",
+      "representative_title": "Opening an OpenAI Office in Canada",
+      "topic": "harness",
+      "item_ids": [
+        "f0d10c2831494cc6f6aca051"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-64708b99bd536053",
+      "representative_title": "Robin Desktop v0.3.30",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "49e1c00078dbc30dd8b47780"
+      ],
+      "source_ids": [
+        "release:langchain-ai/open-swe"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-bdfff9ef2fb9fcc4",
+      "representative_title": "Calibrate LLM judges with human experts using dataset generation in Amazon Bedrock AgentCore evaluation",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "695ac4b79f5277eca554c958"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-71f8ba300f374986",
+      "representative_title": "v0.29.0",
+      "topic": "harness",
+      "item_ids": [
+        "eb973781eaccfab945dcf5df"
+      ],
+      "source_ids": [
+        "release:openai/openai-agents-python"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-73d73c331568fd20",
+      "representative_title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 on AWS",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "df07f0946063f670d3a1e6a0"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-0d5e0f210e93bd09",
+      "representative_title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "0cad844ca666f567bbbd069d"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2dc4554007d97a85",
+      "representative_title": "Introducing EFAv5: Nearly a decade of engineering on AWS Nitro",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "b99044d568ce43858f3dab34"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-87b42ab748f2fe4b",
+      "representative_title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "d2096e0d252338baf69f76d3"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2903bed93f4c6ed7",
+      "representative_title": "Cyber security LLM training and long-context inference at TrendAI",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "a5f3fd9c45c2d89f94bf68a0"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f5915a48d3ac9be4",
+      "representative_title": "Open source local AI for text, speech, and LLMs with memory on macOS",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "5d9ac9548a57a0decb41b9fc"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-78b7f6f25355307c",
+      "representative_title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "topic": "research",
+      "item_ids": [
+        "67626c11204e8ab4f9dea6b1"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9526a57942d22775",
+      "representative_title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "topic": "research",
+      "item_ids": [
+        "52890464b930b8e67fe19c59"
+      ],
+      "source_ids": [
+        "huggingface-blog"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-71898a9f3abd074f",
+      "representative_title": "70 of our most helpful tips and prompts of 2026",
+      "topic": "harness",
+      "item_ids": [
+        "f4ae65540302e79dac62dbcb"
+      ],
+      "source_ids": [
+        "google-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-114296f6947f7832",
+      "representative_title": "Introducing OpenAI Voyager",
+      "topic": "harness",
+      "item_ids": [
+        "9935b53850acd7226995d226"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-faa35e0cfbf0d13b",
+      "representative_title": "Robin Desktop v0.3.29",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "9dfe36a64c5110567fe3d80f"
+      ],
+      "source_ids": [
+        "release:langchain-ai/open-swe"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-02eaf2cf08e1bb11",
+      "representative_title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "topic": "harness",
+      "item_ids": [
+        "446ffdd3202a17c57ae8693b"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-695b0489d4ec7828",
+      "representative_title": "The next generation of game development",
+      "topic": "harness",
+      "item_ids": [
+        "7686e777aa8296aa1571d7e9"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6aea091afbb91b1b",
+      "representative_title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "topic": "harness",
+      "item_ids": [
+        "7bcfd617ed679f324479c874"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-478e48b0dd7e6955",
+      "representative_title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "topic": "harness",
+      "item_ids": [
+        "8d12fe1fc95325c9ac779a82"
+      ],
+      "source_ids": [
+        "openai-news"
+      ],
+      "status": "needs_verification"
+    }
+  ],
+  "usage_note": "Unverified candidates: verify first-party evidence, actual event time and independent sources before any trend/claim update."
+}
