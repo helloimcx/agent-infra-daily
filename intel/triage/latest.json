@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-23T02:45:56+00:00",
-  "snapshot_generated_at": "2026-12-23T02:45:48+00:00",
-  "beijing_date": "2026-12-23",
+  "generated_at": "2026-12-24T02:52:38+00:00",
+  "snapshot_generated_at": "2026-12-24T02:52:30+00:00",
+  "beijing_date": "2026-12-24",
   "kind": "unverified_editorial_review_queue",
   "count": 28,
-  "eligible_item_count": 64,
+  "eligible_item_count": 69,
   "topic_distribution": {
     "cloud-agent": 8,
     "harness": 9,
@@ -14,7 +14,7 @@
     "sandbox": 1
   },
   "source_distribution": {
-    "anthropic-site": 2,
+    "anthropic-site": 3,
     "arxiv-cs-ai": 5,
     "aws-ml": 5,
     "claude-announcements": 1,
@@ -24,28 +24,9 @@
     "release:NVIDIA/OpenShell": 1,
     "release:langchain-ai/langgraph": 2,
     "release:langchain-ai/open-swe": 2,
-    "release:openai/codex": 1,
-    "release:openai/openai-agents-python": 1
+    "release:openai/codex": 1
   },
   "items": [
-    {
-      "item_id": "446ffdd3202a17c57ae8693b",
-      "candidate_id": "ec-446ffdd3202a17c5",
-      "title": "GPT-Ada helps physicists make progress on decades-old problems",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-21T06:00:00+00:00",
-      "review_order_score": 8,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
     {
       "item_id": "485b3725f878d0a2ea3e616c",
       "candidate_id": "ec-485b3725f878d0a2",
@@ -65,15 +46,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "7686e777aa8296aa1571d7e9",
-      "candidate_id": "ec-7686e777aa8296aa",
-      "title": "The next generation of game development",
-      "url": "https://openai.com/index/next-generation-game-development",
+      "item_id": "4fab33da78714cc20d4d123f",
+      "candidate_id": "ec-4fab33da78714cc2",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-21T05:44:00+00:00",
+      "claimed_published_at": "2026-12-23T00:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -83,15 +64,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "9935b53850acd7226995d226",
-      "candidate_id": "ec-9935b53850acd722",
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
+      "item_id": "7c825765ca7384c2b9af201f",
+      "candidate_id": "ec-7c825765ca7384c2",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
       "source_id": "openai-news",
       "source_kind": "rss",
       "topic": "harness",
       "source_priority": "P0",
-      "claimed_published_at": "2026-12-21T14:00:00+00:00",
+      "claimed_published_at": "2026-12-23T00:00:00+00:00",
       "review_order_score": 8,
       "review_order_reasons": [
         "source_catalog_priority:P0",
@@ -137,38 +118,20 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "49e1c00078dbc30dd8b47780",
-      "candidate_id": "ec-49e1c00078dbc30d",
-      "title": "Robin Desktop v0.3.30",
-      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.30",
-      "source_id": "release:langchain-ai/open-swe",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-21T23:29:43+00:00",
-      "review_order_score": 6,
+      "item_id": "446ffdd3202a17c57ae8693b",
+      "candidate_id": "ec-446ffdd3202a17c5",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "source_id": "openai-news",
+      "source_kind": "rss",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": "2026-12-21T06:00:00+00:00",
+      "review_order_score": 7,
       "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "9dfe36a64c5110567fe3d80f",
-      "candidate_id": "ec-9dfe36a64c511056",
-      "title": "Robin Desktop v0.3.29",
-      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.29",
-      "source_id": "release:langchain-ai/open-swe",
-      "source_kind": "github_release",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-21T13:58:44+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_catalog_priority:P0",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -182,24 +145,6 @@
       "topic": "harness",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-23T01:47:07+00:00",
-      "review_order_score": 6,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "eb973781eaccfab945dcf5df",
-      "candidate_id": "ec-eb973781eaccfab9",
-      "title": "v0.29.0",
-      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.29.0",
-      "source_id": "release:openai/openai-agents-python",
-      "source_kind": "github_release",
-      "topic": "harness",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-21T21:11:58+00:00",
       "review_order_score": 6,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -281,24 +226,6 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0cad844ca666f567bbbd069d",
-      "candidate_id": "ec-0cad844ca666f567",
-      "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-21T19:48:44+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
       "item_id": "216f30a3fac952d30efe8d06",
       "candidate_id": "ec-216f30a3fac952d3",
       "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock",
@@ -335,15 +262,33 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "5d9ac9548a57a0decb41b9fc",
-      "candidate_id": "ec-5d9ac9548a57a0de",
-      "title": "Open source local AI for text, speech, and LLMs with memory on macOS",
-      "url": "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+      "item_id": "653960bd3bfae658c0f533ff",
+      "candidate_id": "ec-653960bd3bfae658",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
       "source_id": "aws-ml",
       "source_kind": "rss",
       "topic": "cloud-agent",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-21T18:55:13+00:00",
+      "claimed_published_at": "2026-12-23T23:54:25+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_48_hours"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "68528b694e405a53ce2f98b4",
+      "candidate_id": "ec-68528b694e405a53",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-22T23:26:22+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -367,6 +312,42 @@
         "source_catalog_priority:P0",
         "discovery_only_no_verified_publication_time",
         "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "49e1c00078dbc30dd8b47780",
+      "candidate_id": "ec-49e1c00078dbc30d",
+      "title": "Robin Desktop v0.3.30",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.30",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-21T23:29:43+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "9dfe36a64c5110567fe3d80f",
+      "candidate_id": "ec-9dfe36a64c511056",
+      "title": "Robin Desktop v0.3.29",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.29",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-21T13:58:44+00:00",
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -407,15 +388,33 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "028d3da54fa049627cec27d9",
-      "candidate_id": "ec-028d3da54fa04962",
-      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
-      "url": "https://arxiv.org/abs/2612.27115",
+      "item_id": "3469fb61857b62c2b523d019",
+      "candidate_id": "ec-3469fb61857b62c2",
+      "title": "Official site update: tools for a golden library",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "source_priority": "P0",
+      "claimed_published_at": null,
+      "review_order_score": 5,
+      "review_order_reasons": [
+        "source_catalog_priority:P0",
+        "discovery_only_no_verified_publication_time",
+        "publication_time_not_verified"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "028bdd4711b7822eb9e0eb51",
+      "candidate_id": "ec-028bdd4711b7822e",
+      "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+      "url": "https://arxiv.org/abs/2612.33451",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T05:00:00+00:00",
+      "claimed_published_at": "2026-12-23T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -425,15 +424,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0af291326eba9c2f46d0a6b0",
-      "candidate_id": "ec-0af291326eba9c2f",
-      "title": "SWELSP: Symbol-Indexed Navigation for Efficient Coding Agents",
-      "url": "https://arxiv.org/abs/2612.29124",
+      "item_id": "1656162e058b37527231e087",
+      "candidate_id": "ec-1656162e058b3752",
+      "title": "From Weight-Space Surgery to Contrastive Filtering: Post-Hoc Repair of LoRA Fine-Tuning Drift",
+      "url": "https://arxiv.org/abs/2612.31817",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T05:00:00+00:00",
+      "claimed_published_at": "2026-12-23T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -443,15 +442,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "0fdfb963ba4020f69f54dcf4",
-      "candidate_id": "ec-0fdfb963ba4020f6",
-      "title": "Factored Q-Chunking",
-      "url": "https://arxiv.org/abs/2612.30343",
+      "item_id": "22cf960caed42ab8e7106a03",
+      "candidate_id": "ec-22cf960caed42ab8",
+      "title": "SpikeMoE: Brain-Inspired Competitive Routing for Flexible Spiking Mixture-of-Experts",
+      "url": "https://arxiv.org/abs/2610.01418",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T05:00:00+00:00",
+      "claimed_published_at": "2026-12-23T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -461,15 +460,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "11e0da5f12624adae84adbe4",
-      "candidate_id": "ec-11e0da5f12624ada",
-      "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
-      "url": "https://arxiv.org/abs/2612.29305",
+      "item_id": "26a69d85592507c4e7b14625",
+      "candidate_id": "ec-26a69d85592507c4",
+      "title": "SD-Search: On-Policy Hindsight Self-Distillation for Search-Augmented Reasoning",
+      "url": "https://arxiv.org/abs/2605.18299",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T05:00:00+00:00",
+      "claimed_published_at": "2026-12-23T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -479,15 +478,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "24568c88e2bcdfdc4aa91ba0",
-      "candidate_id": "ec-24568c88e2bcdfdc",
-      "title": "SparseDFlash: Dynamic Context Retrieval for Long-Video Speculative Decoding",
-      "url": "https://arxiv.org/abs/2612.30324",
+      "item_id": "327396acec7274ec7a4d38f9",
+      "candidate_id": "ec-327396acec7274ec",
+      "title": "Selective Privileged Alignment for Faithful UI Generation",
+      "url": "https://arxiv.org/abs/2612.34361",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T05:00:00+00:00",
+      "claimed_published_at": "2026-12-23T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -506,11 +505,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-21T17:08:49+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -524,11 +523,11 @@
       "topic": "research",
       "source_priority": "P1",
       "claimed_published_at": "2026-12-21T18:12:39+00:00",
-      "review_order_score": 5,
+      "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
+        "source_claimed_pubdate_within_7_days"
       ],
       "review_state": "primary_source_not_yet_verified"
     }
