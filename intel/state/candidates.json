@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "last_ingested_snapshot": "2026-12-24T02:52:30+00:00",
+  "last_ingested_snapshot": "2026-12-25T02:42:55+00:00",
   "bootstrap_note": "Two independently verified candidates recovered from the successful 2026-10-22 ingestion artifact. This is not the full 54-item ledger; the next scheduled collector will merge all available items.",
   "candidates": {
     "ec-001cd33c965241bc": {
@@ -769,7 +769,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T16:48:34+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "05d43112a359f656bda6ca9d"
       ],
@@ -1172,6 +1172,29 @@
           "published_at": "2026-12-03T05:00:00+00:00",
           "title": "Learning Depression Interviewing through Virtual Patient Interaction",
           "first_discovered_at": "2026-12-02T17:44:57+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-08aea7ba9a788068": {
+      "id": "ec-08aea7ba9a788068",
+      "title": "v0.30.0",
+      "topic": "harness",
+      "source_kind": "github_release",
+      "published_at": "2026-12-24T08:30:07+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "08aea7ba9a78806882193d24"
+      ],
+      "sources": [
+        {
+          "item_id": "08aea7ba9a78806882193d24",
+          "source_id": "release:openai/openai-agents-python",
+          "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+          "published_at": "2026-12-24T08:30:07+00:00",
+          "title": "v0.30.0",
+          "first_discovered_at": "2026-12-24T13:42:18+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -5125,7 +5148,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T23:03:22+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "216f30a3fac952d30efe8d06"
       ],
@@ -6666,7 +6689,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T12:00:42+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "2a519ed88fc78ce24f5d6447"
       ],
@@ -6908,6 +6931,29 @@
           "published_at": null,
           "title": "Official site update: ai changing ai research",
           "first_discovered_at": "2026-12-22T00:26:29+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-2cb0221586ccd2ae": {
+      "id": "ec-2cb0221586ccd2ae",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "2cb0221586ccd2aedb5c5a42"
+      ],
+      "sources": [
+        {
+          "item_id": "2cb0221586ccd2aedb5c5a42",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.37610",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -7954,7 +8000,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "3469fb61857b62c2b523d019"
       ],
@@ -8460,7 +8506,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T19:42:53+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "389e577095550bbb4c6cefe7"
       ],
@@ -8844,6 +8890,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-3a4680ba0ef622cf": {
+      "id": "ec-3a4680ba0ef622cf",
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "3a4680ba0ef622cf837fa90f"
+      ],
+      "sources": [
+        {
+          "item_id": "3a4680ba0ef622cf837fa90f",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.34691",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+          "first_discovered_at": "2026-12-22T13:52:38+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-3a968da5f0e24037": {
       "id": "ec-3a968da5f0e24037",
       "title": "Idempotency Is Not Recovery: A Fault-Injection Study of Language-Model Agent Tool Actions",
@@ -9070,6 +9139,29 @@
           "published_at": "2026-11-10T05:00:00+00:00",
           "title": "Zero-Shot Weight-Space Programming Across a Difficulty-Graded Ladder of Two-Player Games",
           "first_discovered_at": "2026-11-09T06:13:04+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-3bfbf7e42fe39b7f": {
+      "id": "ec-3bfbf7e42fe39b7f",
+      "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "3bfbf7e42fe39b7fdda1bd9b"
+      ],
+      "sources": [
+        {
+          "item_id": "3bfbf7e42fe39b7fdda1bd9b",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.37660",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -9748,7 +9840,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T14:02:46+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "405742c61e44c0a92470f34c"
       ],
@@ -10047,7 +10139,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-22T18:54:43+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "41f69273b0f052fc3017e551"
       ],
@@ -10318,7 +10410,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-23T05:00:00+00:00",
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "438d3d08b0116782b0c15126"
       ],
@@ -11008,7 +11100,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T19:00:00+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "485b3725f878d0a2ea3e616c"
       ],
@@ -12112,7 +12204,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-23T00:00:00+00:00",
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "4fab33da78714cc20d4d123f"
       ],
@@ -13425,6 +13517,29 @@
           "published_at": "2026-12-15T05:00:00+00:00",
           "title": "Evidence-Driven Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents",
           "first_discovered_at": "2026-12-11T09:09:19+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-579de4aeeb07925c": {
+      "id": "ec-579de4aeeb07925c",
+      "title": "KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "579de4aeeb07925c98b53b5f"
+      ],
+      "sources": [
+        {
+          "item_id": "579de4aeeb07925c98b53b5f",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.36911",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -15085,6 +15200,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-62ecd5dafd5284ea": {
+      "id": "ec-62ecd5dafd5284ea",
+      "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "62ecd5dafd5284eacee6599a"
+      ],
+      "sources": [
+        {
+          "item_id": "62ecd5dafd5284eacee6599a",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.36094",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "Neuro-Symbolic LLM Agents for Social Deduction Games: Belief Tracking under Deception",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-632659d1d9120c1b": {
       "id": "ec-632659d1d9120c1b",
       "title": "EMA Policy Gradient: Taming Reinforcement Learning for LLMs with EMA Anchor and Top-k KL",
@@ -15506,7 +15644,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T05:00:00+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-23T02:45:48+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "65008b388d58b3328b560098"
       ],
@@ -15529,7 +15667,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "6502fab165bc9cf8bf62d2e6"
       ],
@@ -15598,7 +15736,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-23T23:54:25+00:00",
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "653960bd3bfae658c0f533ff"
       ],
@@ -16122,7 +16260,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T23:26:22+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "68528b694e405a53ce2f98b4"
       ],
@@ -17157,7 +17295,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-23T16:21:50+00:00",
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "70d83c168d3642932b57ea71"
       ],
@@ -17387,7 +17525,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-22T18:40:04+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "72705164306d01ac62d74b41"
       ],
@@ -18031,7 +18169,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-23T05:00:00+00:00",
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "77005aef9d8027cbf276436a"
       ],
@@ -18744,7 +18882,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-23T00:00:00+00:00",
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "7c825765ca7384c2b9af201f"
       ],
@@ -20620,7 +20758,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-23T21:52:19+00:00",
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "88968487788986926ec32f86"
       ],
@@ -21172,7 +21310,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-23T01:47:07+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "8b68d78a2e1131b365ffb226"
       ],
@@ -21322,6 +21460,29 @@
           "published_at": "2026-12-21T05:00:00+00:00",
           "title": "Inference Scaling",
           "first_discovered_at": "2026-12-18T12:33:03+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-8cb2e990c54cc3bc": {
+      "id": "ec-8cb2e990c54cc3bc",
+      "title": "Counterfactual Sparse Matching for Shift-Robust Retrieval in Camera Networks",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "8cb2e990c54cc3bc02114db3"
+      ],
+      "sources": [
+        {
+          "item_id": "8cb2e990c54cc3bc02114db3",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.36485",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "Counterfactual Sparse Matching for Shift-Robust Retrieval in Camera Networks",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -23553,6 +23714,29 @@
           "published_at": null,
           "title": "Official site update: claude 4 cyber",
           "first_discovered_at": "2026-10-23T21:20:47+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-9ba3c183cddc9ca5": {
+      "id": "ec-9ba3c183cddc9ca5",
+      "title": "Why Can More Uncertain Language Models Generate Less Diverse Outputs?",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "9ba3c183cddc9ca5004d521b"
+      ],
+      "sources": [
+        {
+          "item_id": "9ba3c183cddc9ca5004d521b",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.36575",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "Why Can More Uncertain Language Models Generate Less Diverse Outputs?",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -26202,6 +26386,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-ab9d7e36f9b32a04": {
+      "id": "ec-ab9d7e36f9b32a04",
+      "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "ab9d7e36f9b32a0409b7a564"
+      ],
+      "sources": [
+        {
+          "item_id": "ab9d7e36f9b32a0409b7a564",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.37544",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-abf1057627a584ca": {
       "id": "ec-abf1057627a584ca",
       "title": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
@@ -27773,7 +27980,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T19:38:45+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "b633fb25d60ca413c03ee85c"
       ],
@@ -28049,7 +28256,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "b852890527f356530b6cb701"
       ],
@@ -28153,6 +28360,29 @@
           "published_at": "2026-11-03T16:43:20+00:00",
           "title": "How Gen Digital built Norton Revamp’s AI-curated News Engine with Amazon Bedrock AgentCore Web Search",
           "first_discovered_at": "2026-11-03T23:15:43+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-b8adbfb3bc09e5ff": {
+      "id": "ec-b8adbfb3bc09e5ff",
+      "title": "Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "b8adbfb3bc09e5ff19d5e1c8"
+      ],
+      "sources": [
+        {
+          "item_id": "b8adbfb3bc09e5ff19d5e1c8",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.33732",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "Executed Feedback, Verified Fidelity, and Retained Lessons: Evaluating Agentic Translation of GEOS Dynamical-Core Routines from Fortran to JAX with ATOM-Translate",
+          "first_discovered_at": "2026-12-22T13:52:38+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -28801,6 +29031,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-bc939e77a419ab50": {
+      "id": "ec-bc939e77a419ab50",
+      "title": "LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "bc939e77a419ab50b0cdd013"
+      ],
+      "sources": [
+        {
+          "item_id": "bc939e77a419ab50b0cdd013",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.31405",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "LMSysDojo: Building Scalable Analytical Agents for Optimizing LLM Serving Systems",
+          "first_discovered_at": "2026-12-22T13:52:38+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-bca108e4c77bd86b": {
       "id": "ec-bca108e4c77bd86b",
       "title": "Rewarding defenders with bigger bug bounties",
@@ -28854,7 +29107,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T12:00:00+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "bcb138e2775990be69911346"
       ],
@@ -30855,7 +31108,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T21:40:14+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "cb9bb8557ff3099be40b7033"
       ],
@@ -31120,6 +31373,29 @@
           "published_at": "2026-11-05T05:00:00+00:00",
           "title": "Bridging the Data Gap: Source-Informed Task-Space Transport for Few-Shot Diffusion",
           "first_discovered_at": "2026-10-23T04:41:06+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-cd369bc9a886ddb2": {
+      "id": "ec-cd369bc9a886ddb2",
+      "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "cd369bc9a886ddb2b53037e8"
+      ],
+      "sources": [
+        {
+          "item_id": "cd369bc9a886ddb2b53037e8",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.32416",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "DuplexCUA-Bench: Benchmarking Full-Duplex Voice Agents for Computer Use",
+          "first_discovered_at": "2026-12-22T13:52:38+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -31660,7 +31936,7 @@
       "source_kind": "github_release",
       "published_at": "2026-12-22T16:02:49+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "d1768e4133ef3be99f0456cd"
       ],
@@ -31764,6 +32040,29 @@
           "published_at": "2026-11-16T05:00:00+00:00",
           "title": "HyBridge: Bridge-Guided Self-Supervised Hyperbolic Hypergraph Representation Learning",
           "first_discovered_at": "2026-11-13T19:36:21+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-d28c7e5d8313e6f1": {
+      "id": "ec-d28c7e5d8313e6f1",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "d28c7e5d8313e6f12d298fd3"
+      ],
+      "sources": [
+        {
+          "item_id": "d28c7e5d8313e6f12d298fd3",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.37731",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -34144,7 +34443,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "e3e6b7a6d6598b9ecb1454da"
       ],
@@ -34765,7 +35064,7 @@
       "source_kind": "official_sitemap",
       "published_at": null,
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "ea7cfd31aaf21dbe86ca6ff1"
       ],
@@ -35478,7 +35777,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-24T01:38:04+00:00",
       "first_seen_at": "2026-12-24T02:52:30+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "efa8d64e48766e1a38c33817"
       ],
@@ -35662,7 +35961,7 @@
       "source_kind": "rss",
       "published_at": "2026-12-22T22:45:37+00:00",
       "first_seen_at": "2026-12-23T02:45:48+00:00",
-      "last_seen_at": "2026-12-24T02:52:30+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
       "item_ids": [
         "f104d5e32f2602b08381d726"
       ],
@@ -35858,6 +36157,29 @@
           "published_at": "2026-11-05T19:35:16+00:00",
           "title": "New NVIDIA Cosmos 3 Open Models for Interactive World Simulation",
           "first_discovered_at": "2026-11-05T19:52:48+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-f266fa91bec41d4b": {
+      "id": "ec-f266fa91bec41d4b",
+      "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "f266fa91bec41d4b36d4270a"
+      ],
+      "sources": [
+        {
+          "item_id": "f266fa91bec41d4b36d4270a",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.35248",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "EVERA: Data-Free Self-Evolution of Unified Multimodal Models through Verifiable Experience",
+          "first_discovered_at": "2026-12-22T13:52:38+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -36437,6 +36759,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-f64728603b6476a7": {
+      "id": "ec-f64728603b6476a7",
+      "title": "RMA: Context-Orchestrated Research Math Agents",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "f64728603b6476a7984d0cc0"
+      ],
+      "sources": [
+        {
+          "item_id": "f64728603b6476a7984d0cc0",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2605.22875",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "RMA: Context-Orchestrated Research Math Agents",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-f64d6773f539a5e1": {
       "id": "ec-f64d6773f539a5e1",
       "title": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
@@ -36686,6 +37031,29 @@
           "published_at": "2026-11-08T22:36:29+00:00",
           "title": "Robin Desktop v0.3.15",
           "first_discovered_at": "2026-11-09T01:51:02+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-f87386cefb366e17": {
+      "id": "ec-f87386cefb366e17",
+      "title": "CTP-FL: Common-Trajectory Gradient Prediction for Federated Learning",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "f87386cefb366e17a140106a"
+      ],
+      "sources": [
+        {
+          "item_id": "f87386cefb366e17a140106a",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2609.35130",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "CTP-FL: Common-Trajectory Gradient Prediction for Federated Learning",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -36962,6 +37330,29 @@
           "published_at": "2026-12-10T05:00:00+00:00",
           "title": "Intent Contracts: Taking Tools Away from Agents",
           "first_discovered_at": "2026-12-09T06:59:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
+    "ec-fadc6418624b3ee5": {
+      "id": "ec-fadc6418624b3ee5",
+      "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "fadc6418624b3ee53867b8a1"
+      ],
+      "sources": [
+        {
+          "item_id": "fadc6418624b3ee53867b8a1",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.36042",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "Large Decision Model and JEV as Recommender System: A Diagnostic Perspective",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
         }
       ],
       "status": "unverified_candidate"
@@ -37610,6 +38001,29 @@
       ],
       "status": "unverified_candidate"
     },
+    "ec-ff12f6757418d0a5": {
+      "id": "ec-ff12f6757418d0a5",
+      "title": "CR-PFN: In-Context Prediction of Cumulative Incidence under Competing Risks",
+      "topic": "research",
+      "source_kind": "rss",
+      "published_at": "2026-12-24T05:00:00+00:00",
+      "first_seen_at": "2026-12-25T02:42:55+00:00",
+      "last_seen_at": "2026-12-25T02:42:55+00:00",
+      "item_ids": [
+        "ff12f6757418d0a57b93f04e"
+      ],
+      "sources": [
+        {
+          "item_id": "ff12f6757418d0a57b93f04e",
+          "source_id": "arxiv-cs-ai",
+          "url": "https://arxiv.org/abs/2612.36398",
+          "published_at": "2026-12-24T05:00:00+00:00",
+          "title": "CR-PFN: In-Context Prediction of Cumulative Incidence under Competing Risks",
+          "first_discovered_at": "2026-12-23T13:36:54+00:00"
+        }
+      ],
+      "status": "unverified_candidate"
+    },
     "ec-ff272b7a882418a4": {
       "id": "ec-ff272b7a882418a4",
       "title": "Born for the Task: Rethinking Quantum Chemistry with Foresighted Agentic Computing",
@@ -37801,6 +38215,7 @@
     "080ad12a7a559d731b5b0ae4": "ec-080ad12a7a559d73",
     "081351c8dbc95ac6515f31d0": "ec-081351c8dbc95ac6",
     "0841f6c74bbbac4ee321482e": "ec-0841f6c74bbbac4e",
+    "08aea7ba9a78806882193d24": "ec-08aea7ba9a788068",
     "08db5c471496e19cb3cf7aa8": "ec-08db5c471496e19c",
     "08fba4038b5b168c11261bf9": "ec-08fba4038b5b168c",
     "092c1abfbab49e26da5cd5a0": "ec-092c1abfbab49e26",
@@ -38051,6 +38466,7 @@
     "2bb788bfc7de18cfd1bb1118": "ec-2bb788bfc7de18cf",
     "2bd8707fdab8226a9f675f85": "ec-2bd8707fdab8226a",
     "2c3b122ae57e3cebf8480f8a": "ec-2c3b122ae57e3ceb",
+    "2cb0221586ccd2aedb5c5a42": "ec-2cb0221586ccd2ae",
     "2ce81d0e61aacc2865b59512": "ec-2ce81d0e61aacc28",
     "2d09cb91206e5f2c6f1466f5": "ec-2d09cb91206e5f2c",
     "2d1d326185a62641bed05bf7": "ec-2d1d326185a62641",
@@ -38135,6 +38551,7 @@
     "39d0fa8ab15570a16f24e441": "ec-39d0fa8ab15570a1",
     "39ef67dcebcbe731d115c0c7": "ec-39ef67dcebcbe731",
     "3a3f2e2deb8b05ddfc15661e": "ec-3a3f2e2deb8b05dd",
+    "3a4680ba0ef622cf837fa90f": "ec-3a4680ba0ef622cf",
     "3a968da5f0e2403790f1376f": "ec-3a968da5f0e24037",
     "3b3be741a87f5e2153e62660": "ec-3b3be741a87f5e21",
     "3b62b660efe85c866eb19d9f": "ec-3b62b660efe85c86",
@@ -38145,6 +38562,7 @@
     "3bb7f581684ef39f682a4639": "ec-3bb7f581684ef39f",
     "3bd12417e22046f3819cd3c1": "ec-3bd12417e22046f3",
     "3bdb34705de1aaf0013aca63": "ec-3bdb34705de1aaf0",
+    "3bfbf7e42fe39b7fdda1bd9b": "ec-3bfbf7e42fe39b7f",
     "3c04ad57a0229e8e19acd29a": "ec-3c04ad57a0229e8e",
     "3c2319ce4cb5247878b9686d": "ec-3c2319ce4cb52478",
     "3c8345f63e00a4824bbd3168": "ec-3c8345f63e00a482",
@@ -38338,6 +38756,7 @@
     "57363b60fec23f24d81968a1": "ec-57363b60fec23f24",
     "574dbaf7fc8731e405753fdd": "ec-574dbaf7fc8731e4",
     "576fcc7828f5ec62037d0dce": "ec-576fcc7828f5ec62",
+    "579de4aeeb07925c98b53b5f": "ec-579de4aeeb07925c",
     "58523805a237661f8222d6c6": "ec-58523805a237661f",
     "585b0585129e8983686bf5ba": "ec-585b0585129e8983",
     "5892c0cb7396af2cb5ccfea1": "ec-5892c0cb7396af2c",
@@ -38410,6 +38829,7 @@
     "620dd4cd8a62a45fc0100628": "ec-620dd4cd8a62a45f",
     "624afa75f327c5f9ad8d2e78": "ec-624afa75f327c5f9",
     "62d75eaf1a9fd89d16caa37c": "ec-62d75eaf1a9fd89d",
+    "62ecd5dafd5284eacee6599a": "ec-62ecd5dafd5284ea",
     "632659d1d9120c1b0f45c683": "ec-632659d1d9120c1b",
     "632e52e1f57b34a51ef7f765": "ec-632e52e1f57b34a5",
     "63610b904de29506452ac1fb": "ec-63610b904de29506",
@@ -38685,6 +39105,7 @@
     "8bb71f78747245503535d879": "ec-8bb71f7874724550",
     "8befc30ac765ba8adae65db9": "ec-8befc30ac765ba8a",
     "8c4bfad8cd366c08f84d1554": "ec-8c4bfad8cd366c08",
+    "8cb2e990c54cc3bc02114db3": "ec-8cb2e990c54cc3bc",
     "8ce7eabf07520571d5611ef7": "ec-8ce7eabf07520571",
     "8d12fe1fc95325c9ac779a82": "ec-8d12fe1fc95325c9",
     "8d86676710497099b1091deb": "ec-8d86676710497099",
@@ -38782,6 +39203,7 @@
     "9afb72f90ef999c6dc001200": "ec-9afb72f90ef999c6",
     "9b44c6a129423e3479311f4d": "ec-9b44c6a129423e34",
     "9b8b3808b69b7589be3668ab": "ec-9b8b3808b69b7589",
+    "9ba3c183cddc9ca5004d521b": "ec-9ba3c183cddc9ca5",
     "9ba5e1c529236731cdba7839": "ec-9ba5e1c529236731",
     "9bab7650498e417407496f1c": "ec-9bab7650498e4174",
     "9bedcb15296000fab72ccc39": "ec-9bedcb15296000fa",
@@ -38897,6 +39319,7 @@
     "ab7d7052a10884fc9540ab18": "ec-ab7d7052a10884fc",
     "ab93811a40848d5d77513581": "ec-ab93811a40848d5d",
     "ab9cd625da72c11546e9e636": "ec-ab9cd625da72c115",
+    "ab9d7e36f9b32a0409b7a564": "ec-ab9d7e36f9b32a04",
     "abf1057627a584ca569379e7": "ec-abf1057627a584ca",
     "ac17992db40c492c896e87de": "ec-ac17992db40c492c",
     "ac2f786b30f6d45772c42167": "ec-ac2f786b30f6d457",
@@ -38982,6 +39405,7 @@
     "b86d477332253f17cacd329e": "ec-b86d477332253f17",
     "b86f222d774a432b6c151bd7": "ec-b86f222d774a432b",
     "b893963b25899acfe9a611f5": "ec-b893963b25899acf",
+    "b8adbfb3bc09e5ff19d5e1c8": "ec-b8adbfb3bc09e5ff",
     "b8b49f3884dcb17b62102e6a": "ec-b8b49f3884dcb17b",
     "b8d15c129b8995d54fb4d67d": "ec-b8d15c129b8995d5",
     "b8d85869a2d7f453db96cc97": "ec-b8d85869a2d7f453",
@@ -39010,6 +39434,7 @@
     "bc121fc85136463b8bfd272d": "ec-bc121fc85136463b",
     "bc35581f3528ae2fbf107e43": "ec-bc35581f3528ae2f",
     "bc74c95d74d2bc90312deae8": "ec-bc74c95d74d2bc90",
+    "bc939e77a419ab50b0cdd013": "ec-bc939e77a419ab50",
     "bca108e4c77bd86b238b884f": "ec-bca108e4c77bd86b",
     "bcac7d15f1c5ec4a41d82159": "ec-bcac7d15f1c5ec4a",
     "bcb138e2775990be69911346": "ec-bcb138e2775990be",
@@ -39111,6 +39536,7 @@
     "ccc8ec1ba083dcc088ce9fb8": "ec-ccc8ec1ba083dcc0",
     "ccd45d4099151789157bb57e": "ec-ccd45d4099151789",
     "cce3e4ebe445e88d1902a6d0": "ec-cce3e4ebe445e88d",
+    "cd369bc9a886ddb2b53037e8": "ec-cd369bc9a886ddb2",
     "cd8fc130788a632d051e37ef": "ec-cd8fc130788a632d",
     "cdbe1e428de9183a46f51504": "ec-cdbe1e428de9183a",
     "cdc8eef67bc55a0d0fa5ca86": "ec-cdc8eef67bc55a0d",
@@ -39139,6 +39565,7 @@
     "d2096e0d252338baf69f76d3": "ec-d2096e0d252338ba",
     "d22e4c8a5a47c3532eaba4b2": "ec-d22e4c8a5a47c353",
     "d267bc5d23f288f7e9ab3c0e": "ec-d267bc5d23f288f7",
+    "d28c7e5d8313e6f12d298fd3": "ec-d28c7e5d8313e6f1",
     "d2be345df56fc75c48ce3c93": "ec-d2be345df56fc75c",
     "d32d8e40f63cd24bb7520214": "ec-d32d8e40f63cd24b",
     "d38416818f009da287003540": "ec-d38416818f009da2",
@@ -39317,6 +39744,7 @@
     "f24d5a544b3cea6518ab3769": "ec-f24d5a544b3cea65",
     "f25644aa1e112a4cdbdeced1": "ec-f25644aa1e112a4c",
     "f25b9201ad6bdcc6fc966e82": "ec-f25b9201ad6bdcc6",
+    "f266fa91bec41d4b36d4270a": "ec-f266fa91bec41d4b",
     "f298ad4f7ea3ce8235ed6548": "ec-f298ad4f7ea3ce82",
     "f2b8fd3b28cd3345ae8efe12": "ec-f2b8fd3b28cd3345",
     "f3067497edc6439e4a696752": "ec-f3067497edc6439e",
@@ -39342,6 +39770,7 @@
     "f5ebfafb83c6121bc98f39f9": "ec-f5ebfafb83c6121b",
     "f5fe4d758a439787c99b82a8": "ec-f5fe4d758a439787",
     "f607a9336de125529e2ddb3e": "ec-f607a9336de12552",
+    "f64728603b6476a7984d0cc0": "ec-f64728603b6476a7",
     "f64d6773f539a5e11c2613b9": "ec-f64d6773f539a5e1",
     "f69a2924ccfb907940106e80": "ec-f69a2924ccfb9079",
     "f6cf73b1fedb638ef18cee2b": "ec-f6cf73b1fedb638e",
@@ -39353,6 +39782,7 @@
     "f770aea7096a9d1664bb7ba0": "ec-f770aea7096a9d16",
     "f7a9a6198fff75f59bb659cf": "ec-f7a9a6198fff75f5",
     "f864a265ed17fbb93de60505": "ec-f864a265ed17fbb9",
+    "f87386cefb366e17a140106a": "ec-f87386cefb366e17",
     "f87e14ef06b6e708ed2ec4dc": "ec-f87e14ef06b6e708",
     "f88a73bde86676a413ce87c2": "ec-f88a73bde86676a4",
     "f8c156dba7886826388b35c0": "ec-f8c156dba7886826",
@@ -39365,6 +39795,7 @@
     "fabd8d4ba531638e572b9a63": "ec-fabd8d4ba531638e",
     "fad370bb7b6d436415c6f4dd": "ec-fad370bb7b6d4364",
     "fad44d0a7bdba8695d790e1c": "ec-fad44d0a7bdba869",
+    "fadc6418624b3ee53867b8a1": "ec-fadc6418624b3ee5",
     "fafff4292c09fd9370c59269": "ec-fafff4292c09fd93",
     "fb0117cbcf0e24c7c7764b83": "ec-fb0117cbcf0e24c7",
     "fb0aaa32ca979365537fbef0": "ec-fb0aaa32ca979365",
@@ -39393,6 +39824,7 @@
     "feb2718171ef695108386d5d": "ec-feb2718171ef6951",
     "fed38f7a48c3ea8c154843c3": "ec-fed38f7a48c3ea8c",
     "ff02c0290aa26d035595ee64": "ec-ff02c0290aa26d03",
+    "ff12f6757418d0a57b93f04e": "ec-ff12f6757418d0a5",
     "ff272b7a882418a40b2d832e": "ec-ff272b7a882418a4",
     "ff755ea8b40f5ff77cc722f4": "ec-ff755ea8b40f5ff7",
     "ff7833693fa2a06713dc923a": "ec-ff7833693fa2a067",
