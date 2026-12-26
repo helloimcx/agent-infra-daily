@@ -1,0 +1,764 @@
+{
+  "schema_version": "1.0",
+  "beijing_date": "2026-12-26",
+  "generated_at": "2026-12-26T02:31:53+00:00",
+  "lookback_hours": 72,
+  "status": "ok",
+  "source_checks": {
+    "ok": [
+      {
+        "id": "openai-news",
+        "entries": 1492
+      },
+      {
+        "id": "deepmind-blog",
+        "entries": 100
+      },
+      {
+        "id": "google-ai",
+        "entries": 20
+      },
+      {
+        "id": "release:openai/codex",
+        "entries": 1
+      },
+      {
+        "id": "release:langchain-ai/langgraph",
+        "entries": 10
+      },
+      {
+        "id": "release:openai/openai-agents-python",
+        "entries": 5
+      },
+      {
+        "id": "release:google/adk-python",
+        "entries": 10
+      },
+      {
+        "id": "release:OpenHands/software-agent-sdk",
+        "entries": 10
+      },
+      {
+        "id": "release:NVIDIA/OpenShell",
+        "entries": 9
+      },
+      {
+        "id": "release:anthropics/sandbox-runtime",
+        "entries": 10
+      },
+      {
+        "id": "release:langchain-ai/open-swe",
+        "entries": 1
+      },
+      {
+        "id": "release:modelcontextprotocol/specification",
+        "entries": 7
+      },
+      {
+        "id": "release:a2aproject/A2A",
+        "entries": 10
+      },
+      {
+        "id": "anthropic-site",
+        "entries": 11
+      },
+      {
+        "id": "claude-announcements",
+        "entries": 9
+      }
+    ],
+    "not_modified": [
+      "aws-ml",
+      "huggingface-blog",
+      "arxiv-cs-ai",
+      "mistral-news"
+    ],
+    "errors": [],
+    "warnings": []
+  },
+  "item_count": 27,
+  "items": [
+    {
+      "id": "f3c98bd98cc88a875480d832",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Robin Desktop v0.3.31",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.31",
+      "published_at": "2026-12-25T23:41:58+00:00",
+      "first_discovered_at": "2026-12-26T02:31:53+00:00",
+      "excerpt": "Built from langchainplus commit 3a61fccbe2486b018ed6b90aa7ef6007d223b760.",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "desktop-v0.3.31"
+    },
+    {
+      "id": "a0a87a9d0efc2357f310e855",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+      "url": "https://arxiv.org/abs/2612.38171",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.38171v2 Announce Type: replace Abstract: An agent can make a mistake and repair it in the same rollout, yet a shared rollout advantage gives both actions identical credit. Compressing the rollout into a skill can also obscure the circumstances that distinguish the two decisions. We introduce VIVID, which preserves the agent's own trajectories and uses individual turns twice during training. Before acting, ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "afecb5cf13863eadade79f07",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+      "url": "https://arxiv.org/abs/2612.38902",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.38902v2 Announce Type: replace Abstract: Safety specifications such as the anti-scheming specification of Schoen et al. (2025) reduce covert behavior in reasoning models, but their effect has been measured only as a whole. That specification has two groups of clauses: anti-scheming principles, which forbid covert action and deception, and general principles on transparency, escalation and strict adherence.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "7cc1ef44ad69b2b5f7ebeaaf",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "url": "https://arxiv.org/abs/2612.39754",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.39754v2 Announce Type: replace Abstract: Web agents now book, buy, and post for users on real websites, but doing everything a user asks can harm other people. Booking five restaurants for a user who will visit only one leaves four tables empty, while just refusing the request leaves the user with none. How much to do depends on the service, so an agent must follow the policy of its operator. We call this ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "32feadad0e1c696cf0d33941",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "AI-generated text in published peer review reports in rheumatology",
+      "url": "https://arxiv.org/abs/2612.37923",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.37923v2 Announce Type: replace-cross Abstract: To estimate the proportion of published rheumatology peer review reports classified as containing AI-generated text, and to compare reports from 2024-2026 with those written before the release of ChatGPT. We analysed public reviewer reports from BMC Rheumatology (2017-2026) and from PLOS ONE rheumatology articles (2021-2026). English-language reports of at lea",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "cf891ae5422eefb4f092b655",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants",
+      "url": "https://arxiv.org/abs/2612.38416",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.38416v2 Announce Type: replace-cross Abstract: Personal assistants need compact visual memories that preserve fine detail for questions unknown at capture time. We introduce \\textbf{LongViM}, a Visual Token Memory framework that exploits long-horizon temporal redundancy across hours and days to \\emph{compress repetition without erasing changes}. During online memory construction, a learned Rate Selector gu",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "e735cdc306104a8001e4aa26",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Agentic Performance Analysis of Heterogeneous and Large-Scale Parallel Applications",
+      "url": "https://arxiv.org/abs/2612.38436",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.38436v2 Announce Type: replace-cross Abstract: Performance tools for parallel applications produce profiles and traces from tens of thousands of processes, attributed to calling contexts on CPUs and GPUs, and interpreting them requires expertise in how they were measured. AI agents can write code and reason over data, but when they read performance databases directly, they can misinterpret the measurements",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6f6c7d14aa86005fb7f91cb8",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "url": "https://arxiv.org/abs/2612.38860",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.38860v2 Announce Type: replace-cross Abstract: In AI, general methods that scale with compute overtake hand-coded rules, a pattern known as the Bitter Lesson. For language-model agents, this suggests that minimal shells with basic tools may overtake specialized software harnesses as models improve. We test this in retrosynthesis, planning chemical syntheses backwards from a target molecule to purchasable s",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "70ce345b3d755d68b4b19e11",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "ShiKuang: Autoregressive in Time, Parallel in Polyphony",
+      "url": "https://arxiv.org/abs/2612.39052",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.39052v2 Announce Type: replace-cross Abstract: Doubling a melody in unison doubles the number of note-wise decoding steps without adding an onset. We introduce ShiKuang, which plans each onset autoregressively and generates simultaneous notes in parallel by masked diffusion. A supplied melody or bass guides the first pass, and later passes let sampled notes guide one another. Across four corpora, one pass ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "48789bc0265944d00a89dcf5",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+      "url": "https://arxiv.org/abs/2612.39364",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.39364v2 Announce Type: replace-cross Abstract: Continual learning allows biometric identification systems to enroll new subjects without full retraining, but sequential fine-tuning causes catastrophic forgetting. Moreover, the shared parameters that retain old knowledge also expose information about the training samples to membership inference attacks (MIA). Code Division Modulation Layers (CDML) conceal t",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6128bdefbf14f178765a5339",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "url": "https://arxiv.org/abs/2612.39741",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.39741v2 Announce Type: replace-cross Abstract: Model merging provides a practical way to combine multiple experts into a single model without retraining or increasing inference cost. However, existing merging methods are largely developed for supervised fine-tuning and do not account for the distinctive structure of reinforcement learning with verifiable rewards (RLVR) updates. We show that RLVR task vecto",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "78f5df34539714e8d69f713c",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Constructing and Measuring Clinical Reasoning Trajectories for Medical Question Answering",
+      "url": "https://arxiv.org/abs/2609.05090",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2609.05090v5 Announce Type: replace Abstract: Evaluation of medical artificial intelligence remains predominantly answer-centric, assessing only the correctness of final outputs while overlooking the quality of intermediate reasoning. We propose MedTraj, a framework that treats reasoning trajectories as primary objects for modeling the progressive refinement of clinical evidence toward diagnostic decisions. A r",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "52731a9209ac98ed70ae77a5",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents",
+      "url": "https://arxiv.org/abs/2610.29467",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2610.29467v4 Announce Type: replace Abstract: Long-horizon dialogue agents need to keep user memories stable enough for personalization while adapting when the user genuinely changes. Existing memory systems often append every observation or overwrite old entries by heuristic rules, which makes transient noise hard to distinguish from real belief drift. We introduce PreCoMem, a memory consolidation framework in",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "6e308eb5c98521e503f092e5",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2610.31105",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2610.31105v3 Announce Type: replace Abstract: Multi-agent LLM systems are increasingly used in practice, but their behavior is complex and hard to understand. We design a simple task to ask which model has the most influence on the final consensus when several models are mixed in one system. Experimentally, across seven model families, we find that the opinions of the other models are absorbed into the opinion ",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "1ec7c828179e564973c61586",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Adding Tasks to Distilled LLM Workflows",
+      "url": "https://arxiv.org/abs/2611.19299",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2611.19299v3 Announce Type: replace Abstract: Intermediate messages in a language model workflow can support tasks that were unspecified when the workflow was built. Distillation can eliminate the cost of generating these messages, but it also removes the input a new module would read. We train a student to predict the embedding of each message. A developer can then train classifiers on a separate archive of la",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "3e8c4de0ae86efcd12a7fa41",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Continuous Latent Diffusion Language Model",
+      "url": "https://arxiv.org/abs/2605.06548",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2605.06548v3 Announce Type: replace-cross Abstract: Large language models have achieved remarkable success under the autoregressive paradigm, yet high-quality text generation need not be tied to a fixed left-to-right order. Existing alternatives still struggle to jointly achieve generation efficiency, scalable representation learning, and effective global semantic modeling. We propose Cola DLM, a hierarchical l",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b15e7c232e9cb9a567484f81",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding",
+      "url": "https://arxiv.org/abs/2612.05094",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-24T05:56:11+00:00",
+      "excerpt": "arXiv:2612.05094v4 Announce Type: replace-cross Abstract: GUI grounding translates natural-language instructions into precise screen coordinates for visual GUI agents. On high-resolution professional interfaces, however, single-pass predictions suffer from region-level ambiguity and fine-grained click imprecision, whereas naive local crop-and-zoom often cuts off distant labels or headers needed to disambiguate candid",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "fd1a41cab2283798c65dce15",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Forensic Localization in Multi-Agent Systems",
+      "url": "https://arxiv.org/abs/2612.09438",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-08T18:09:39+00:00",
+      "excerpt": "arXiv:2612.09438v4 Announce Type: replace-cross Abstract: LLM-based multi-agent systems extend single agents with role specialization and inter-agent communication, but they also expand the attack surface: an attacker can compromise an externally writable module of one agent, and the malicious payload may propagate across communication hops before some downstream agent invokes an attacker-chosen tool. Existing defens",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "62da1834bcfe1114c781c65c",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "url": "https://arxiv.org/abs/2612.35695",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-23T13:36:54+00:00",
+      "excerpt": "arXiv:2612.35695v2 Announce Type: replace Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgroup v2 cap, even 32 GiB of NVMe swap hits OOM at N=905 calibrated VMs. Second, vLLM's LR",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "b96d619bb00c29a840d13ebc",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "url": "https://arxiv.org/abs/2612.36125",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-23T13:36:54+00:00",
+      "excerpt": "arXiv:2612.36125v2 Announce Type: replace Abstract: Instruction-driven video editing requires models to make requested changes while preserving relevant source content and temporal consistency. We introduce VE-Coder, a video-editing harness that places a general-purpose coding agent at the center of an adaptive workflow combining video-generation models with task-specific programs. VE-Coder integrates three capabilit",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "acc451677ef09a446987e26c",
+      "source_id": "arxiv-cs-ai",
+      "source_kind": "rss",
+      "topic": "research",
+      "priority": "P1",
+      "title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
+      "url": "https://arxiv.org/abs/2612.36246",
+      "published_at": "2026-12-25T05:00:00+00:00",
+      "first_discovered_at": "2026-12-23T13:36:54+00:00",
+      "excerpt": "arXiv:2612.36246v2 Announce Type: replace Abstract: Emotional support enables systems to understand and respond appropriately to human emotions in applications such as psychological counseling and role-playing. However, existing evaluations of large language models (LLMs) remain confined to static dialogues or track only surface emotional valence, failing to capture how relationships evolve over long-term interaction",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "08aea7ba9a78806882193d24",
+      "source_id": "release:openai/openai-agents-python",
+      "source_kind": "github_release",
+      "topic": "harness",
+      "priority": "P1",
+      "title": "v0.30.0",
+      "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.30.0",
+      "published_at": "2026-12-24T08:30:07+00:00",
+      "first_discovered_at": "2026-12-24T13:42:18+00:00",
+      "excerpt": "## [0.30.0](https://github.com/openai/openai-agents-python/compare/v0.29.0...v0.30.0) (2026-12-24) ### Features * configure the input format for initial guardrails ([#6951](https://github.com/openai/openai-agents-python/issues/6951)) ([f16f532](https://github.com/openai/openai-agents-python/commit/f16f5328aadb459f1fd03df1be0de27b519a5277)) ### Bug Fixes * allow input before a pending handoff on resume ([#6957](https:",
+      "evidence_status": "unverified_candidate",
+      "release_tag": "v0.30.0"
+    },
+    {
+      "id": "efa8d64e48766e1a38c33817",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "published_at": "2026-12-24T01:38:04+00:00",
+      "first_discovered_at": "2026-12-24T02:52:30+00:00",
+      "excerpt": "Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you already use to agent prompts, model responses, and tool interactions. AgentCore policy makes the final allow or deny decision outside the agent's code.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "653960bd3bfae658c0f533ff",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
+      "published_at": "2026-12-23T23:54:25+00:00",
+      "first_discovered_at": "2026-12-24T02:52:30+00:00",
+      "excerpt": "HPE's FinOps team made multicloud cost management self-service by building an AI-powered semantic layer on AWS Quick. Engineers and executives can now ask natural language questions about AWS and other cloud provider costs and get fast, trustworthy answers in seconds, instead of filing a ticket and waiting for the FinOps team.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "3469fb61857b62c2b523d019",
+      "source_id": "anthropic-site",
+      "source_kind": "official_sitemap",
+      "topic": "harness",
+      "priority": "P0",
+      "title": "Official site update: tools for a golden library",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "published_at": null,
+      "first_discovered_at": "2026-12-23T22:51:07+00:00",
+      "excerpt": "Official sitemap URL; timestamp reflects site modification, not publication.",
+      "evidence_status": "unverified_candidate",
+      "observed_change_at": "2026-12-23T20:39:44+00:00",
+      "date_basis": "site_lastmod_not_publication"
+    },
+    {
+      "id": "88968487788986926ec32f86",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+      "published_at": "2026-12-23T21:52:19+00:00",
+      "first_discovered_at": "2026-12-23T22:51:07+00:00",
+      "excerpt": "A recap of the inaugural Seattle AWS Quick User Group meetup, where more than 120 attendees learned and built with agentic AI using AWS Quick, including a personal \"second brain\" that runs on your calendar and email and an app built and published in a single session.",
+      "evidence_status": "unverified_candidate"
+    },
+    {
+      "id": "70d83c168d3642932b57ea71",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "priority": "P1",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "published_at": "2026-12-23T16:21:50+00:00",
+      "first_discovered_at": "2026-12-23T22:51:07+00:00",
+      "excerpt": "BI migration in AWS Quick rebuilds an existing Tableau or Power BI dashboard as an AWS Quick Sight analysis from a single conversation in Quick chat. Upload a file or pick one from a connected account, approve a migration plan, and get a working analysis plus a report of what was migrated, approximated, or left to finish.",
+      "evidence_status": "unverified_candidate"
+    }
+  ],
+  "event_candidates": [
+    {
+      "event_candidate_id": "ec-6fe7d3618e8ddbe0",
+      "representative_title": "Robin Desktop v0.3.31",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "f3c98bd98cc88a875480d832"
+      ],
+      "source_ids": [
+        "release:langchain-ai/open-swe"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a694d7f6be2f7ff2",
+      "representative_title": "Vivid Memories: Fine-Grained Trajectory Memory For On-Policy Agent Self-Distillation",
+      "topic": "research",
+      "item_ids": [
+        "a0a87a9d0efc2357f310e855"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-40816a202edce581",
+      "representative_title": "Which Clauses Reduce Cheating? Decomposing an Anti-Scheming Specification on Impossible Coding Tasks",
+      "topic": "research",
+      "item_ids": [
+        "afecb5cf13863eadade79f07"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6a283e15e4827eac",
+      "representative_title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
+      "topic": "research",
+      "item_ids": [
+        "7cc1ef44ad69b2b5f7ebeaaf"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f83fe761309f0bfc",
+      "representative_title": "AI-generated text in published peer review reports in rheumatology",
+      "topic": "research",
+      "item_ids": [
+        "32feadad0e1c696cf0d33941"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-96d299b8d1dc11dd",
+      "representative_title": "Exploiting Long-Horizon Temporal Redundancy in Video Streams to Build Compact Visual Memory for Intelligent Assistants",
+      "topic": "research",
+      "item_ids": [
+        "cf891ae5422eefb4f092b655"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d73c87833c76571f",
+      "representative_title": "Agentic Performance Analysis of Heterogeneous and Large-Scale Parallel Applications",
+      "topic": "research",
+      "item_ids": [
+        "e735cdc306104a8001e4aa26"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-db65546a22df9119",
+      "representative_title": "The Bitter Lesson in Retrosynthesis: Minimal Agent Shells vs. Specialized LLM Harnesses",
+      "topic": "research",
+      "item_ids": [
+        "6f6c7d14aa86005fb7f91cb8"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-22b0864aca1d0aef",
+      "representative_title": "ShiKuang: Autoregressive in Time, Parallel in Polyphony",
+      "topic": "research",
+      "item_ids": [
+        "70ce345b3d755d68b4b19e11"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-b96fd0f2f8e7edd4",
+      "representative_title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+      "topic": "research",
+      "item_ids": [
+        "48789bc0265944d00a89dcf5"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-a055a5779e8120c7",
+      "representative_title": "DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts",
+      "topic": "research",
+      "item_ids": [
+        "6128bdefbf14f178765a5339"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-366e09b28c3e522b",
+      "representative_title": "Constructing and Measuring Clinical Reasoning Trajectories for Medical Question Answering",
+      "topic": "research",
+      "item_ids": [
+        "78f5df34539714e8d69f713c"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-7bd2b2f80a9a9142",
+      "representative_title": "PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents",
+      "topic": "research",
+      "item_ids": [
+        "52731a9209ac98ed70ae77a5"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6e00a9bec1c7bcb3",
+      "representative_title": "Who Is the Influencer? Consensus Dynamics in Multi-Agent Systems",
+      "topic": "research",
+      "item_ids": [
+        "6e308eb5c98521e503f092e5"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-2f7b135dcc0a9055",
+      "representative_title": "Adding Tasks to Distilled LLM Workflows",
+      "topic": "research",
+      "item_ids": [
+        "1ec7c828179e564973c61586"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-6747cf92f050e94b",
+      "representative_title": "Continuous Latent Diffusion Language Model",
+      "topic": "research",
+      "item_ids": [
+        "3e8c4de0ae86efcd12a7fa41"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-f2b366d3bce3c9e3",
+      "representative_title": "FoveaFocus: Foveated Width-and-Depth Visual Test-Time Scaling for GUI Grounding",
+      "topic": "research",
+      "item_ids": [
+        "b15e7c232e9cb9a567484f81"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-d4815544cf790dde",
+      "representative_title": "Forensic Localization in Multi-Agent Systems",
+      "topic": "research",
+      "item_ids": [
+        "fd1a41cab2283798c65dce15"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-fa5b720eb7094ab2",
+      "representative_title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "topic": "research",
+      "item_ids": [
+        "62da1834bcfe1114c781c65c"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-8a1e0821ccdad25b",
+      "representative_title": "VE-Coder: Harnessing Coding Agents for Video Editing",
+      "topic": "research",
+      "item_ids": [
+        "b96d619bb00c29a840d13ebc"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-9966abc7d0138dc8",
+      "representative_title": "Feeling Better Is Not Relating Better: Dynamic Working-Alliance Evaluation for Multi-Turn Emotional Support",
+      "topic": "research",
+      "item_ids": [
+        "acc451677ef09a446987e26c"
+      ],
+      "source_ids": [
+        "arxiv-cs-ai"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-1c9f3d59b9f946eb",
+      "representative_title": "v0.30.0",
+      "topic": "harness",
+      "item_ids": [
+        "08aea7ba9a78806882193d24"
+      ],
+      "source_ids": [
+        "release:openai/openai-agents-python"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5458794ccdf36bd4",
+      "representative_title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "efa8d64e48766e1a38c33817"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-e958db9ee7ca20c9",
+      "representative_title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "653960bd3bfae658c0f533ff"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-3b5f12ee2c21ee3c",
+      "representative_title": "Official site update: tools for a golden library",
+      "topic": "harness",
+      "item_ids": [
+        "3469fb61857b62c2b523d019"
+      ],
+      "source_ids": [
+        "anthropic-site"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-5c1ce060370d7509",
+      "representative_title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "88968487788986926ec32f86"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    },
+    {
+      "event_candidate_id": "ec-afd9f86ce77defb1",
+      "representative_title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "topic": "cloud-agent",
+      "item_ids": [
+        "70d83c168d3642932b57ea71"
+      ],
+      "source_ids": [
+        "aws-ml"
+      ],
+      "status": "needs_verification"
+    }
+  ],
+  "usage_note": "Unverified candidates: verify first-party evidence, actual event time and independent sources before any trend/claim update."
+}

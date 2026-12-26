@@ -1,116 +1,39 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-25T02:43:04+00:00",
-  "snapshot_generated_at": "2026-12-25T02:42:55+00:00",
-  "beijing_date": "2026-12-25",
+  "generated_at": "2026-12-26T02:32:00+00:00",
+  "snapshot_generated_at": "2026-12-26T02:31:53+00:00",
+  "beijing_date": "2026-12-26",
   "kind": "unverified_editorial_review_queue",
-  "count": 23,
-  "eligible_item_count": 47,
+  "count": 12,
+  "eligible_item_count": 27,
   "topic_distribution": {
     "cloud-agent": 5,
-    "harness": 9,
-    "research": 6,
-    "runtime": 2,
-    "sandbox": 1
+    "harness": 2,
+    "research": 5
   },
   "source_distribution": {
-    "anthropic-site": 4,
+    "anthropic-site": 1,
     "arxiv-cs-ai": 5,
-    "aws-ml": 5,
-    "deepmind-blog": 1,
-    "openai-news": 4,
-    "release:NVIDIA/OpenShell": 1,
-    "release:langchain-ai/langgraph": 2,
+    "aws-ml": 4,
+    "release:langchain-ai/open-swe": 1,
     "release:openai/openai-agents-python": 1
   },
   "items": [
     {
-      "item_id": "485b3725f878d0a2ea3e616c",
-      "candidate_id": "ec-485b3725f878d0a2",
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-22T19:00:00+00:00",
-      "review_order_score": 7,
+      "item_id": "f3c98bd98cc88a875480d832",
+      "candidate_id": "ec-f3c98bd98cc88a87",
+      "title": "Robin Desktop v0.3.31",
+      "url": "https://github.com/langchain-ai/open-swe/releases/tag/desktop-v0.3.31",
+      "source_id": "release:langchain-ai/open-swe",
+      "source_kind": "github_release",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-25T23:41:58+00:00",
+      "review_order_score": 6,
       "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "4fab33da78714cc20d4d123f",
-      "candidate_id": "ec-4fab33da78714cc2",
-      "title": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-23T00:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "7c825765ca7384c2b9af201f",
-      "candidate_id": "ec-7c825765ca7384c2",
-      "title": "Animating worlds",
-      "url": "https://openai.com/index/animating-worlds",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-23T00:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "bcb138e2775990be69911346",
-      "candidate_id": "ec-bcb138e2775990be",
-      "title": "An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "source_id": "openai-news",
-      "source_kind": "rss",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-22T12:00:00+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "405742c61e44c0a92470f34c",
-      "candidate_id": "ec-405742c61e44c0a9",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "source_id": "deepmind-blog",
-      "source_kind": "rss",
-      "topic": "research",
-      "source_priority": "P0",
-      "claimed_published_at": "2026-12-22T14:02:46+00:00",
-      "review_order_score": 7,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_7_days"
+        "source_catalog_priority:P1",
+        "official_release_record",
+        "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
     },
@@ -128,78 +51,6 @@
       "review_order_reasons": [
         "source_catalog_priority:P1",
         "official_release_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "653960bd3bfae658c0f533ff",
-      "candidate_id": "ec-653960bd3bfae658",
-      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
-      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-23T23:54:25+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "70d83c168d3642932b57ea71",
-      "candidate_id": "ec-70d83c168d364293",
-      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
-      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-23T16:21:50+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "88968487788986926ec32f86",
-      "candidate_id": "ec-8896848778898692",
-      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
-      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-23T21:52:19+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
-        "source_claimed_pubdate_within_48_hours"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "efa8d64e48766e1a38c33817",
-      "candidate_id": "ec-efa8d64e48766e1a",
-      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
-      "source_id": "aws-ml",
-      "source_kind": "rss",
-      "topic": "cloud-agent",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-24T01:38:04+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "first_party_feed_record",
         "source_claimed_pubdate_within_48_hours"
       ],
       "review_state": "primary_source_not_yet_verified"
@@ -223,69 +74,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "6502fab165bc9cf8bf62d2e6",
-      "candidate_id": "ec-6502fab165bc9cf8",
-      "title": "Official site update: will claude discover dark matter",
-      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
-      "source_id": "anthropic-site",
-      "source_kind": "official_sitemap",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "b852890527f356530b6cb701",
-      "candidate_id": "ec-b852890527f35653",
-      "title": "Official site update: contextual retrieval",
-      "url": "https://www.anthropic.com/research/contextual-retrieval",
-      "source_id": "anthropic-site",
-      "source_kind": "official_sitemap",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "e3e6b7a6d6598b9ecb1454da",
-      "candidate_id": "ec-e3e6b7a6d6598b9e",
-      "title": "Official site update: oss scanner dec 2026",
-      "url": "https://www.anthropic.com/research/oss-scanner-dec-2026",
-      "source_id": "anthropic-site",
-      "source_kind": "official_sitemap",
-      "topic": "harness",
-      "source_priority": "P0",
-      "claimed_published_at": null,
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P0",
-        "discovery_only_no_verified_publication_time",
-        "publication_time_not_verified"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "2cb0221586ccd2aedb5c5a42",
-      "candidate_id": "ec-2cb0221586ccd2ae",
-      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
-      "url": "https://arxiv.org/abs/2612.37610",
+      "item_id": "1ec7c828179e564973c61586",
+      "candidate_id": "ec-1ec7c828179e5649",
+      "title": "Adding Tasks to Distilled LLM Workflows",
+      "url": "https://arxiv.org/abs/2611.19299",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-24T05:00:00+00:00",
+      "claimed_published_at": "2026-12-25T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -295,15 +92,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "3a4680ba0ef622cf837fa90f",
-      "candidate_id": "ec-3a4680ba0ef622cf",
-      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
-      "url": "https://arxiv.org/abs/2612.34691",
+      "item_id": "32feadad0e1c696cf0d33941",
+      "candidate_id": "ec-32feadad0e1c696c",
+      "title": "AI-generated text in published peer review reports in rheumatology",
+      "url": "https://arxiv.org/abs/2612.37923",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-24T05:00:00+00:00",
+      "claimed_published_at": "2026-12-25T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -313,15 +110,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "3bfbf7e42fe39b7fdda1bd9b",
-      "candidate_id": "ec-3bfbf7e42fe39b7f",
-      "title": "Towards Lightweight Federated Distillation via Post-Hoc Out-of-Distribution Detection",
-      "url": "https://arxiv.org/abs/2612.37660",
+      "item_id": "3e8c4de0ae86efcd12a7fa41",
+      "candidate_id": "ec-3e8c4de0ae86efcd",
+      "title": "Continuous Latent Diffusion Language Model",
+      "url": "https://arxiv.org/abs/2605.06548",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-24T05:00:00+00:00",
+      "claimed_published_at": "2026-12-25T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -331,15 +128,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "438d3d08b0116782b0c15126",
-      "candidate_id": "ec-438d3d08b0116782",
-      "title": "Evaluating Confidence Scores for LLM Entity Extraction from Cyber Threat Reports",
-      "url": "https://arxiv.org/abs/2610.20417",
+      "item_id": "48789bc0265944d00a89dcf5",
+      "candidate_id": "ec-48789bc0265944d0",
+      "title": "With Secret Steps, Thou Walkest: Privacy-Aware Continual Gait Recognition with Task-Specific Modulation and Wavelet Replay",
+      "url": "https://arxiv.org/abs/2612.39364",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-24T05:00:00+00:00",
+      "claimed_published_at": "2026-12-25T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -349,15 +146,15 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "579de4aeeb07925c98b53b5f",
-      "candidate_id": "ec-579de4aeeb07925c",
-      "title": "KV Revisit --- Write Less, Reuse More on Multi-User Ascend Appliances",
-      "url": "https://arxiv.org/abs/2612.36911",
+      "item_id": "52731a9209ac98ed70ae77a5",
+      "candidate_id": "ec-52731a9209ac98ed",
+      "title": "PreCoMem: Predictive Cognitive Memory for Self-Evolving Long-Term Dialogue Agents",
+      "url": "https://arxiv.org/abs/2610.29467",
       "source_id": "arxiv-cs-ai",
       "source_kind": "rss",
       "topic": "research",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-24T05:00:00+00:00",
+      "claimed_published_at": "2026-12-25T05:00:00+00:00",
       "review_order_score": 5,
       "review_order_reasons": [
         "source_catalog_priority:P1",
@@ -367,69 +164,69 @@
       "review_state": "primary_source_not_yet_verified"
     },
     {
-      "item_id": "41f69273b0f052fc3017e551",
-      "candidate_id": "ec-41f69273b0f052fc",
-      "title": "langgraph==1.3.6",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/1.3.6",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T18:54:43+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "72705164306d01ac62d74b41",
-      "candidate_id": "ec-72705164306d01ac",
-      "title": "langgraph-checkpoint==4.4.2",
-      "url": "https://github.com/langchain-ai/langgraph/releases/tag/checkpoint%3D%3D4.4.2",
-      "source_id": "release:langchain-ai/langgraph",
-      "source_kind": "github_release",
-      "topic": "runtime",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T18:40:04+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "d1768e4133ef3be99f0456cd",
-      "candidate_id": "ec-d1768e4133ef3be9",
-      "title": "OpenShell v0.1.14",
-      "url": "https://github.com/ai-openshell/openshell/releases/tag/v0.1.14",
-      "source_id": "release:NVIDIA/OpenShell",
-      "source_kind": "github_release",
-      "topic": "sandbox",
-      "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T16:02:49+00:00",
-      "review_order_score": 5,
-      "review_order_reasons": [
-        "source_catalog_priority:P1",
-        "official_release_record",
-        "source_claimed_pubdate_within_7_days"
-      ],
-      "review_state": "primary_source_not_yet_verified"
-    },
-    {
-      "item_id": "05d43112a359f656bda6ca9d",
-      "candidate_id": "ec-05d43112a359f656",
-      "title": "Introducing migrating-evaluators-to-agentcore skill: Automated migration of custom evaluators to Amazon Bedrock AgentCore",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
+      "item_id": "653960bd3bfae658c0f533ff",
+      "candidate_id": "ec-653960bd3bfae658",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
       "source_id": "aws-ml",
       "source_kind": "rss",
       "topic": "cloud-agent",
       "source_priority": "P1",
-      "claimed_published_at": "2026-12-22T16:48:34+00:00",
+      "claimed_published_at": "2026-12-23T23:54:25+00:00",
+      "review_order_score": 4,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "70d83c168d3642932b57ea71",
+      "candidate_id": "ec-70d83c168d364293",
+      "title": "Centralize your dashboards in AWS Quick with agentic BI migration",
+      "url": "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-23T16:21:50+00:00",
+      "review_order_score": 4,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "88968487788986926ec32f86",
+      "candidate_id": "ec-8896848778898692",
+      "title": "Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-23T21:52:19+00:00",
+      "review_order_score": 4,
+      "review_order_reasons": [
+        "source_catalog_priority:P1",
+        "first_party_feed_record",
+        "source_claimed_pubdate_within_7_days"
+      ],
+      "review_state": "primary_source_not_yet_verified"
+    },
+    {
+      "item_id": "efa8d64e48766e1a38c33817",
+      "candidate_id": "ec-efa8d64e48766e1a",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "source_id": "aws-ml",
+      "source_kind": "rss",
+      "topic": "cloud-agent",
+      "source_priority": "P1",
+      "claimed_published_at": "2026-12-24T01:38:04+00:00",
       "review_order_score": 4,
       "review_order_reasons": [
         "source_catalog_priority:P1",
